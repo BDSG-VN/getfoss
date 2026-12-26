@@ -45,6 +45,9 @@ export function Markdown({ children }: { children: string }) {
         // keep only http(s)/mailto links; open outside links in a new tab
         urlTransform={(url) => (/^(https?:|mailto:|#)/i.test(url) ? url : "")}
         components={{
+          // the page has its own h1 and h2
+          h1: ({ children }) => <h3>{children}</h3>,
+          h2: ({ children }) => <h3>{children}</h3>,
           a: ({ href, children }) => (
             <a href={href} target="_blank" rel="noopener noreferrer nofollow">{typeof children === "string" && children === href ? linkText(href) : children}</a>
           ),

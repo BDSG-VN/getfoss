@@ -1,3 +1,5 @@
+import { runtime } from "./admin/runtime";
+
 /** GetFoss's own app overviews. Apps listed here can be indexed by search engines and carry ads; others cannot (see the app page and sitemap). */
 
 export interface Writeup {
@@ -13,7 +15,7 @@ export interface Writeup {
   reviewed: string;
 }
 
-/** Keyed by lower-case "owner/name". */
+/** Keyed by lower-case "owner/name". More are written in the admin panel (Write-ups) and win over these. */
 const WRITEUPS: Record<string, Writeup> = {
   "setups-works/naazhi": {
     about: [
@@ -743,4 +745,5 @@ const WRITEUPS: Record<string, Writeup> = {
   }
 };
 
-export const writeupOf = (fullName: string): Writeup | undefined => WRITEUPS[fullName.toLowerCase()];
+/** Call ensureRuntime() first, or write-ups saved in the admin panel are missing. */
+export const writeupOf = (fullName: string): Writeup | undefined => runtime().writeups[fullName.toLowerCase()] ?? WRITEUPS[fullName.toLowerCase()];

@@ -22,3 +22,19 @@ export function ago(iso: string): string {
 export function isRecent(iso: string, days = 30): boolean {
   return Date.now() - new Date(iso).getTime() < days * 86_400_000;
 }
+
+/** Repository words that are not simply "First letter big". */
+const WORDS: Record<string, string> = {
+  ai: "AI", api: "API", cli: "CLI", tui: "TUI", gui: "GUI", ui: "UI", vpn: "VPN", pdf: "PDF", rss: "RSS", ssh: "SSH", sdk: "SDK", tv: "TV", os: "OS", ios: "iOS", macos: "macOS", mcp: "MCP", llm: "LLM", tts: "TTS", dns: "DNS", ftp: "FTP", usb: "USB", id: "ID", ide: "IDE", sql: "SQL", html: "HTML", css: "CSS", js: "JS", ts: "TS", db: "DB", "2fa": "2FA",
+  github: "GitHub", gitlab: "GitLab", youtube: "YouTube", whatsapp: "WhatsApp", openwidget: "OpenWidget", openvpn: "OpenVPN", mullvadvpn: "Mullvad VPN", javascript: "JavaScript", typescript: "TypeScript", vscode: "VS Code", mysql: "MySQL", postgresql: "PostgreSQL",
+};
+/** Projects that write their own name in small letters. */
+const AS_IS = new Set(["scrcpy", "n8n", "mpv", "btop", "fzf", "tmux", "ffmpeg", "yt-dlp", "youtube-dl"]);
+
+/** A repository's name for reading: "reactive-resume" → "Reactive Resume". For display only: links and GitHub need the real name. */
+export function appTitle(name: string): string {
+  if (AS_IS.has(name.toLowerCase())) return name;
+  const parts = name.split(/[-_]+/).filter(Boolean);
+  if (!parts.length) return name;
+  return parts.map((w) => WORDS[w.toLowerCase()] ?? (/\p{Lu}/u.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(" ");
+}

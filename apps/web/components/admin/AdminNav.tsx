@@ -8,6 +8,8 @@ const ITEMS = [
   { href: "/admin/app-installs", label: "App installs" },
   { href: "/admin/apps", label: "Apps" },
   { href: "/admin/submissions", label: "Submissions" },
+  { href: "/admin/community", label: "Community" },
+  { href: "/admin/writeups", label: "Write-ups" },
   { href: "/admin/add", label: "Add app" },
   { href: "/admin/sponsors", label: "Sponsors" },
   { href: "/admin/sponsorships", label: "Sponsorships" },

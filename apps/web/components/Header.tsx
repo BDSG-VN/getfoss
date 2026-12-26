@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./Icon";
 import { LogoMark } from "./Sidebar";
-import { compact } from "@/lib/format";
+import { appTitle, compact } from "@/lib/format";
 import { AppIcon } from "./AppIcon";
 import { LanguagePicker } from "./LanguagePicker";
 import { useBarePath, useLocale } from "@/lib/useLocale";
@@ -127,7 +127,7 @@ export function Header({ repo }: { repo?: string }) {
               <li key={h.owner + h.name} role="option" aria-selected={i === active}>
                 <button type="button" className={i === active ? "on" : ""} onMouseEnter={() => setActive(i)} onClick={() => go(h)}>
                   <AppIcon icon={h.icon ?? undefined} name={h.name} platform={h.platform ?? undefined} className="sg-ic" />
-                  <span className="sg-t"><b translate="no">{h.name}</b><span>{h.desc || h.owner}</span></span>
+                  <span className="sg-t"><b translate="no">{appTitle(h.name)}</b><span>{h.desc || h.owner}</span></span>
                   <small>★ {compact(h.stars)}</small>
                 </button>
               </li>

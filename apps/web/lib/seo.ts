@@ -1,6 +1,7 @@
 import { SITE } from "./site";
 import { PLATFORMS, type PlatformId } from "./platforms";
 import type { App, Release } from "./github";
+import { appTitle } from "./format";
 
 export const abs = (path = "/") => `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
 
@@ -100,7 +101,7 @@ export function itemListSchema(name: string, apps: App[], path: string): Json {
         "@type": "ListItem",
         position: i + 1,
         url: abs(`/app/${a.owner}/${a.name}`),
-        name: a.name,
+        name: appTitle(a.name),
       })),
     },
   };
@@ -116,21 +117,23 @@ const CATEGORY: Record<PlatformId, string> = {
   web: "WebApplication",
 };
 
-export function appSchema(app: App, opts: { platforms: PlatformId[]; release: Release | null; icon?: string; downloadUrl?: string }): Json {
+export function appSchema(app: App, opts: { platforms: PlatformId[]; release: Release | null; icon?: string; downloadUrl?: string; rating?: { count: number; average: number } }): Json {
   const plats = opts.platforms.length ? opts.platforms : (["web"] as PlatformId[]);
   return {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "@id": `${abs(`/app/${app.owner}/${app.name}`)}#app`,
-    name: app.name,
+    name: appTitle(app.name),
+    alternateName: app.name,
     url: abs(`/app/${app.owner}/${app.name}`),
-    description: app.description || `${app.name}, an open-source app.`,
+    description: app.description || `${appTitle(app.name)}, an open-source app.`,
     applicationCategory: CATEGORY[plats[0]],
     operatingSystem: plats.map((p) => OS[p]).join(", "),
     ...(opts.release ? { softwareVersion: opts.release.tag, datePublished: opts.release.publishedAt || undefined } : {}),
     dateModified: app.pushedAt,
     ...(opts.icon ? { image: opts.icon, screenshot: opts.icon } : {}),
     ...(opts.downloadUrl ? { downloadUrl: opts.downloadUrl } : {}),
+    ...(opts.rating?.count ? { aggregateRating: { "@type": "AggregateRating", ratingValue: Number(opts.rating.average.toFixed(1)), ratingCount: opts.rating.count, bestRating: 5, worstRating: 1 } } : {}),
     license: app.license ? `https://spdx.org/licenses/${app.license}.html` : undefined,
     isAccessibleForFree: true,
     offers: { "@type": "Offer", price: 0, priceCurrency: "USD", availability: "https://schema.org/InStock" },
@@ -152,5 +155,5 @@ export function platformList(app: App): PlatformId[] {
 export function appDescription(app: App, plats: PlatformId[]): string {
   const where = plats.length ? ` for ${plats.map((p) => PLATFORMS[p].label).join(", ")}` : "";
   const base = app.description ? `${app.description.replace(/\s+/g, " ").trim()} ` : "";
-  return `${base}Download ${app.name}${where}: free, open-source (${app.license || "public repository"}). ★ ${app.stars.toLocaleString("en")} on GitHub.`.slice(0, 300);
+  return `${base}Download ${appTitle(app.name)}${where}: free, open-source (${app.license || "public repository"}). ★ ${app.stars.toLocaleString("en")} on GitHub.`.slice(0, 300);
 }

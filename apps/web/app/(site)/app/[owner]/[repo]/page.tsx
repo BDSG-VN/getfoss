@@ -30,8 +30,11 @@ import { ShareButton } from "@/components/ShareButton";
 import { DownloadRows, PrimaryDownload } from "@/components/PlatformFirst";
 import { writeupOf } from "@/lib/writeups";
 import { AboutApp } from "@/components/AboutApp";
+import { Glance } from "@/components/Glance";
+import { AppCommunity } from "@/components/community/AppCommunity";
+import { getReviews, listThreads, REVIEWS_TO_INDEX } from "@/lib/community";
 import { PLATFORMS, PLATFORM_ORDER, type PlatformId } from "@/lib/platforms";
-import { ago, bytes, compact, isRecent } from "@/lib/format";
+import { ago, appTitle, bytes, compact, isRecent } from "@/lib/format";
 
 export const revalidate = 3600; // built once and kept for an hour; the admin actions revalidate it sooner
 // no page is built ahead of time: each is built on its first visit, then kept (a route without this always runs per request)
@@ -51,19 +54,20 @@ export async function generateMetadata({ params }: { params: Promise<{ owner: st
   }
   const plats = platformList(app);
   const where = plats.length ? ` for ${plats.map((p) => PLATFORMS[p].label).join(", ")}` : "";
-  const title = `${app.name}${where}: free open-source download`;
+  const shown = appTitle(app.name);
+  const title = `${shown}${where}: free open-source download`;
   const description = appDescription(app, plats);
   const path = `/app/${app.owner}/${app.name}`;
   return {
     title,
     description,
-    keywords: [app.name, `${app.name} download`, `${app.name} open source`, ...app.topics.slice(0, 8)],
+    keywords: [shown, app.name, `${shown} download`, `${shown} open source`, ...app.topics.slice(0, 8)],
     alternates: { canonical: path },
     authors: [{ name: app.owner, url: `/developer/${app.owner}` }],
-    // only apps with a license and our own write-up are for search engines; the rest stay reachable
-    robots: app.license && writeupOf(app.fullName) ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { type: "website", url: path, title: `${app.name}${where}`, description, images: ["/og.png"] },
-    twitter: { card: "summary_large_image", title: `${app.name}${where}`, description },
+    // only apps with a license and either our own write-up or a few real reviews are for search engines; the rest stay reachable
+    robots: app.license && (writeupOf(app.fullName) || (await getReviews(app.fullName)).reviews.filter((r) => r.body.length >= 80).length >= REVIEWS_TO_INDEX) ? { index: true, follow: true } : { index: false, follow: true },
+    openGraph: { type: "website", url: path, title: `${shown}${where}`, description, images: ["/og.png"] },
+    twitter: { card: "summary_large_image", title: `${shown}${where}`, description },
   };
 }
 
@@ -88,6 +92,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
     getPlayPackage(owner, repo, !!release && !!pickAsset(release.assets, "android")),
   ]);
   const icon = catalogGet(app.fullName)?.icon ?? liveIcon;
+  const [reviews, threads] = await Promise.all([getReviews(app.fullName), listThreads({ repo: app.fullName })]);
   const cats = categoriesOf(app);
   const writeup = writeupOf(app.fullName);
   const showAds = !!writeup && !!app.license && adsAllowed(app); // ads only beside our own text
@@ -141,13 +146,13 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
     <>
       <JsonLd
         data={[
-          appSchema(app, { platforms: schemaPlats, release, icon, downloadUrl: held ? undefined : primary?.a.url }),
-          breadcrumbSchema([{ name: "Home", path: "/" }, { name: schemaPlats[0] ? PLATFORMS[schemaPlats[0]].label : "Apps", path: schemaPlats[0] ? `/platform/${schemaPlats[0]}` : "/" }, { name: app.name, path: `/app/${app.owner}/${app.name}` }]),
+          appSchema(app, { platforms: schemaPlats, release, icon, downloadUrl: held ? undefined : primary?.a.url, rating: reviews }),
+          breadcrumbSchema([{ name: "Home", path: "/" }, { name: schemaPlats[0] ? PLATFORMS[schemaPlats[0]].label : "Apps", path: schemaPlats[0] ? `/platform/${schemaPlats[0]}` : "/" }, { name: appTitle(app.name), path: `/app/${app.owner}/${app.name}` }]),
         ]}
       />
       {showAds && <AdSense />}
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`}>{app.owner}</Link><span>/</span><span className="cur" translate="no">{app.name}</span>
+        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`}>{app.owner}</Link><span>/</span><span className="cur" translate="no">{appTitle(app.name)}</span>
       </nav>
       <div className="detail">
         <div className="col">
@@ -157,7 +162,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
             {isRecent(app.pushedAt) && <span className="badge-up">UPDATED</span>}
             <AppIcon icon={icon} name={app.name} platform={platform} className="big-ic" />
             <div className="acts">
-              <ShareButton title={app.name} />
+              <ShareButton title={appTitle(app.name)} />
               <a href={app.url} target="_blank" rel="noreferrer" aria-label="View on GitHub"><Icon n="github" /></a>
               {app.homepage && <a href={app.homepage} target="_blank" rel="noreferrer" aria-label="Website"><Icon n="external" /></a>}
             </div>
@@ -165,13 +170,15 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               {app.stars > 0 && <span><Icon n="star" filled />{compact(app.stars)}</span>}
               {app.forks > 0 && <span><Icon n="fork" />{compact(app.forks)}</span>}
               <span><Icon n="clock" />{ago(app.pushedAt)}</span>
+              <a href="#community"><Icon n="chat" />{reviews.count ? `${reviews.average.toFixed(1)} / 5 (${reviews.count})` : "Review"}</a>
             </div>
-            <h1><span translate="no">{app.name}</span> <LicenseShield license={app.license} size={24} /></h1>
+            <h1><span translate="no">{appTitle(app.name)}</span> <LicenseShield license={app.license} size={24} /></h1>
             <p className="desc">{app.description || "No description provided."}</p>
             <div className="tags">{app.topics.slice(0, 10).map((t) => <Link key={t} href={`/search?q=${t}`} rel="nofollow" prefetch={false}>{t}</Link>)}</div>
           </article>
 
-          {writeup && <AboutApp name={app.name} w={writeup} />}
+          {writeup && <AboutApp name={appTitle(app.name)} w={writeup} />}
+          <Glance app={app} platforms={schemaPlats} version={release?.tag} released={release?.publishedAt} others={similar} steps={!writeup && !held} />
 
           {shots.length > 0 && (
             <section className="card pad o1 shots" aria-label="Screenshots">
@@ -180,7 +187,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                 {shots.map((u, i) => (
                   <a key={u} href={u} target="_blank" rel="noreferrer" aria-label={`Screenshot ${i + 1}`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={u} alt={`${app.name} screenshot ${i + 1}`} loading="lazy" referrerPolicy="no-referrer" />
+                    <img src={u} alt={`${appTitle(app.name)} screenshot ${i + 1}`} loading="lazy" referrerPolicy="no-referrer" />
                   </a>
                 ))}
               </div>
@@ -193,6 +200,8 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               <Expandable max={360}><Markdown>{release.body.slice(0, 20000)}</Markdown></Expandable>
             </section>
           )}
+
+          <AppCommunity repo={app.fullName} name={appTitle(app.name)} r={reviews} threads={threads} />
         </div>
 
         <aside className="col">
@@ -285,7 +294,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               <span className="cap">Similar</span>
               {similar.map((s) => (
                 <Link key={s.fullName} href={`/app/${s.owner}/${s.name}`}>
-                  <AppIcon icon={s.icon} name={s.name} platform={appPlatform(s)} className="sim-ic" /><span className="n"><span translate="no">{s.name}</span><LicenseShield license={s.license} /></span><small>★ {compact(s.stars)}</small>
+                  <AppIcon icon={s.icon} name={s.name} platform={appPlatform(s)} className="sim-ic" /><span className="n"><span translate="no">{appTitle(s.name)}</span><LicenseShield license={s.license} /></span><small>★ {compact(s.stars)}</small>
                 </Link>
               ))}
             </section>

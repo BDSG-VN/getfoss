@@ -3,6 +3,7 @@ import type { App } from "./github";
 import type { PlatformId } from "./platforms";
 import { autoCategories, isCategory, type CategoryId } from "./categories";
 import { runtime } from "./admin/runtime";
+import { SITE } from "./site";
 
 interface Catalog { generatedAt: string; apps: App[] }
 const catalog = raw as unknown as Catalog;
@@ -63,6 +64,9 @@ export function categoriesOf(a: Pick<App, "fullName" | "topics" | "description">
   return categoryOverride(a.fullName) ?? autoCategories(a);
 }
 
+const OWN = SITE.ownApps.map(lc);
+export const isOwn = (a: App) => OWN.includes(lc(a.fullName));
+
 /** What visitors see: hidden and blocked apps removed, admin description overrides applied, categories attached. */
 function visible(): App[] {
   const { o } = runtime();
@@ -87,11 +91,16 @@ export const PICK_MIN_STARS = 100;
 /** Good enough to promote: a license, a release and some use. Other featured apps stay listed, but in their normal place. */
 export const pickReady = (a: App) => !!a.license && !!a.version && a.stars >= PICK_MIN_STARS;
 
-/** Editor's picks: the admin's choices that are ready, in their order, then the standing picks. */
+/** Our own apps, in the order of SITE.ownApps. */
+export function catalogOwn(): App[] {
+  return visible().filter(isOwn).sort((a, b) => OWN.indexOf(lc(a.fullName)) - OWN.indexOf(lc(b.fullName)));
+}
+
+/** Editor's picks: our own apps, the admin's choices that are ready, in their order, then the standing picks. */
 export function catalogFeatured(n = 8): App[] {
   const v = visible();
-  const names = [...new Set([...runtime().o.featured, ...EDITOR_PICKS].map(lc))];
-  return names.map((f) => v.find((a) => lc(a.fullName) === f)).filter((a): a is App => !!a && pickReady(a)).slice(0, n);
+  const names = [...new Set([...OWN, ...runtime().o.featured, ...EDITOR_PICKS].map(lc))];
+  return names.map((f) => v.find((a) => lc(a.fullName) === f)).filter((a): a is App => !!a && (isOwn(a) || pickReady(a))).slice(0, n);
 }
 
 /** Apps with an active paid placement (labelled Sponsored). */
@@ -109,8 +118,8 @@ export function catalogPlatform(id: PlatformId, n: number): App[] {
   const feat = runtime().o.featured.map(lc);
   const spon = activeSponsors().map((s) => lc(s.repo));
   const list = visible().filter((a) => a.downloads?.[id]);
-  // paid placements first (labelled), then the admin's featured apps, then by stars (the catalog is already sorted by stars)
-  const rank = (a: App) => (spon.includes(lc(a.fullName)) ? 0 : feat.includes(lc(a.fullName)) && pickReady(a) ? 1 : 2);
+  // paid placements first (labelled), then our own apps, then the admin's featured apps, then by stars (the catalog is already sorted by stars)
+  const rank = (a: App) => (spon.includes(lc(a.fullName)) ? 0 : isOwn(a) ? 1 : feat.includes(lc(a.fullName)) && pickReady(a) ? 2 : 3);
   const ordered = [...list].sort((a, b) => rank(a) - rank(b));
   return ordered
     .slice(0, n)
@@ -152,11 +161,11 @@ export function catalogGet(fullName: string): App | undefined {
   return visible().find((a) => a.fullName.toLowerCase() === n);
 }
 
-/** Apps in a category, ranked like platform pages: sponsored, then featured, then by stars. */
+/** Apps in a category, ranked like platform pages: sponsored, then ours, then featured, then by stars. */
 export function catalogCategory(id: CategoryId, n = 2000, platform?: PlatformId): App[] {
   const feat = runtime().o.featured.map(lc);
   const spon = activeSponsors().map((s) => lc(s.repo));
-  const rank = (a: App) => (spon.includes(lc(a.fullName)) ? 0 : feat.includes(lc(a.fullName)) && pickReady(a) ? 1 : 2);
+  const rank = (a: App) => (spon.includes(lc(a.fullName)) ? 0 : isOwn(a) ? 1 : feat.includes(lc(a.fullName)) && pickReady(a) ? 2 : 3);
   return visible()
     .filter((a) => a.categories?.includes(id) && (!platform || a.downloads?.[platform]))
     .sort((a, b) => rank(a) - rank(b))

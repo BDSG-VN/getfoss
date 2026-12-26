@@ -1,3 +1,4 @@
+import { appTitle } from "@/lib/format";
 import { ensureRuntime } from "@/lib/admin/runtime";
 import type { Metadata } from "next";
 import Link from "@/components/Link";
@@ -66,7 +67,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <h2>Apps mentioned</h2>
           <ul>
             {picks.map((p) => (
-              <li key={p.repo}><Link href={`/app/${p.app!.owner}/${p.app!.name}`}>{p.app!.name}</Link>: {p.why}</li>
+              <li key={p.repo}><Link href={`/app/${p.app!.owner}/${p.app!.name}`}>{appTitle(p.app!.name)}</Link>: {p.why}</li>
             ))}
           </ul>
         </section>

@@ -26,6 +26,11 @@ export default async function Privacy() {
         <p>We also use {[s.ga4 && "Google Analytics", s.clarity && "Microsoft Clarity (heatmaps and session recordings)"].filter(Boolean).join(" and ")} to understand how the site is used. These services may set cookies, and are not loaded if you send Do Not Track.</p>
       )}
 
+      <h2>Reviews and community posts</h2>
+      <p>You can post without an account. We store and show what you write, the name you enter (or “Anonymous”), your star rating and the date. Please leave out personal details, because anyone can read posts and search engines may keep copies.</p>
+      <p>To stop spam, repeat votes and abuse, we keep a code made from your IP address with each post, “Helpful” vote and report. It can’t be read back as your address without our secret key, and we remove it from posts older than 90 days. If a writer is blocked for abuse, their code stays on the block list. Posts we hold back or turn down are deleted after 30 days.</p>
+      <p>Your browser’s local storage keeps the name you last used, a list of your posts and a random key that proves they are yours. With it you can delete a post yourself, using the Delete button under it. If you cleared your browser’s storage, write to us with the page address and we will remove the post.</p>
+
       {s.adsense && (
         <>
           <h2>Advertising</h2>

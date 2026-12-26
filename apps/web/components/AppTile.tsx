@@ -1,6 +1,6 @@
 import Link from "@/components/Link";
 import type { App } from "@/lib/github";
-import { bytes, compact, isRecent } from "@/lib/format";
+import { appTitle, bytes, compact, isRecent } from "@/lib/format";
 import { appPlatform } from "@/lib/icon";
 import { PLATFORMS, type PlatformId } from "@/lib/platforms";
 import { autoCategories, CATEGORIES } from "@/lib/categories";
@@ -27,13 +27,13 @@ export function AppTile({ app, platform, bare }: { app: App; platform?: Platform
   const cat = (app.categories ?? autoCategories(app))[0];
   return (
     <div className="card app-tile">
-      <Link prefetch={false} className="stretch" href={`/app/${app.owner}/${app.name}${platform ? `?p=${platform}` : ""}`} aria-label={`${app.name} details`} />
+      <Link prefetch={false} className="stretch" href={`/app/${app.owner}/${app.name}${platform ? `?p=${platform}` : ""}`} aria-label={`${appTitle(app.name)} details`} />
       {isRecent(app.pushedAt) && (
         <span className="upd" title="Recently updated"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" /></svg></span>
       )}
       {d?.file && d.size > 0 && <span className="size">{bytes(d.size)}</span>}
       <AppIcon icon={app.icon} name={app.name} platform={appPlatform(app, platform)} />
-      <span className="t"><span translate="no">{app.name}</span><LicenseShield license={app.license} /></span>
+      <span className="t"><span translate="no">{appTitle(app.name)}</span><LicenseShield license={app.license} /></span>
       <span className="v">{app.version ?? (app.stars > 0 ? `★ ${compact(app.stars)}` : "")}</span>
       <span className="c">{app.version && app.stars > 0 ? `★ ${compact(app.stars)} · ` : ""}<span translate="no">{app.language ?? app.license}</span></span>
       {cat !== "other" && <span className="cat-bdg"><Icon n={CATEGORIES[cat].icon} />{CATEGORIES[cat].label}</span>}

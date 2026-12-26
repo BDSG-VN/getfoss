@@ -3,6 +3,7 @@ import { IngestButton } from "@/components/admin/IngestButton";
 import { catalogDate, catalogEverything, catalogReady } from "@/lib/catalog";
 import { getAudit, getOverrides, getSubmissions } from "@/lib/admin/data";
 import { ensureRuntime, runtime } from "@/lib/admin/runtime";
+import { getPosts } from "@/lib/community";
 import { githubLimits } from "@/lib/admin/ops";
 import { weakPassword } from "@/lib/admin/auth";
 import { store } from "@/lib/admin/store";
@@ -13,7 +14,7 @@ export const metadata = { title: "Dashboard" };
 
 export default async function Dashboard() {
   await ensureRuntime();
-  const [limits, o, subs, log] = await Promise.all([githubLimits(), getOverrides(), getSubmissions(), getAudit()]);
+  const [limits, o, subs, log, posts] = await Promise.all([githubLimits(), getOverrides(), getSubmissions(), getAudit(), getPosts()]);
   const all = catalogEverything();
   const pending = subs.filter((s) => s.status === "pending").length;
   const extras = runtime().extras.length;
@@ -38,6 +39,7 @@ export default async function Dashboard() {
         <div className="card adm-stat"><b>{extras}</b><span>Added by hand</span></div>
         <div className="card adm-stat"><b>{o.blockedRepos.length + o.blockedOwners.length}</b><span>Blocked</span></div>
         <Link href="/admin/submissions" className="card adm-stat link-card"><b>{pending}</b><span>Pending submissions</span></Link>
+        <Link href="/admin/community" className="card adm-stat link-card"><b>{posts.filter((p) => p.status === "pending").length}</b><span>Posts to check</span></Link>
       </section>
 
       <div className="adm-cols">

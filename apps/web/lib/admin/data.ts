@@ -1,6 +1,7 @@
 import { currentAdmin } from "./auth";
 import { store } from "./store";
 import type { App } from "../github";
+import type { Writeup } from "../writeups";
 
 export interface Overrides {
   hidden: string[]; // fullName
@@ -45,6 +46,9 @@ export const getExtras = async (): Promise<App[]> => (await store.get<App[]>("ex
 export const saveExtras = (a: App[]) => store.set("extras", a);
 export const getSubmissions = async (): Promise<Submission[]> => (await store.get<Submission[]>("submissions")) ?? [];
 export const saveSubmissions = (s: Submission[]) => store.set("submissions", s.slice(-500));
+/** App overviews written in the admin panel, by lower-case "owner/name". */
+export const getWriteups = async (): Promise<Record<string, Writeup>> => (await store.get<Record<string, Writeup>>("writeups")) ?? {};
+export const saveWriteups = (w: Record<string, Writeup>) => store.set("writeups", w);
 export const getAudit = async (): Promise<AuditEntry[]> => (await store.get<AuditEntry[]>("audit")) ?? [];
 export async function audit(action: string, target?: string, by?: string) {
   const list = await getAudit();

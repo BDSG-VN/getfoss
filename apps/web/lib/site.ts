@@ -8,7 +8,9 @@ export const SITE = {
   repo: "https://github.com/Setups-Works/getfoss",
   /** public contact address */
   email: "nitheeraj1@gmail.com",
-  updated: "25 December 2026",
+  updated: "27 December 2026",
+  /** Our own apps: first in lists and picks, in this order. */
+  ownApps: ["Setups-Works/Naazhi", "nitheeshdr/openwidget-ai"],
   /** Products built by Setups Works / its maintainers: always in the sitemap, even before they meet the catalog's star bar. */
   products: ["Setups-Works/Naazhi", "nitheeshdr/AI-Expense-Tracker-App"],
 };

@@ -233,3 +233,74 @@ export async function removeSponsor(f: FormData) {
   await audit("sponsor-remove", s.repo);
   changed();
 }
+
+/** Approve, reject, delete, pin, close or block, from the Community page. */
+export async function moderate(f: FormData) {
+  await requireAdmin();
+  const { getCommunitySettings, saveCommunitySettings, update, without } = await import("@/lib/community");
+  const id = str(f, "id"), decision = str(f, "decision");
+  const post = await update((posts) => {
+    const p = posts.find((x) => x.id === id);
+    if (!p) return { posts: null, result: null };
+    const at = new Date().toISOString();
+    if (decision === "approve") { Object.assign(p, { status: "live", checked: true, decidedAt: at, reports: [] }); delete p.why; }
+    else if (decision === "reject" || decision === "block") Object.assign(p, { status: "rejected", decidedAt: at });
+    else if (decision === "delete") return { posts: without(posts, id), result: p };
+    else if (decision === "pin" && p.kind === "thread") p.pinned = !p.pinned;
+    else if (decision === "lock" && p.kind === "thread") p.locked = !p.locked;
+    else return { posts: null, result: null };
+    return { posts, result: p };
+  });
+  if (!post) return;
+  if (decision === "block" && post.who) {
+    const s = await getCommunitySettings();
+    if (!s.blocked.includes(post.who)) await saveCommunitySettings({ ...s, blocked: [...s.blocked, post.who] });
+  }
+  await audit(`post-${decision}`, `${post.kind} by ${post.name}${post.repo ? ` · ${post.repo}` : ""}`);
+  if (post.repo) revalidatePath(`/app/${post.repo}`);
+  revalidatePath("/sitemap.xml");
+  revalidatePath("/admin/community");
+}
+
+export async function saveCommunity(f: FormData) {
+  await requireAdmin();
+  const { getCommunitySettings, saveCommunitySettings } = await import("@/lib/community");
+  const s = await getCommunitySettings();
+  await saveCommunitySettings({ open: f.get("open") === "on", review: f.get("review") === "on", blocked: f.get("unblock") === "on" ? [] : s.blocked });
+  await audit("community-settings");
+  revalidatePath("/admin/community");
+}
+
+export async function saveWriteup(_prev: { ok?: string; error?: string } | undefined, f: FormData): Promise<{ ok?: string; error?: string }> {
+  await requireAdmin();
+  const { copiedLines, readmeText } = await import("@/lib/admin/facts");
+  const { getWriteups, saveWriteups } = await import("@/lib/admin/data");
+  const app = str(f, "app");
+  if (!REPO_RE.test(app)) return { error: "Unknown app." };
+  const text = (k: string) => str(f, k).replace(/\r/g, "").slice(0, 6000);
+  const lines = (k: string) => text(k).split("\n").map((l) => l.replace(/^\s*(?:[-*•]|\d+\.)\s+/, "").trim()).filter(Boolean);
+  const w = { about: text("about").split(/\n\s*\n/).map((p) => p.replace(/\s+/g, " ").trim()).filter(Boolean), features: lines("features").slice(0, 10), who: text("who").replace(/\s+/g, " "), setup: lines("setup").slice(0, 10), compare: text("compare").replace(/\s+/g, " "), reviewed: new Date().toISOString().slice(0, 10) };
+  if (w.about.join(" ").length < 250) return { error: "About is too short: write at least 250 characters." };
+  if (w.features.length < 3 || w.setup.length < 2) return { error: "Add at least 3 features and 2 first steps." };
+  if (w.who.length < 60 || w.compare.length < 100) return { error: "Say who it is for (60 characters or more) and how it compares (100 or more)." };
+  const all = [...w.about, ...w.features, w.who, ...w.setup, w.compare];
+  if (all.some((l) => l.includes("TODO"))) return { error: "Replace every TODO first." };
+  const copied = copiedLines(all, await readmeText(app));
+  if (copied.length) return { error: `Still the README’s own words. Say it your way: “${copied[0].slice(0, 90)}”${copied.length > 1 ? ` and ${copied.length - 1} more` : ""}.` };
+  await saveWriteups({ ...(await getWriteups()), [app.toLowerCase()]: w });
+  await audit("writeup", app);
+  changed();
+  return { ok: "Published. The app’s page can now be indexed and is in the sitemap." };
+}
+
+export async function removeWriteup(f: FormData) {
+  await requireAdmin();
+  const { getWriteups, saveWriteups } = await import("@/lib/admin/data");
+  const app = str(f, "app").toLowerCase();
+  const all = await getWriteups();
+  if (!all[app]) return;
+  delete all[app];
+  await saveWriteups(all);
+  await audit("writeup-remove", app);
+  changed();
+}

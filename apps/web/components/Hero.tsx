@@ -5,7 +5,7 @@ import { Icon } from "./Icon";
 import { LogoMark } from "./Sidebar";
 import { AppIcon } from "./AppIcon";
 
-export interface Slide { over: string; title: string; cta: string; href: string; bg: string; logo?: boolean; img?: string; light?: boolean; connect?: { label: string; items: string[] }; tags?: string[] }
+export interface Slide { over: string; title: string; cta: string; href: string; bg: string; logo?: boolean; img?: string; light?: boolean; /** blue text and button on a light slide, instead of green */ blue?: boolean; connect?: { label: string; items: string[] }; tags?: string[] }
 
 export function Hero({ slides }: { slides: Slide[] }) {
   const root = useRef<HTMLElement>(null);
@@ -92,7 +92,7 @@ export function Hero({ slides }: { slides: Slide[] }) {
         style={{ transform: `translateX(${-i * (w + 16) + dx}px)`, transition: dragging ? "none" : undefined }}
       >
         {slides.map((s, k) => (
-          <div key={k} className={"slide" + (k === i ? " on" : "") + (s.light ? " light" : "")} style={{ width: w, background: s.bg }} aria-hidden={k !== i}>
+          <div key={k} className={"slide" + (k === i ? " on" : "") + (s.light ? " light" : "") + (s.blue ? " blue" : "")} style={{ width: w, background: s.bg }} aria-hidden={k !== i}>
             <span style={{ position: "absolute", right: -80, top: -60, width: 520, height: 520, borderRadius: "50%", border: "70px solid rgba(255,255,255,.08)" }} />
             <span style={{ position: "absolute", right: 120, bottom: -160, width: 340, height: 340, borderRadius: "50%", background: "rgba(0,0,0,.08)" }} />
             <div className="slide-c">

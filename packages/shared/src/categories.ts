@@ -40,8 +40,8 @@ export const CATEGORIES: Record<CategoryId, Category> = {
   },
   media: {
     id: "media", label: "Music & video", icon: "play", bg: "linear-gradient(145deg,#FF7A8A,#D3264A)",
-    discover: ["music-player", "video-player", "youtube-downloader"],
-    blurb: "Open-source music players, video players, downloaders and streaming apps.",
+    discover: ["music-player", "video-player", "podcast"],
+    blurb: "Open-source music players, video players, podcast and streaming apps.",
     topics: ["music", "music-player", "audio", "audio-player", "player", "video", "video-player", "youtube", "youtube-dl", "yt-dlp", "downloader", "video-downloader", "streaming", "spotify", "ffmpeg", "exoplayer", "media3", "mpv", "iptv", "podcast", "podcasts", "jellyfin", "plex", "recording", "screen-recorder", "video-editor", "subtitles", "lyrics", "equalizer"],
     words: /\b(music|audio|video|player|youtube|stream\w*|podcasts?|media)\b/i,
   },

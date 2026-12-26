@@ -7,6 +7,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema, itemListSchema } from "@/lib/seo";
 import { Grid } from "@/components/AppTile";
 import { MoreGrid } from "@/components/MoreGrid";
+import { Advice } from "@/components/Advice";
+import { CATEGORY_GUIDES } from "@/lib/category-guides";
 import { catalogCategory } from "@/lib/catalog";
 import { CATEGORIES, CATEGORY_ORDER, isCategory } from "@/lib/categories";
 import { PLATFORMS, PLATFORM_ORDER, isPlatform } from "@/lib/platforms";
@@ -25,6 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${c.label}: open-source apps`,
     description: c.blurb,
     alternates: { canonical: `/category/${slug}` },
+    ...(CATEGORY_GUIDES[slug] ? {} : { robots: { index: false, follow: true } }),
     openGraph: { type: "website", url: `/category/${slug}`, title: `Open-source ${c.label.toLowerCase()} apps`, description: c.blurb, images: ["/og.png"] },
   };
 }
@@ -36,16 +39,17 @@ export default async function CategoryPage({ params, searchParams }: Props) {
   const platform = p && isPlatform(p) ? p : undefined;
   await ensureRuntime();
   const c = CATEGORIES[slug];
+  const g = CATEGORY_GUIDES[slug];
   // listed apps render at once; the grid then adds matching apps fetched live from GitHub
   const apps = catalogCategory(slug, 2000, platform);
   return (
     <>
       <JsonLd data={[itemListSchema(`Open-source ${c.label} apps`, apps, `/category/${slug}`), breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Categories", path: "/categories" }, { name: c.label, path: `/category/${slug}` }])]} />
-      <AdSense />
+      {g && slug !== "media" && <AdSense />}{/* never beside lists that can include downloaders */}
       <nav className="crumbs"><a href="/">Home</a><span>/</span><a href="/categories">Categories</a><span>/</span><span className="cur">{c.label}</span></nav>
       <section className="sec" style={{ marginTop: 24 }}>
         <div className="sec-h"><h1>{c.label} apps</h1><span style={{ fontSize: 14 }}>{apps.length} apps</span></div>
-        <p className="cat-sub">{c.blurb}</p>
+        <p className="cat-sub">{c.blurb}{g && ` ${g.intro}`}</p>
         <div className="chips cat-plats" aria-label="Platform">
           <Link href={`/category/${slug}`} className={"chip sm" + (!platform ? " on" : "")}>Any platform</Link>
           {PLATFORM_ORDER.map((id) => (
@@ -56,6 +60,7 @@ export default async function CategoryPage({ params, searchParams }: Props) {
           ? <MoreGrid key={platform ?? "all"} apps={apps} platform={platform} empty={`No ${c.label.toLowerCase()} apps${platform ? ` for ${PLATFORMS[platform].label}` : ""} yet.`} />
           : <Grid apps={apps} empty={`No ${c.label.toLowerCase()} apps yet.`} />}
       </section>
+      {g && <Advice title={`How to choose: ${c.label}`} points={g.points} apps={apps} guides={g.guides} />}
     </>
   );
 }

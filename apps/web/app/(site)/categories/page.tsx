@@ -18,6 +18,7 @@ export default async function Categories() {
     <>
       <section className="sec" style={{ marginTop: 24 }}>
         <div className="sec-h"><h1>App categories</h1></div>
+        <p className="cat-sub">Not sure where to look? Each category page lists its apps and explains what to check before you choose one. An app can be in more than one category.</p>
         <div className="cat-grid">
           {CATEGORY_ORDER.filter((id) => counts[id]).map((id) => (
             <Link key={id} href={`/category/${id}`} className="card cat-tile">
@@ -31,6 +32,7 @@ export default async function Categories() {
       </section>
       <section className="sec">
         <div className="sec-h"><h2>Platforms</h2></div>
+        <p className="cat-sub">Start here if the device matters most. These pages show only apps with a file for that system, and how to install it.</p>
         <div className="cat-grid">
           {PLATFORM_ORDER.map((id) => (
             <Link key={id} href={`/platform/${id}`} className="card cat-tile">
