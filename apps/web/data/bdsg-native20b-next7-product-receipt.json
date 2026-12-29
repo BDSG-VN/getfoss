@@ -1,0 +1,364 @@
+[
+  {
+    "repo": "rikkahub/rikkahub",
+    "app_title": "RikkaHub",
+    "source_commit": "94a1c7f2e6b99ed03b3127b3f95956f9409e10ba",
+    "root_license_url": "https://raw.githubusercontent.com/rikkahub/rikkahub/94a1c7f2e6b99ed03b3127b3f95956f9409e10ba/LICENSE",
+    "root_license_sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "art_license": "AGPL-3.0",
+    "art_notice_url": "https://raw.githubusercontent.com/rikkahub/rikkahub/94a1c7f2e6b99ed03b3127b3f95956f9409e10ba/LICENSE",
+    "icon_url": "/publisher-icons/rikkahub-rikkahub.png",
+    "icon_source": "https://raw.githubusercontent.com/rikkahub/rikkahub/94a1c7f2e6b99ed03b3127b3f95956f9409e10ba/docs/icon.png",
+    "icon_sha256": "1601fc691a7fc97a3f609fb138871e7cfa90f6ac222ea665cc1b9dc1af4aa719",
+    "release_url": "https://github.com/rikkahub/rikkahub/releases/tag/3.5.0",
+    "files": [
+      {
+        "name": "rikkahub-3.5.0-arm64-v8a.apk",
+        "url": "https://github.com/rikkahub/rikkahub/releases/download/3.5.0/rikkahub-3.5.0-arm64-v8a.apk",
+        "head200": true,
+        "size": 17614310,
+        "platform": "android",
+        "id": 966164985,
+        "sha256": "65d5e93039e819283b973180ba0e1a6422d999cf312b8b5fba852ec5118e279b"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0188-rikkahub-rikkahub",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "VSCodium/vscodium",
+    "app_title": "VSCodium",
+    "source_commit": "822731d026fbdad499a488542b56c96c08e9e68d",
+    "root_license_url": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/LICENSE",
+    "root_license_sha256": "2fa3f8948a0a17ea30b62845caf1ee8aae8b55b5417273920ca2df2642209e0e",
+    "art_license": "MIT",
+    "art_notice_url": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/LICENSE",
+    "icon_url": "/publisher-icons/vscodium-vscodium.ico",
+    "icon_source": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/src/stable/resources/server/favicon.ico",
+    "icon_sha256": "1ef526a458ddf66003b0d53b26660d10b81778cea647200abbcfebab48e86a28",
+    "release_url": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17232",
+    "files": [
+      {
+        "name": "VSCodium-1.143.17232-anylinux-aarch64.AppImage",
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-aarch64.AppImage",
+        "head200": true,
+        "size": 187328893,
+        "platform": "linux",
+        "id": 684649036,
+        "sha256": "701c988558e8b597bc368bd891cd17f46c223e1645996c9266340f2b20a8e101"
+      },
+      {
+        "name": "VSCodiumSetup-arm64-1.143.17232.exe",
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-arm64-1.143.17232.exe",
+        "head200": true,
+        "size": 154985064,
+        "platform": "windows",
+        "id": 684593769,
+        "sha256": "cf9ab1c973c5458ed538c23cbb45e3e7a4ded0a723a90e4805f7518de777a604"
+      },
+      {
+        "name": "VSCodiumSetup-x64-1.143.17232.exe",
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe",
+        "head200": true,
+        "size": 164378472,
+        "platform": "windows",
+        "id": 684579252,
+        "sha256": "012125ae30f70d1c2f6366ec8c47aa0e293f0e799b704c0eb3721089f69bbdca"
+      },
+      {
+        "name": "VSCodium-1.143.17232-anylinux-x86_64.AppImage",
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-x86_64.AppImage",
+        "head200": true,
+        "size": 194749973,
+        "platform": "linux",
+        "id": 684648114,
+        "sha256": "6f4e6192624f345c6f8f7fe543e6c98c6c928da63a32f3d48e4a49c2a44f2c95"
+      },
+      {
+        "name": "VSCodium-darwin-x64-1.143.17232.zip",
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-x64-1.143.17232.zip",
+        "head200": true,
+        "size": 215768189,
+        "platform": "macos",
+        "id": 684575194,
+        "sha256": "6f11e188a16decf417623a94593370ee87fc40445d09c0ff49e30af57a5087f5"
+      },
+      {
+        "name": "VSCodium-darwin-arm64-1.143.17232.zip",
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-arm64-1.143.17232.zip",
+        "head200": true,
+        "size": 208196082,
+        "platform": "macos",
+        "id": 684489107,
+        "sha256": "ade8f5e0ebf47e5ea9e2478844f150c68e43def192b6f8be05d0329d25ec0917"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0720-vscodium-vscodium",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "zen-browser/desktop",
+    "app_title": "Zen Browser",
+    "source_commit": "7b33ee9f281524f408ed9c57a6f502b4f33955a4",
+    "root_license_url": "https://raw.githubusercontent.com/zen-browser/desktop/7b33ee9f281524f408ed9c57a6f502b4f33955a4/LICENSE",
+    "root_license_sha256": "c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30",
+    "art_license": "MPL-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/zen-browser/desktop/7b33ee9f281524f408ed9c57a6f502b4f33955a4/LICENSE",
+    "icon_url": "/publisher-icons/zen-browser-desktop.png",
+    "icon_source": "https://raw.githubusercontent.com/zen-browser/desktop/7b33ee9f281524f408ed9c57a6f502b4f33955a4/configs/branding/release/logo.png",
+    "icon_sha256": "9e27e02a924c73c0101757aa6f726ec6a91f7e908bcc900e9a4dab2c8cd3e61a",
+    "release_url": "https://github.com/zen-browser/desktop/releases/tag/1.28b",
+    "files": [
+      {
+        "name": "zen-x86_64.AppImage",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen-x86_64.AppImage",
+        "head200": true,
+        "size": 151627904,
+        "platform": "linux",
+        "id": 930903155,
+        "sha256": "086eb590a4baac086b65cf93e572acccfc877fc3eec4ecc9255bff5458a01f33"
+      },
+      {
+        "name": "zen.installer-arm64.exe",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.installer-arm64.exe",
+        "head200": true,
+        "size": 115537264,
+        "platform": "windows",
+        "id": 930903145,
+        "sha256": "55fcdef99c91655508675b41ddc75380a1632547b12ace12a1c3d007b2ce42ef"
+      },
+      {
+        "name": "zen.macos-universal.dmg",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.macos-universal.dmg",
+        "head200": true,
+        "size": 244772924,
+        "platform": "macos",
+        "id": 930903147,
+        "sha256": "16a9a3919fc8c57df82044066099a216dc8d27662caeec238f977e8c39810958"
+      },
+      {
+        "name": "zen.installer.exe",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.installer.exe",
+        "head200": true,
+        "size": 121100872,
+        "platform": "windows",
+        "id": 930903140,
+        "sha256": "5f29eb21ebc749bda9d576b6dc0145c1218dab2ce83c2410ac7c06fff45c2f17"
+      },
+      {
+        "name": "zen-aarch64.AppImage",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen-aarch64.AppImage",
+        "head200": true,
+        "size": 139252672,
+        "platform": "linux",
+        "id": 930903138,
+        "sha256": "e944137a1bde821b73866f1cf818c4b79c571926de6ecdf6337f2568168fa629"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0543-zen-browser-desktop",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "Fincept-Corporation/FinceptTerminal",
+    "app_title": "Fincept Terminal",
+    "source_commit": "cb5f4c75d4a172a6661873c09cbcbe245c768e72",
+    "root_license_url": "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/cb5f4c75d4a172a6661873c09cbcbe245c768e72/LICENSE",
+    "root_license_sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "art_license": "AGPL-3.0",
+    "art_notice_url": "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/cb5f4c75d4a172a6661873c09cbcbe245c768e72/LICENSE",
+    "icon_url": "/publisher-icons/fincept-corporation-finceptterminal.ico",
+    "icon_source": "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/cb5f4c75d4a172a6661873c09cbcbe245c768e72/fincept_icon.ico",
+    "icon_sha256": "fa2f1c0104b333c0602818a46b0452aede790607ea20d47c2a6dc729ed620059",
+    "release_url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/tag/v4.5.4",
+    "files": [
+      {
+        "name": "FinceptTerminal-4.5.4-macos-arm64-setup.dmg",
+        "url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-macos-arm64-setup.dmg",
+        "head200": true,
+        "size": 310444101,
+        "platform": "macos",
+        "id": 965291977,
+        "sha256": "228e574b182443e114e952173133990f3443be89f59be601d4c642f5043744c1"
+      },
+      {
+        "name": "FinceptTerminal-4.5.4-linux-x64.deb",
+        "url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-linux-x64.deb",
+        "head200": true,
+        "size": 209016808,
+        "platform": "linux",
+        "id": 965291973,
+        "sha256": "5996d52e75d18c0ba4a541ed4004734fb07baf538bee213edb1b832561b07d64"
+      },
+      {
+        "name": "FinceptTerminal-4.5.4-windows-x64-setup.exe",
+        "url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-windows-x64-setup.exe",
+        "head200": true,
+        "size": 224414041,
+        "platform": "windows",
+        "id": 965291948,
+        "sha256": "c288d7553e6c22f9925e18f23ada4f2c1318f787c29257822fa1777ec3f5681b"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0705-fincept-corporation-finceptterminal",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "steipete/CodexBar",
+    "app_title": "CodexBar",
+    "source_commit": "4fe80b9893462a85ea3a472f76afdcba2d913a27",
+    "root_license_url": "https://raw.githubusercontent.com/steipete/CodexBar/4fe80b9893462a85ea3a472f76afdcba2d913a27/LICENSE",
+    "root_license_sha256": "14293556b79940745123d0160c71d27ed0e9fe9b8a848093f3ed78f4853caafe",
+    "art_license": "MIT",
+    "art_notice_url": "https://raw.githubusercontent.com/steipete/CodexBar/4fe80b9893462a85ea3a472f76afdcba2d913a27/LICENSE",
+    "icon_url": "/publisher-icons/steipete-codexbar.png",
+    "icon_source": "https://raw.githubusercontent.com/steipete/CodexBar/4fe80b9893462a85ea3a472f76afdcba2d913a27/Icon.icon/Assets/codexbar.png",
+    "icon_sha256": "511a2ff379a774214d3cb6183f85d7d773be4c43843d981017b6e1aa676e4fdf",
+    "release_url": "https://github.com/steipete/CodexBar/releases/tag/v0.88.3",
+    "files": [
+      {
+        "name": "CodexBar-macos-universal-0.88.3.zip",
+        "url": "https://github.com/steipete/CodexBar/releases/download/v0.88.3/CodexBar-macos-universal-0.88.3.zip",
+        "head200": true,
+        "size": 89724896,
+        "platform": "macos",
+        "id": 933682881,
+        "sha256": "bfe48cd1132746d1dc79897cb6e1f369d2a05249f4e5b52c2d6508554feb325c"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0957-steipete-codexbar",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "godotengine/godot",
+    "app_title": "Godot Engine",
+    "source_commit": "b729a56c899680fdc5093270d727c5c8f31479a9",
+    "root_license_url": "https://raw.githubusercontent.com/godotengine/godot/b729a56c899680fdc5093270d727c5c8f31479a9/LICENSE.txt",
+    "root_license_sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+    "art_license": "CC BY 4.0, Andrea Calabro 2017",
+    "art_notice_url": "https://raw.githubusercontent.com/godotengine/godot/b729a56c899680fdc5093270d727c5c8f31479a9/misc/logo/LICENSE.txt",
+    "icon_url": "/publisher-icons/godotengine-godot.png",
+    "icon_source": "https://raw.githubusercontent.com/godotengine/godot/b729a56c899680fdc5093270d727c5c8f31479a9/misc/logo/icon.png",
+    "icon_sha256": "4c7157447b020ecb1a0cb755fe0569620247bf5def9f7c4409f063ac479509a9",
+    "release_url": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
+    "files": [
+      {
+        "name": "Godot_v4.8-stable_macos.x86_64.zip",
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip",
+        "head200": true,
+        "size": 73182159,
+        "platform": "macos",
+        "id": 861925682,
+        "sha256": "257f25b6b488a922db01ada7bb417284d77b8655cde27bb7f52a2835db39fdde"
+      },
+      {
+        "name": "Godot_v4.8-stable_android_editor.apk",
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
+        "head200": true,
+        "size": 627086184,
+        "platform": "android",
+        "id": 861916153,
+        "sha256": "00ca2ea2ba75153bc5177f1a5fb662eacdc58dfab94981d3b712a285dfe08149"
+      },
+      {
+        "name": "Godot_v4.8-stable_macos.arm64.zip",
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip",
+        "head200": true,
+        "size": 66346009,
+        "platform": "macos",
+        "id": 861925209,
+        "sha256": "dfeed8673bc0795672fd895cec7ec0b0a7fe11185b1bff75cfe9883af6f1868a"
+      },
+      {
+        "name": "Godot_v4.8-stable_linux.x86_64.zip",
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip",
+        "head200": true,
+        "size": 66987858,
+        "platform": "linux",
+        "id": 861925171,
+        "sha256": "df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893"
+      },
+      {
+        "name": "Godot_v4.8-stable_win64.exe.zip",
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+        "head200": true,
+        "size": 70001334,
+        "platform": "windows",
+        "id": 861927700,
+        "sha256": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001"
+      },
+      {
+        "name": "Godot_v4.8-stable_linux.arm64.zip",
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip",
+        "head200": true,
+        "size": 63653579,
+        "platform": "linux",
+        "id": 861923305,
+        "sha256": "0d9b5588338eec74d190e0b48f2c5667a67dbfc6571be2ef1372a1363fdda8eb"
+      },
+      {
+        "name": "Godot_v4.8-stable_windows_arm64.exe.zip",
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip",
+        "head200": true,
+        "size": 70380193,
+        "platform": "windows",
+        "id": 861928052,
+        "sha256": "3fa3b3305fc8b419947a8e08a9cba71dd373ad1787434cc4999577090b633af5"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0250-godotengine-godot",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "nomic-ai/gpt4all",
+    "app_title": "GPT4All",
+    "source_commit": "b666d16db5aeab8b91aaf7963adcee9c643734d7",
+    "root_license_url": "https://raw.githubusercontent.com/nomic-ai/gpt4all/b666d16db5aeab8b91aaf7963adcee9c643734d7/LICENSE.txt",
+    "root_license_sha256": "e06bec576945c1ab4cca000d6b2fe35987c2267a0eaf292bc58bd16a54000e1b",
+    "art_license": "MIT",
+    "art_notice_url": "https://raw.githubusercontent.com/nomic-ai/gpt4all/b666d16db5aeab8b91aaf7963adcee9c643734d7/LICENSE.txt",
+    "icon_url": "/publisher-icons/nomic-ai-gpt4all.svg",
+    "icon_source": "https://raw.githubusercontent.com/nomic-ai/gpt4all/b666d16db5aeab8b91aaf7963adcee9c643734d7/gpt4all-chat/icons/gpt4all.svg",
+    "icon_sha256": "2c449520c6f9eed1433dc87dcc2808f8bfe999ceed6a7ebc3c8db56266c8a844",
+    "release_url": "https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0",
+    "files": [
+      {
+        "name": "gpt4all-installer-linux-v3.10.0.run",
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-linux-v3.10.0.run",
+        "head200": true,
+        "size": 732745048,
+        "platform": "linux",
+        "id": 232245012,
+        "sha256": ""
+      },
+      {
+        "name": "gpt4all-installer-macos-v3.10.0.dmg",
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-macos-v3.10.0.dmg",
+        "head200": true,
+        "size": 319600812,
+        "platform": "macos",
+        "id": 232245181,
+        "sha256": ""
+      },
+      {
+        "name": "gpt4all-installer-win64-arm-v3.10.0.exe",
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-win64-arm-v3.10.0.exe",
+        "head200": true,
+        "size": 318116056,
+        "platform": "windows",
+        "id": 232245346,
+        "sha256": ""
+      },
+      {
+        "name": "gpt4all-installer-win64-v3.10.0.exe",
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-win64-v3.10.0.exe",
+        "head200": true,
+        "size": 744456856,
+        "platform": "windows",
+        "id": 232245078,
+        "sha256": ""
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0343-nomic-ai-gpt4all",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  }
+]

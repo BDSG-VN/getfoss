@@ -4553,5 +4553,274 @@
     },
     "icon": "/publisher-icons/tinyhumansai-openhuman.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "rikkahub",
+    "name": "rikkahub",
+    "fullName": "rikkahub/rikkahub",
+    "description": "Android chat client for multiple model providers. Publisher ARM64 APK; configure models and credentials as needed.",
+    "stars": 9808,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "ai",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "Kotlin",
+    "homepage": "https://github.com/rikkahub/rikkahub",
+    "url": "https://github.com/rikkahub/rikkahub",
+    "pushedAt": "",
+    "version": "3.5.0",
+    "downloads": {
+      "android": {
+        "size": 17614310,
+        "name": "rikkahub-3.5.0-arm64-v8a.apk",
+        "file": true,
+        "url": "https://github.com/rikkahub/rikkahub/releases/download/3.5.0/rikkahub-3.5.0-arm64-v8a.apk"
+      }
+    },
+    "icon": "/publisher-icons/rikkahub-rikkahub.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "VSCodium",
+    "name": "vscodium",
+    "fullName": "VSCodium/vscodium",
+    "description": "Community open-source builds of the VS Code editor. Official Windows, macOS and Linux VSCodium packages; distinct from Microsoft-branded VS Code.",
+    "stars": 34644,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "code-editor",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Shell",
+    "homepage": "https://github.com/VSCodium/vscodium",
+    "url": "https://github.com/VSCodium/vscodium",
+    "pushedAt": "",
+    "version": "1.143.17232",
+    "downloads": {
+      "macos": {
+        "size": 215768189,
+        "name": "VSCodium-darwin-x64-1.143.17232.zip",
+        "file": true,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-x64-1.143.17232.zip"
+      },
+      "linux": {
+        "size": 194749973,
+        "name": "VSCodium-1.143.17232-anylinux-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 164378472,
+        "name": "VSCodiumSetup-x64-1.143.17232.exe",
+        "file": true,
+        "url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe"
+      }
+    },
+    "icon": "/publisher-icons/vscodium-vscodium.ico",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "zen-browser",
+    "name": "desktop",
+    "fullName": "zen-browser/desktop",
+    "description": "Desktop web browser built on Firefox technology. Official publisher beta 1.28b packages for Linux, macOS and Windows; beta is not a stable-release claim.",
+    "stars": 46658,
+    "forks": 0,
+    "license": "MPL-2.0",
+    "topics": [
+      "web-browser",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://github.com/zen-browser/desktop",
+    "url": "https://github.com/zen-browser/desktop",
+    "pushedAt": "",
+    "version": "1.28b",
+    "downloads": {
+      "macos": {
+        "size": 244772924,
+        "name": "zen.macos-universal.dmg",
+        "file": true,
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.macos-universal.dmg"
+      },
+      "linux": {
+        "size": 151627904,
+        "name": "zen-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 115537264,
+        "name": "zen.installer-arm64.exe",
+        "file": true,
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.installer-arm64.exe"
+      }
+    },
+    "icon": "/publisher-icons/zen-browser-desktop.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "Fincept-Corporation",
+    "name": "FinceptTerminal",
+    "fullName": "Fincept-Corporation/FinceptTerminal",
+    "description": "Desktop financial data and market research terminal. Official publisher files for Windows, Linux and macOS; no trading recommendation or performance guarantee.",
+    "stars": 35206,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "finance",
+      "research"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://github.com/Fincept-Corporation/FinceptTerminal",
+    "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+    "pushedAt": "",
+    "version": "4.5.4",
+    "downloads": {
+      "macos": {
+        "size": 310444101,
+        "name": "FinceptTerminal-4.5.4-macos-arm64-setup.dmg",
+        "file": true,
+        "url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-macos-arm64-setup.dmg"
+      },
+      "linux": {
+        "size": 209016808,
+        "name": "FinceptTerminal-4.5.4-linux-x64.deb",
+        "file": true,
+        "url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-linux-x64.deb"
+      },
+      "windows": {
+        "size": 224414041,
+        "name": "FinceptTerminal-4.5.4-windows-x64-setup.exe",
+        "file": true,
+        "url": "https://github.com/Fincept-Corporation/FinceptTerminal/releases/download/v4.5.4/FinceptTerminal-4.5.4-windows-x64-setup.exe"
+      }
+    },
+    "icon": "/publisher-icons/fincept-corporation-finceptterminal.ico",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "steipete",
+    "name": "CodexBar",
+    "fullName": "steipete/CodexBar",
+    "description": "Desktop status and usage monitor for AI coding tools. Official macOS universal application ZIP; Linux companion and CLI are separately available on publisher release page.",
+    "stars": 23972,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "developer-tools",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "Swift",
+    "homepage": "https://github.com/steipete/CodexBar",
+    "url": "https://github.com/steipete/CodexBar",
+    "pushedAt": "",
+    "version": "0.88.3",
+    "downloads": {
+      "macos": {
+        "size": 89724896,
+        "name": "CodexBar-macos-universal-0.88.3.zip",
+        "file": true,
+        "url": "https://github.com/steipete/CodexBar/releases/download/v0.88.3/CodexBar-macos-universal-0.88.3.zip"
+      }
+    },
+    "icon": "/publisher-icons/steipete-codexbar.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "godotengine",
+    "name": "godot",
+    "fullName": "godotengine/godot",
+    "description": "Open-source game development editor and engine. Official standard non-.NET editor packages for Windows, Linux, macOS and Android. Logo copyright Andrea Calabro 2017, CC BY 4.0; no endorsement.",
+    "stars": 123164,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "game-engine",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://github.com/godotengine/godot",
+    "url": "https://github.com/godotengine/godot",
+    "pushedAt": "",
+    "version": "4.8-stable",
+    "downloads": {
+      "android": {
+        "size": 627086184,
+        "name": "Godot_v4.8-stable_android_editor.apk",
+        "file": true,
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk"
+      },
+      "macos": {
+        "size": 73182159,
+        "name": "Godot_v4.8-stable_macos.x86_64.zip",
+        "file": true,
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip"
+      },
+      "linux": {
+        "size": 66987858,
+        "name": "Godot_v4.8-stable_linux.x86_64.zip",
+        "file": true,
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip"
+      },
+      "windows": {
+        "size": 70380193,
+        "name": "Godot_v4.8-stable_windows_arm64.exe.zip",
+        "file": true,
+        "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip"
+      }
+    },
+    "icon": "/publisher-icons/godotengine-godot.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "nomic-ai",
+    "name": "gpt4all",
+    "fullName": "nomic-ai/gpt4all",
+    "description": "Desktop local language-model client. Official Linux, macOS and Windows installer files; models and platform requirements vary. No models or external provider credentials are supplied by BDSG.",
+    "stars": 77333,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "ai",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://github.com/nomic-ai/gpt4all",
+    "url": "https://github.com/nomic-ai/gpt4all",
+    "pushedAt": "",
+    "version": "3.10.0",
+    "downloads": {
+      "macos": {
+        "size": 319600812,
+        "name": "gpt4all-installer-macos-v3.10.0.dmg",
+        "file": true,
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-macos-v3.10.0.dmg"
+      },
+      "linux": {
+        "size": 732745048,
+        "name": "gpt4all-installer-linux-v3.10.0.run",
+        "file": true,
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-linux-v3.10.0.run"
+      },
+      "windows": {
+        "size": 318116056,
+        "name": "gpt4all-installer-win64-arm-v3.10.0.exe",
+        "file": true,
+        "url": "https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-win64-arm-v3.10.0.exe"
+      }
+    },
+    "icon": "/publisher-icons/nomic-ai-gpt4all.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

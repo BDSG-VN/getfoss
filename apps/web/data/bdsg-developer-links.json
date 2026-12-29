@@ -54,5 +54,13 @@
     "public_verified": true,
     "upstream_commit": "3d6dfd5d470b255be1f9369638a5f8f2346f8b6a",
     "public_verified_at": "2026-12-29T19:25:16Z"
+  },
+  {
+    "repo_key": "lutzroeder/netron",
+    "repo_url": "https://developer.bdsg.vn/BDSG/netron",
+    "clone_url": "https://developer.bdsg.vn/BDSG/netron.git",
+    "public_verified": true,
+    "upstream_commit": "a85e6a03a1746494e54e898c96bd6aa1ffae7ced",
+    "public_verified_at": "2026-12-29T19:37:07Z"
   }
 ]

@@ -983,5 +983,40 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0578-tinyhumansai-openhuman",
     "title": "OpenHuman: Khám phá kiến trúc harness agent",
     "state": "forthcoming"
+  },
+  "rikkahub/rikkahub": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0188-rikkahub-rikkahub",
+    "title": "RikkaHub: Khám phá giao diện chat LLM Android",
+    "state": "forthcoming"
+  },
+  "vscodium/vscodium": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0720-vscodium-vscodium",
+    "title": "VSCodium: Khám phá bản dựng trình soạn thảo nguồn mở",
+    "state": "forthcoming"
+  },
+  "zen-browser/desktop": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0543-zen-browser-desktop",
+    "title": "Zen Browser: Khám phá cách tổ chức tab và không gian duyệt web",
+    "state": "forthcoming"
+  },
+  "fincept-corporation/finceptterminal": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0705-fincept-corporation-finceptterminal",
+    "title": "Fincept Terminal: Khám phá bố cục phân tích dữ liệu tài chính",
+    "state": "forthcoming"
+  },
+  "steipete/codexbar": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0957-steipete-codexbar",
+    "title": "CodexBar: Khám phá hiển thị số liệu sử dụng coding AI",
+    "state": "forthcoming"
+  },
+  "godotengine/godot": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0250-godotengine-godot",
+    "title": "Godot: Khám phá cấu trúc dự án trò chơi 2D và 3D",
+    "state": "forthcoming"
+  },
+  "nomic-ai/gpt4all": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0343-nomic-ai-gpt4all",
+    "title": "GPT4All: Khám phá mô hình ngôn ngữ chạy cục bộ",
+    "state": "forthcoming"
   }
 }

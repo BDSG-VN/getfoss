@@ -57,5 +57,12 @@
   "eugeny/tabby": "Tabby",
   "moeru-ai/airi": "AIRI",
   "mylxsw/aidea": "AIdea",
-  "tinyhumansai/openhuman": "OpenHuman"
+  "tinyhumansai/openhuman": "OpenHuman",
+  "rikkahub/rikkahub": "RikkaHub",
+  "vscodium/vscodium": "VSCodium",
+  "zen-browser/desktop": "Zen Browser",
+  "fincept-corporation/finceptterminal": "Fincept Terminal",
+  "steipete/codexbar": "CodexBar",
+  "godotengine/godot": "Godot Engine",
+  "nomic-ai/gpt4all": "GPT4All"
 }
