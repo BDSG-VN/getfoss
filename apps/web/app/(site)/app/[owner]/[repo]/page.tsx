@@ -181,7 +181,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
           </article>
 
           {writeup && <AboutApp name={appTitle(app.name)} w={writeup} />}
-          <Glance app={app} platforms={schemaPlats} version={release?.tag} released={release?.publishedAt} others={similar} steps={!writeup && !held} />
+          <Glance app={app} platforms={schemaPlats} version={release?.tag} released={release?.publishedAt} others={similar} steps={false} />
 
           {shots.length > 0 && (
             <section className="card pad o1 shots" aria-label="Screenshots">

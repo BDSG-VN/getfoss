@@ -15,9 +15,60 @@
     "key": "infiniflow/ragflow",
     "software_route": "/software/ragflow",
     "store_url": "https://apps.bdsg.vn/vi/app/infiniflow/ragflow",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/apache-2.0",
-    "metadata_evidence": "https://api.github.com/repos/infiniflow/ragflow"
+    "metadata_evidence": "https://api.github.com/repos/infiniflow/ragflow",
+    "release_source": "https://github.com/infiniflow/ragflow/releases/tag/v1.1.0",
+    "assets": [
+      {
+        "size": 34962208,
+        "platform": "macos",
+        "id": 845334964,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-darwin-amd64",
+        "sha256": "178e5e193d9a19e8e007095d78bf6731389faae22c6d74eb57193e545405886e",
+        "name": "ragflow-cli-v1.1.0-darwin-amd64"
+      },
+      {
+        "size": 34082976,
+        "platform": "linux",
+        "id": 845334953,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-linux-amd64",
+        "sha256": "ba90774238fa0752d27b7ab5661f9b9e8a704efbf1d0f4d9d58a19e74d6903cc",
+        "name": "ragflow-cli-v1.1.0-linux-amd64"
+      },
+      {
+        "size": 34846208,
+        "platform": "windows",
+        "id": 845334959,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-windows-amd64.exe",
+        "sha256": "ce525e15b53c2e24b1711cd0e5672439b457efd45aa4ab3551bbbd5cf034a0fe",
+        "name": "ragflow-cli-v1.1.0-windows-amd64.exe"
+      },
+      {
+        "size": 29998434,
+        "platform": "macos",
+        "id": 845334963,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-darwin-arm64",
+        "sha256": "2696c4aa3c3bd7ce31671bc0b6f9bfc237b10db68e250b29081d7c9656c22e80",
+        "name": "ragflow-cli-v1.1.0-darwin-arm64"
+      },
+      {
+        "size": 29032608,
+        "platform": "linux",
+        "id": 845334960,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-linux-arm64",
+        "sha256": "f06dc4e41bcef8ba268228ef3e0980ece56a900a127134ca768473cf2e6978bd",
+        "name": "ragflow-cli-v1.1.0-linux-arm64"
+      },
+      {
+        "size": 29310464,
+        "platform": "windows",
+        "id": 845334954,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-windows-arm64.exe",
+        "sha256": "2a659e9757711b37b4d5e8b45e378466b014250272cddd64d6c23cb8f470672a",
+        "name": "ragflow-cli-v1.1.0-windows-arm64.exe"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:08:57.9941638+07:00",
@@ -25,9 +76,60 @@
     "key": "mintplex-labs/anything-llm",
     "software_route": "/software/anything-llm",
     "store_url": "https://apps.bdsg.vn/vi/app/Mintplex-Labs/anything-llm",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/mintplex-labs/anything-llm"
+    "metadata_evidence": "https://api.github.com/repos/mintplex-labs/anything-llm",
+    "release_source": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0",
+    "assets": [
+      {
+        "size": 685581895,
+        "platform": "linux",
+        "id": 863036787,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Arm64.AppImage",
+        "sha256": "2f9b72936aa51cb4f59aad6a5bd0f3630365d3397fb3e0daeaab785bfbd99104",
+        "name": "AnythingLLMDesktop-Arm64.AppImage"
+      },
+      {
+        "size": 332230368,
+        "platform": "windows",
+        "id": 863037544,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Arm64.exe",
+        "sha256": "4f4f85deda009da45e8289a59902840da29a4550726f80b88b6af869a3d7bdf4",
+        "name": "AnythingLLMDesktop-Arm64.exe"
+      },
+      {
+        "size": 548575684,
+        "platform": "macos",
+        "id": 863037956,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Silicon.dmg",
+        "sha256": "3a39688e6a0f94aba8a3192ba3ec945cf1cc84bd2adba9359feef3681c71cc7c",
+        "name": "AnythingLLMDesktop-Silicon.dmg"
+      },
+      {
+        "size": 959262899,
+        "platform": "linux",
+        "id": 863034042,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.AppImage",
+        "sha256": "ef166570c0dff34c360629987df1d774a44606f6b1e33548bf2a084c858d8137",
+        "name": "AnythingLLMDesktop.AppImage"
+      },
+      {
+        "size": 502623087,
+        "platform": "macos",
+        "id": 863035715,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.dmg",
+        "sha256": "2e0c6c312caf4732fa8b46615bfbd49c5952da8fca2f0bde7ca1e063000586f2",
+        "name": "AnythingLLMDesktop.dmg"
+      },
+      {
+        "size": 303995208,
+        "platform": "windows",
+        "id": 863036384,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop.exe",
+        "sha256": "d03bf84b539cc852701ebd04cba1abf51c5b07bbced08e5b3ba298fbc38a6cdd",
+        "name": "AnythingLLMDesktop.exe"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:12:22.3650695+07:00",
@@ -45,9 +147,52 @@
     "key": "comfy-org/comfyui",
     "software_route": "/software/comfyui",
     "store_url": "https://apps.bdsg.vn/vi/app/Comfy-Org/ComfyUI",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/gpl-3.0",
-    "metadata_evidence": "https://api.github.com/repos/comfy-org/comfyui"
+    "metadata_evidence": "https://api.github.com/repos/comfy-org/comfyui",
+    "release_source": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+    "assets": [
+      {
+        "size": 1804132530,
+        "platform": "windows",
+        "id": 931013822,
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia_arm64.7z",
+        "sha256": "e0a33f866bd5d0c29e8daceed9a0ebe9586f1e55c89a2789b9e89874bba8c2b2",
+        "name": "ComfyUI_windows_portable_nvidia_arm64.7z"
+      },
+      {
+        "size": 1587621825,
+        "platform": "windows",
+        "id": 931049403,
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_amd.7z",
+        "sha256": "e225d57f159956f0625d7118ce92f6a370e01d71751b7440c55cb3ed8baf7563",
+        "name": "ComfyUI_windows_portable_amd.7z"
+      },
+      {
+        "size": 1403003776,
+        "platform": "windows",
+        "id": 931021798,
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_intel.7z",
+        "sha256": "85404bb9242ed73f56c0eef7eb67f766433632744ecd93bfbb4789f6a146bbc7",
+        "name": "ComfyUI_windows_portable_intel.7z"
+      },
+      {
+        "size": 1861634192,
+        "platform": "windows",
+        "id": 931085861,
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia_cu126.7z",
+        "sha256": "13708eed38230bd4da56f689d46dea0e9308dcf487381baff997553f46b5d309",
+        "name": "ComfyUI_windows_portable_nvidia_cu126.7z"
+      },
+      {
+        "size": 1970315900,
+        "platform": "windows",
+        "id": 931002006,
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia.7z",
+        "sha256": "ee186ed7678eba4ce4afde6c1d4c0ff8eff708043fa7bf926c2bdb28e7b59f1d",
+        "name": "ComfyUI_windows_portable_nvidia.7z"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:12:21.7613393+07:00",
@@ -55,9 +200,60 @@
     "key": "earendil-works/pi",
     "software_route": "/software/earendil-works-pi",
     "store_url": "https://apps.bdsg.vn/vi/app/earendil-works/pi",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/earendil-works/pi"
+    "metadata_evidence": "https://api.github.com/repos/earendil-works/pi",
+    "release_source": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
+    "assets": [
+      {
+        "size": 50749610,
+        "platform": "macos",
+        "id": 942113486,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-darwin-x64.tar.gz",
+        "sha256": "9f80ba641a765dbc97279397f41b635e0a2888094fca70031c132852756e6bcb",
+        "name": "pi-darwin-x64.tar.gz"
+      },
+      {
+        "size": 59087655,
+        "platform": "linux",
+        "id": 942113489,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-linux-x64.tar.gz",
+        "sha256": "993e539ef8b49a0b90e6ea2bf343521af1f340917e4bbeef66c30b71711a0966",
+        "name": "pi-linux-x64.tar.gz"
+      },
+      {
+        "size": 62104500,
+        "platform": "windows",
+        "id": 942113661,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-windows-x64.zip",
+        "sha256": "e5a6085dabaeb534bf3893efab2976c56513dc14b61434e8e70c62af624950ee",
+        "name": "pi-windows-x64.zip"
+      },
+      {
+        "size": 48242670,
+        "platform": "macos",
+        "id": 942113483,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-darwin-arm64.tar.gz",
+        "sha256": "fbf4a8baf545d3f020c75f69bc4a4222ccad5c30a526c17d54716d7c7069f208",
+        "name": "pi-darwin-arm64.tar.gz"
+      },
+      {
+        "size": 58951627,
+        "platform": "linux",
+        "id": 942113488,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-linux-arm64.tar.gz",
+        "sha256": "5c3c02ebf6df79153b7dba9642b57f42868e00bc6439f43c258b80bb6ac270b7",
+        "name": "pi-linux-arm64.tar.gz"
+      },
+      {
+        "size": 56780852,
+        "platform": "windows",
+        "id": 942113680,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-windows-arm64.zip",
+        "sha256": "db7358c9f332f7e722cc9fc5a28c399e9943cecac97562cb0a96e956890a29c1",
+        "name": "pi-windows-arm64.zip"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:08:58.5094859+07:00",
@@ -85,9 +281,92 @@
     "key": "mudler/localai",
     "software_route": "/software/localai",
     "store_url": "https://apps.bdsg.vn/vi/app/mudler/LocalAI",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/mudler/localai"
+    "metadata_evidence": "https://api.github.com/repos/mudler/localai",
+    "release_source": "https://github.com/mudler/LocalAI/releases/tag/v5.3.1",
+    "assets": [
+      {
+        "size": 228737186,
+        "platform": "linux",
+        "id": 929464480,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/local-ai-v5.3.1-linux-amd64",
+        "sha256": "778977aee9944c9de4e31bb52cc265dfddce68ea23065833b6a40116710ae43e",
+        "name": "local-ai-v5.3.1-linux-amd64"
+      },
+      {
+        "size": 233142784,
+        "platform": "windows",
+        "id": 929464475,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/local-ai-v5.3.1-windows-amd64.exe",
+        "sha256": "26126b90aaf94f92bda4f0eeb4c46068b55e1b277d71c54d591b309e29e0f99b",
+        "name": "local-ai-v5.3.1-windows-amd64.exe"
+      },
+      {
+        "size": 121985143,
+        "platform": "windows",
+        "id": 930200422,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/LocalAI-Launcher-Setup-x64.exe",
+        "sha256": "e99904fb2acc774c7879f5dc3d052242e699aa93c473c88d62ac18f83ab29b52",
+        "name": "LocalAI-Launcher-Setup-x64.exe"
+      },
+      {
+        "size": 154088311,
+        "platform": "windows",
+        "id": 930200520,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/LocalAI-Launcher-win-x64.zip",
+        "sha256": "0a43e8758e6bbe2afcb06b7b3519a74f000c3af84b6660eb5b68013cf1190e3b",
+        "name": "LocalAI-Launcher-win-x64.zip"
+      },
+      {
+        "size": 137627133,
+        "platform": "linux",
+        "id": 930200583,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/LocalAI-Launcher-x86_64.AppImage",
+        "sha256": "dbdf2cfabcdbd7b1d2c71c7fc2122cf85fe529558e659c05d3fd2faa61337d86",
+        "name": "LocalAI-Launcher-x86_64.AppImage"
+      },
+      {
+        "size": 220613298,
+        "platform": "macos",
+        "id": 929464472,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/local-ai-v5.3.1-darwin-arm64",
+        "sha256": "ca79ca397e12cf8fc2b8ea9a62fbeae6f4b7b6395bbf9b333bd98b329ff3a1ff",
+        "name": "local-ai-v5.3.1-darwin-arm64"
+      },
+      {
+        "size": 212664482,
+        "platform": "linux",
+        "id": 929464473,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/local-ai-v5.3.1-linux-arm64",
+        "sha256": "64c274be7a26263bc591b2f63e0cf3dcfb55d8f39fafbe9a0369c37fea68e95d",
+        "name": "local-ai-v5.3.1-linux-arm64"
+      },
+      {
+        "size": 116791575,
+        "platform": "macos",
+        "id": 930200419,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/LocalAI-Launcher-5.3.1-arm64-mac.zip",
+        "sha256": "6e5343ba3cc36302197de24add2fe426692e45b7fe7805b01c98698f3b19b08a",
+        "name": "LocalAI-Launcher-5.3.1-arm64-mac.zip"
+      },
+      {
+        "size": 118748265,
+        "platform": "linux",
+        "id": 930200470,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/LocalAI-Launcher-arm64.AppImage",
+        "sha256": "ebe2ed1b6c935ff86c21f8460fe35c72b8de6fbe8238e632e07dd414e42c5c6b",
+        "name": "LocalAI-Launcher-arm64.AppImage"
+      },
+      {
+        "size": 120870746,
+        "platform": "macos",
+        "id": 930200993,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/LocalAI.dmg",
+        "sha256": "15b7874f896b92d4efdbb3ed708054e8fb71af3a59b7bb174821d20dbcd06408",
+        "name": "LocalAI.dmg"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:12:23.6098094+07:00",
@@ -95,9 +374,36 @@
     "key": "nexu-io/open-design",
     "software_route": "/software/open-design",
     "store_url": "https://apps.bdsg.vn/vi/app/nexu-io/open-design",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/apache-2.0",
-    "metadata_evidence": "https://api.github.com/repos/nexu-io/open-design"
+    "metadata_evidence": "https://api.github.com/repos/nexu-io/open-design",
+    "release_source": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4",
+    "assets": [
+      {
+        "size": 451916686,
+        "platform": "macos",
+        "id": 855301064,
+        "url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-x64.dmg",
+        "sha256": "4c30cba0f61d1d4f9f3d8c440bfe97a85640ac416f541d9b543e7f056595f01d",
+        "name": "open-design-0.27.4-mac-x64.dmg"
+      },
+      {
+        "size": 466074077,
+        "platform": "windows",
+        "id": 855301063,
+        "url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe",
+        "sha256": "1be3dd03ca75355cb6b4e75c092ffc64eeb2c47e13cbc394a1e095912fdef416",
+        "name": "open-design-0.27.4-win-x64-setup.exe"
+      },
+      {
+        "size": 432026596,
+        "platform": "macos",
+        "id": 855301060,
+        "url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-arm64.dmg",
+        "sha256": "72702d837c50fdcbaed4def4767b5497806e0f5236c7d2b4aa6f86c21ca4f4d8",
+        "name": "open-design-0.27.4-mac-arm64.dmg"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:12:23.011999+07:00",
@@ -115,9 +421,44 @@
     "key": "openhands/openhands",
     "software_route": "/software/openhands",
     "store_url": "https://apps.bdsg.vn/vi/app/OpenHands/OpenHands",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/openhands/openhands"
+    "metadata_evidence": "https://api.github.com/repos/openhands/openhands",
+    "release_source": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0",
+    "assets": [
+      {
+        "size": 158804688,
+        "platform": "linux",
+        "id": 934257702,
+        "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/agent-canvas_1.60.0_amd64.deb",
+        "sha256": "9d84ae74fa69296ca8fe8a103e60a8c363d708b93750f1d81733dc9bf36c3998",
+        "name": "agent-canvas_1.60.0_amd64.deb"
+      },
+      {
+        "size": 351163322,
+        "platform": "macos",
+        "id": 934283507,
+        "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands-Agent-Canvas-1.60.0-universal.dmg",
+        "sha256": "a7c83ca42f7cc97165fc8f6adefd391917086ae136b3eae57fc818e8158dc9bf",
+        "name": "OpenHands-Agent-Canvas-1.60.0-universal.dmg"
+      },
+      {
+        "size": 169447207,
+        "platform": "windows",
+        "id": 934263550,
+        "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands-Agent-Canvas-Setup-1.60.0.exe",
+        "sha256": "43dc091a69f20721486e87849f512c3a1278058fa544617431adacc130827583",
+        "name": "OpenHands-Agent-Canvas-Setup-1.60.0.exe"
+      },
+      {
+        "size": 201434491,
+        "platform": "linux",
+        "id": 934257700,
+        "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands.Agent.Canvas-1.60.0.AppImage",
+        "sha256": "975124aa7673d85ec204c40e6af7c0a0a2abb14e1b28221126925294d5091d65",
+        "name": "OpenHands.Agent.Canvas-1.60.0.AppImage"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T21:07:26.0722019+07:00",
@@ -125,9 +466,52 @@
     "key": "lutzroeder/netron",
     "software_route": "/software/netron",
     "store_url": "https://apps.bdsg.vn/vi/app/lutzroeder/netron",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/lutzroeder/netron"
+    "metadata_evidence": "https://api.github.com/repos/lutzroeder/netron",
+    "release_source": "https://github.com/lutzroeder/netron/releases/tag/v9.4.2",
+    "assets": [
+      {
+        "size": 105170204,
+        "platform": "linux",
+        "id": 942446120,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-9.4.2-amd64.deb",
+        "sha256": "616b21226272e23f01c6434ba1a9d053af60728f7030fb5b30bb0d7c63737afc",
+        "name": "Netron-9.4.2-amd64.deb"
+      },
+      {
+        "size": 93135909,
+        "platform": "linux",
+        "id": 942453884,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-9.4.2-x86_64.rpm",
+        "sha256": "01e3e27e328742231f732521599925148b2710f1fd53fa0c1c52c9990d61444d",
+        "name": "Netron-9.4.2-x86_64.rpm"
+      },
+      {
+        "size": 221496174,
+        "platform": "macos",
+        "id": 942468788,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-9.4.2-mac.zip",
+        "sha256": "e1ee76bb9ad752aaa49c3794aa0b5532eac9a0eb8b06bd406ddb4c74220f95a4",
+        "name": "Netron-9.4.2-mac.zip"
+      },
+      {
+        "size": 228880051,
+        "platform": "macos",
+        "id": 942461959,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-9.4.2.dmg",
+        "sha256": "f0340e013e4358fb7adb6aa3116ddf4d47037d51a80d4905a81d0f2a7ef7440d",
+        "name": "Netron-9.4.2.dmg"
+      },
+      {
+        "size": 221534720,
+        "platform": "windows",
+        "id": 942459198,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-Setup-9.4.2.exe",
+        "sha256": "e692275bcfa10471a1a8fe29e18b0ba66e7fc640fb12146781a5bc9f80715645",
+        "name": "Netron-Setup-9.4.2.exe"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T21:06:59.3104418+07:00",
@@ -295,9 +679,92 @@
     "key": "actualbudget/actual",
     "software_route": "/software/actual",
     "store_url": "https://apps.bdsg.vn/vi/app/actualbudget/actual",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/actualbudget/actual"
+    "metadata_evidence": "https://api.github.com/repos/actualbudget/actual",
+    "release_source": "https://github.com/actualbudget/actual/releases/tag/v26.12.0",
+    "assets": [
+      {
+        "size": 151585516,
+        "platform": "linux",
+        "id": 818366798,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-x86_64.AppImage",
+        "sha256": "9bac3da9ab2f921a9255cfab1ac310fb6b30c3a88648f33e5cdd4a29b0788dfd",
+        "name": "Actual-linux-x86_64.AppImage"
+      },
+      {
+        "size": 156133372,
+        "platform": "macos",
+        "id": 818396796,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-x64.dmg",
+        "sha256": "29137add018d6abbf89eab451fb26c5d7eae4badc3abf957df6c8534e523b1e8",
+        "name": "Actual-mac-x64.dmg"
+      },
+      {
+        "size": 188774104,
+        "platform": "windows",
+        "id": 818402475,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-x64.appx",
+        "sha256": "8713729cf981f622803634c294cf0fb9e14ba5e8d85982e429cdca1108316876",
+        "name": "Actual-windows-x64.appx"
+      },
+      {
+        "size": 135022442,
+        "platform": "windows",
+        "id": 818402123,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-x64.exe",
+        "sha256": "d87ecfbf23f592065759a1e87ac148fad8b42fdbb0afc3375c179acdc2fd037c",
+        "name": "Actual-windows-x64.exe"
+      },
+      {
+        "size": 152770182,
+        "platform": "linux",
+        "id": 818366800,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-arm64.AppImage",
+        "sha256": "4691ccfec0eab14119cee9a85c66c0f820cf648a16a700d97f7ba44ca1fd2eb9",
+        "name": "Actual-linux-arm64.AppImage"
+      },
+      {
+        "size": 149231858,
+        "platform": "macos",
+        "id": 818396795,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-arm64.dmg",
+        "sha256": "50cf44e1c2dfbf2b09e19c4f8ea5a863424932ade77f5a67969822b0f4838acd",
+        "name": "Actual-mac-arm64.dmg"
+      },
+      {
+        "size": 187681369,
+        "platform": "windows",
+        "id": 818402118,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-arm64.appx",
+        "sha256": "4a1fb29f51950e04b4605180da0be7bbf0e8079435fc9e518346d2b2ba68a72e",
+        "name": "Actual-windows-arm64.appx"
+      },
+      {
+        "size": 129906137,
+        "platform": "windows",
+        "id": 818402124,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-arm64.exe",
+        "sha256": "dcb2d3938ff8f653f2ec16ee1c1de303e19c77722dcf1521e96d15ed26449b75",
+        "name": "Actual-windows-arm64.exe"
+      },
+      {
+        "size": 167023388,
+        "platform": "windows",
+        "id": 818402126,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-ia32.appx",
+        "sha256": "a1bd5f98e2331df6d16e9fc5dd43c93874ca55cea53a2ee050bca1289c1ac94d",
+        "name": "Actual-windows-ia32.appx"
+      },
+      {
+        "size": 120982178,
+        "platform": "windows",
+        "id": 818402119,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-ia32.exe",
+        "sha256": "3d30e748bf894b54d4dd7e4d787bf50e0832becc1a958c87e86b6734aa917bab",
+        "name": "Actual-windows-ia32.exe"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:09:04.4472241+07:00",
@@ -375,9 +842,52 @@
     "key": "hasura/graphql-engine",
     "software_route": "/software/graphql-engine",
     "store_url": "https://apps.bdsg.vn/vi/app/hasura/graphql-engine",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/apache-2.0",
-    "metadata_evidence": "https://api.github.com/repos/hasura/graphql-engine"
+    "metadata_evidence": "https://api.github.com/repos/hasura/graphql-engine",
+    "release_source": "https://github.com/hasura/graphql-engine/releases/tag/v2.50.12",
+    "assets": [
+      {
+        "size": 93752016,
+        "platform": "macos",
+        "id": 929336259,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-darwin-amd64",
+        "sha256": "7b59d9f83d6f19a1017b194dfb826e579017c6d040fcecc84f459c412fcc55ec",
+        "name": "cli-hasura-darwin-amd64"
+      },
+      {
+        "size": 29782504,
+        "platform": "linux",
+        "id": 929336582,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-linux-amd64",
+        "sha256": "2571961b54f68fc76500edbc0b1a82f2abb64ce3103fb57ef7bafc4295d56c9d",
+        "name": "cli-hasura-linux-amd64"
+      },
+      {
+        "size": 88361608,
+        "platform": "windows",
+        "id": 929337650,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-windows-amd64.exe",
+        "sha256": "27e1b6c85ca33c8c465e232d01747148f2ef96133043fd0dea859c668a8f1323",
+        "name": "cli-hasura-windows-amd64.exe"
+      },
+      {
+        "size": 91523970,
+        "platform": "macos",
+        "id": 929337004,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-darwin-arm64",
+        "sha256": "6920967a2188fbbe90d03da7d65c998e57476ef24629e644a9397568fb923484",
+        "name": "cli-hasura-darwin-arm64"
+      },
+      {
+        "size": 27535536,
+        "platform": "linux",
+        "id": 929337391,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-linux-arm64",
+        "sha256": "bdf80d879bca6fbf704de931a845e49e72a80da7f8de945d5c7f17075b6ef8e0",
+        "name": "cli-hasura-linux-arm64"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T22:07:24.9040286+07:00",
@@ -455,9 +965,148 @@
     "key": "appflowy-io/appflowy",
     "software_route": "/software/appflowy",
     "store_url": "https://apps.bdsg.vn/vi/app/AppFlowy-IO/AppFlowy",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/agpl-3.0",
-    "metadata_evidence": "https://api.github.com/repos/appflowy-io/appflowy"
+    "metadata_evidence": "https://api.github.com/repos/appflowy-io/appflowy",
+    "release_source": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0",
+    "assets": [
+      {
+        "size": 191490552,
+        "platform": "linux",
+        "id": 921431017,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.AppImage",
+        "sha256": "ba020332c4848212ba9295a89fe53af1343f1fd9d6d0040b7792878ecbe8eb16",
+        "name": "AppFlowy-0.16.0-linux-x86_64.AppImage"
+      },
+      {
+        "size": 150426220,
+        "platform": "linux",
+        "id": 921433782,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.deb",
+        "sha256": "763caf557d417de57e4bae73dc85b074affc2ee87ae91dac06042ecc26307fc2",
+        "name": "AppFlowy-0.16.0-linux-x86_64.deb"
+      },
+      {
+        "size": 205202304,
+        "platform": "linux",
+        "id": 921443979,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.rpm",
+        "sha256": "6610b2efcd98c7f0bc4523ac73db0c226a7c5d08495a8049d9e7dc20bae6e06d",
+        "name": "AppFlowy-0.16.0-linux-x86_64.rpm"
+      },
+      {
+        "size": 206276351,
+        "platform": "linux",
+        "id": 921447151,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.tar.gz",
+        "sha256": "1d27c8781d0f69f3301bc16b430ad0f1726b19d95a7cae911af97b9acd344c34",
+        "name": "AppFlowy-0.16.0-linux-x86_64.tar.gz"
+      },
+      {
+        "size": 249141349,
+        "platform": "macos",
+        "id": 921452865,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-universal.dmg",
+        "sha256": "53b148ea0d9546b5b6086cf2ad406777ddcb4c916bc13dc91477e7aec4d7f499",
+        "name": "AppFlowy-0.16.0-macos-universal.dmg"
+      },
+      {
+        "size": 251114465,
+        "platform": "macos",
+        "id": 921461021,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-universal.zip",
+        "sha256": "6625ae8094f6c9bf63c2022de6005a8f89b890db868af806e28199e7b383c8d7",
+        "name": "AppFlowy-0.16.0-macos-universal.zip"
+      },
+      {
+        "size": 137435300,
+        "platform": "macos",
+        "id": 921462665,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-x86_64.dmg",
+        "sha256": "a049d5827dbf57651c321b355d49d58370b3f872ac2f37df9bee73240320c3aa",
+        "name": "AppFlowy-0.16.0-macos-x86_64.dmg"
+      },
+      {
+        "size": 139076257,
+        "platform": "macos",
+        "id": 921464013,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-x86_64.zip",
+        "sha256": "ce9233860c770276816c248182ef8a36f64b4aa69110024fb26e47b268a166f7",
+        "name": "AppFlowy-0.16.0-macos-x86_64.zip"
+      },
+      {
+        "size": 105683736,
+        "platform": "windows",
+        "id": 921722623,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-windows-x86_64.exe",
+        "sha256": "43aaedb53b960533d7d800472aa904fece5fb027296f7e41d70ae882508fed01",
+        "name": "AppFlowy-0.16.0-windows-x86_64.exe"
+      },
+      {
+        "size": 150350469,
+        "platform": "windows",
+        "id": 921724529,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-windows-x86_64.zip",
+        "sha256": "4ff52bcd20b8b74a1978cf8201094c10299022ed5ecdf5ecc4bb689a07798f15",
+        "name": "AppFlowy-0.16.0-windows-x86_64.zip"
+      },
+      {
+        "size": 209279496,
+        "platform": "linux",
+        "id": 921465550,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.AppImage",
+        "sha256": "e501020b0dd84cd7ad27fbf38d0e2431ba6d2f098a8a0677e8ac50a27f0355ed",
+        "name": "AppFlowy-0.16.0-linux-arm64.AppImage"
+      },
+      {
+        "size": 153461588,
+        "platform": "linux",
+        "id": 921467160,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.deb",
+        "sha256": "d3c8d6d61e6e532c69b7e9a3a0143f52799b665570dcbc447afcf30bf9cc07c3",
+        "name": "AppFlowy-0.16.0-linux-arm64.deb"
+      },
+      {
+        "size": 225706584,
+        "platform": "linux",
+        "id": 921468378,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.rpm",
+        "sha256": "499dbaede44121abb6afb9f7597aaacdf4190a00f9e4003ff83a920ae92370f4",
+        "name": "AppFlowy-0.16.0-linux-arm64.rpm"
+      },
+      {
+        "size": 226507825,
+        "platform": "linux",
+        "id": 921469832,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.tar.gz",
+        "sha256": "c2b57680b0536aa3e335f3ce98dbb059b4bf2ff9e547fd34f7748d2f66b2b90e",
+        "name": "AppFlowy-0.16.0-linux-arm64.tar.gz"
+      },
+      {
+        "size": 128319023,
+        "platform": "macos",
+        "id": 921448895,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-arm64.dmg",
+        "sha256": "b4acdba7ac8d5b51907846fd84d269b69a954f027ddaf0dc8ac9a59ac2218692",
+        "name": "AppFlowy-0.16.0-macos-arm64.dmg"
+      },
+      {
+        "size": 129597972,
+        "platform": "macos",
+        "id": 921451466,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-arm64.zip",
+        "sha256": "322eac6d171091697e8cd2f153e66de1a4c6638e2247fc1a017601c1a650cd14",
+        "name": "AppFlowy-0.16.0-macos-arm64.zip"
+      },
+      {
+        "size": 246851828,
+        "platform": "android",
+        "id": 921426638,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-android.apk",
+        "sha256": "a1a5e8d41d7aa0c895d56e8270b583f2cb3577c21487ce47869ed946e15d6062",
+        "name": "AppFlowy-0.16.0-android.apk"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:09:00.665673+07:00",
@@ -556,9 +1205,92 @@
     "key": "cloudreve/cloudreve",
     "software_route": "/software/cloudreve",
     "store_url": "https://apps.bdsg.vn/vi/app/cloudreve/cloudreve",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/gpl-3.0",
-    "metadata_evidence": "https://api.github.com/repos/cloudreve/cloudreve"
+    "metadata_evidence": "https://api.github.com/repos/cloudreve/cloudreve",
+    "release_source": "https://github.com/cloudreve/cloudreve/releases/tag/4.20.0",
+    "assets": [
+      {
+        "size": 40364908,
+        "platform": "macos",
+        "id": 863456441,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_darwin_amd64.tar.gz",
+        "sha256": "65841b901f3cb2d3e09959014c7eeda8eeedb51306fd0da9f12d96b66535669b",
+        "name": "cloudreve_4.20.0_darwin_amd64.tar.gz"
+      },
+      {
+        "size": 39935659,
+        "platform": "linux",
+        "id": 863454759,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_linux_amd64.tar.gz",
+        "sha256": "162494ef4a0f388d2e88684a97cc2910d4aaeee540aee12c41daa10b68f6dd64",
+        "name": "cloudreve_4.20.0_linux_amd64.tar.gz"
+      },
+      {
+        "size": 40357967,
+        "platform": "windows",
+        "id": 863456431,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_windows_amd64.zip",
+        "sha256": "18626c57d72e3f073db84d1a4db3f2dc3087a170ca5639cb163dd989be9b0fe8",
+        "name": "cloudreve_4.20.0_windows_amd64.zip"
+      },
+      {
+        "size": 38682927,
+        "platform": "macos",
+        "id": 863454513,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_darwin_arm64.tar.gz",
+        "sha256": "3ebce21020e933d6a4ed1c2b630bfff58e6c6860de9312cf619e4af8fdbc22b2",
+        "name": "cloudreve_4.20.0_darwin_arm64.tar.gz"
+      },
+      {
+        "size": 37604992,
+        "platform": "linux",
+        "id": 863452856,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_linux_arm64.tar.gz",
+        "sha256": "fac3c61fe7dfbabb7db4f2e5029acd0f74113511b48faa0c0d8f6f0538ff9b86",
+        "name": "cloudreve_4.20.0_linux_arm64.tar.gz"
+      },
+      {
+        "size": 37673002,
+        "platform": "windows",
+        "id": 863455566,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_windows_arm64.zip",
+        "sha256": "0463f488aa5d5b22a3b805ab7ff4f43c7b04b98c9baa893254c7a4aab7899828",
+        "name": "cloudreve_4.20.0_windows_arm64.zip"
+      },
+      {
+        "size": 38639141,
+        "platform": "linux",
+        "id": 863452864,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_linux_armv5.tar.gz",
+        "sha256": "c788ba8099d6a70bfbe510ed253299353c5b36781225e9e96978ed0a46052a8b",
+        "name": "cloudreve_4.20.0_linux_armv5.tar.gz"
+      },
+      {
+        "size": 38584567,
+        "platform": "linux",
+        "id": 863454723,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_linux_armv6.tar.gz",
+        "sha256": "32a91f634ec88d37818298bd8cc7f289a8fdab96bcdf519bee9a0242ab613a7b",
+        "name": "cloudreve_4.20.0_linux_armv6.tar.gz"
+      },
+      {
+        "size": 38551321,
+        "platform": "linux",
+        "id": 863454724,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_linux_armv7.tar.gz",
+        "sha256": "c337d32824d572707ae7260104bcd8403f01c8248b5b042ad62d2dae87f1fd52",
+        "name": "cloudreve_4.20.0_linux_armv7.tar.gz"
+      },
+      {
+        "size": 38588235,
+        "platform": "linux",
+        "id": 863456042,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_linux_loong64.tar.gz",
+        "sha256": "66400956f9d995febfc456ec268d311420603de3d674458e7f522a490fbba000",
+        "name": "cloudreve_4.20.0_linux_loong64.tar.gz"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T22:07:26.5896418+07:00",
@@ -674,9 +1406,36 @@
     "key": "harry0703/moneyprinterturbo",
     "software_route": "/software/moneyprinterturbo",
     "store_url": "https://apps.bdsg.vn/vi/app/harry0703/MoneyPrinterTurbo",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/harry0703/moneyprinterturbo"
+    "metadata_evidence": "https://api.github.com/repos/harry0703/moneyprinterturbo",
+    "release_source": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14",
+    "assets": [
+      {
+        "size": 552911750,
+        "platform": "linux",
+        "id": 944668430,
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip",
+        "sha256": "369bb306d223cbe0dfc8cd20a0b99b1a0c85915223fd2ba33fec1bb5b0178cbf",
+        "name": "MoneyPrinterTurbo-Desktop-ubuntu-x64.zip"
+      },
+      {
+        "size": 455725534,
+        "platform": "windows",
+        "id": 944668432,
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-windows-x64.zip",
+        "sha256": "fc98883fbf5f9e03021ff1b17cd64a0e2ced018cb029f83a4b1a165c2fe5ed1a",
+        "name": "MoneyPrinterTurbo-Desktop-windows-x64.zip"
+      },
+      {
+        "size": 407986201,
+        "platform": "macos",
+        "id": 944668431,
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-macos-arm64.zip",
+        "sha256": "df52478ae02c88daa57861f00f084c52d832b9a590b62c2f0fc1cc28892bbae5",
+        "name": "MoneyPrinterTurbo-Desktop-macos-arm64.zip"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T22:07:33.1410012+07:00",
@@ -764,9 +1523,172 @@
     "key": "caddyserver/caddy",
     "software_route": "/software/caddy",
     "store_url": "https://apps.bdsg.vn/vi/app/caddyserver/caddy",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/apache-2.0",
-    "metadata_evidence": "https://api.github.com/repos/caddyserver/caddy"
+    "metadata_evidence": "https://api.github.com/repos/caddyserver/caddy",
+    "release_source": "https://github.com/caddyserver/caddy/releases/tag/v2.11.9",
+    "assets": [
+      {
+        "size": 18049414,
+        "platform": "linux",
+        "id": 711595261,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_amd64.deb",
+        "sha256": "bbea4aeaadc86b233c168cc33bad9daa1cbce756dc08949b783b45398f8e65cb",
+        "name": "caddy_2.11.9_linux_amd64.deb"
+      },
+      {
+        "size": 18020988,
+        "platform": "linux",
+        "id": 711594947,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_amd64.tar.gz",
+        "sha256": "5b8cb7faf8726a2028ad96a66e54e6e81e8f361bc6175e5d22bbd997cc5177fb",
+        "name": "caddy_2.11.9_linux_amd64.tar.gz"
+      },
+      {
+        "size": 18468908,
+        "platform": "macos",
+        "id": 711595015,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_mac_amd64.tar.gz",
+        "sha256": "22af256a2cc45606f6bfa8786cd89130529331319665926f4e972234a658fb30",
+        "name": "caddy_2.11.9_mac_amd64.tar.gz"
+      },
+      {
+        "size": 18384117,
+        "platform": "windows",
+        "id": 711595070,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_amd64.zip",
+        "sha256": "ad93112d335ee687100c4c9f11bced16ca590377976b7fe7883882b9e797e472",
+        "name": "caddy_2.11.9_windows_amd64.zip"
+      },
+      {
+        "size": 16370090,
+        "platform": "linux",
+        "id": 711595310,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_arm64.deb",
+        "sha256": "a226cafaddf2db7f392d232cecccc8b3bfaf8b2919f65d80e5e6aed15a97fe66",
+        "name": "caddy_2.11.9_linux_arm64.deb"
+      },
+      {
+        "size": 16342262,
+        "platform": "linux",
+        "id": 711594948,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_arm64.tar.gz",
+        "sha256": "5e377cff994fc9362a6fcf695c53f226cfca3a3ef85bd3a3687cf252d6310165",
+        "name": "caddy_2.11.9_linux_arm64.tar.gz"
+      },
+      {
+        "size": 17162425,
+        "platform": "macos",
+        "id": 711595100,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_mac_arm64.tar.gz",
+        "sha256": "d075afc620376679a77b453399bf7ada264cab3280b2833e4ed1372abc0c1c13",
+        "name": "caddy_2.11.9_mac_arm64.tar.gz"
+      },
+      {
+        "size": 16424551,
+        "platform": "windows",
+        "id": 711595081,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_arm64.zip",
+        "sha256": "bdf5fa34e7f3646ee04f59634d66cbcbfa39516f08108d8661ff3ceb3913a0c7",
+        "name": "caddy_2.11.9_windows_arm64.zip"
+      },
+      {
+        "size": 17143250,
+        "platform": "linux",
+        "id": 711595318,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_armv5.deb",
+        "sha256": "75cd84ddb3f96f85e884207ad270b27e649345d0ee727f4b2b2d69950ea3e563",
+        "name": "caddy_2.11.9_linux_armv5.deb"
+      },
+      {
+        "size": 17113537,
+        "platform": "linux",
+        "id": 711595142,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_armv5.tar.gz",
+        "sha256": "fdf4eb01bcb037dfedf960cc3922007a3c669fb02be21fbdb76a60b6d160c717",
+        "name": "caddy_2.11.9_linux_armv5.tar.gz"
+      },
+      {
+        "size": 17136316,
+        "platform": "linux",
+        "id": 711595223,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_armv6.deb",
+        "sha256": "cba34c8025ee631a538b78652186511e5aafa0d7cf166846c881e1f5a357684f",
+        "name": "caddy_2.11.9_linux_armv6.deb"
+      },
+      {
+        "size": 17108624,
+        "platform": "linux",
+        "id": 711594951,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_armv6.tar.gz",
+        "sha256": "3675211e8359cadc01905ddd8035bf5eed2841285a34340af7f57f390bc6c022",
+        "name": "caddy_2.11.9_linux_armv6.tar.gz"
+      },
+      {
+        "size": 17115802,
+        "platform": "linux",
+        "id": 711595233,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_armv7.deb",
+        "sha256": "e77fa0132065af043c8d7e42ee8aba27d35f3d9aae850d8f13d0fa0b250e5873",
+        "name": "caddy_2.11.9_linux_armv7.deb"
+      },
+      {
+        "size": 17089286,
+        "platform": "linux",
+        "id": 711595090,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_armv7.tar.gz",
+        "sha256": "8c191dd2688c30dbe19793a0a3f532ede64547c5a70a47eebf7d8ab43a4d7514",
+        "name": "caddy_2.11.9_linux_armv7.tar.gz"
+      },
+      {
+        "size": 16399976,
+        "platform": "linux",
+        "id": 711595325,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_ppc64le.deb",
+        "sha256": "003a047bc08e2b818a8e1b98b61bd13b6b02e63ee5d76bb47c7dd7d37fe43308",
+        "name": "caddy_2.11.9_linux_ppc64le.deb"
+      },
+      {
+        "size": 16371120,
+        "platform": "linux",
+        "id": 711595164,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_ppc64le.tar.gz",
+        "sha256": "2c37770f7f28882aa39516356aa9d7e1fe4ba7985b725bc1a84b02b35ebac474",
+        "name": "caddy_2.11.9_linux_ppc64le.tar.gz"
+      },
+      {
+        "size": 17139882,
+        "platform": "linux",
+        "id": 711595232,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_riscv64.deb",
+        "sha256": "e787257b35a3c005dca66e2a908ee7fc25b9b2c8e85c767524d5b0f155e8186e",
+        "name": "caddy_2.11.9_linux_riscv64.deb"
+      },
+      {
+        "size": 17111656,
+        "platform": "linux",
+        "id": 711595027,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_riscv64.tar.gz",
+        "sha256": "26f3eaa43eb9202a29f5ebcbf2bf98bba2e0f2a7bb578686f848ab6e5490ea92",
+        "name": "caddy_2.11.9_linux_riscv64.tar.gz"
+      },
+      {
+        "size": 17375548,
+        "platform": "linux",
+        "id": 711595294,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_s390x.deb",
+        "sha256": "df059fd500dd4037d0bc2b7872152456e4f911976896f27e29e0d29fe3c82761",
+        "name": "caddy_2.11.9_linux_s390x.deb"
+      },
+      {
+        "size": 17348208,
+        "platform": "linux",
+        "id": 711594953,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_s390x.tar.gz",
+        "sha256": "2f2c398e088e531680814585798525fb28afb5fbab06bd57acba1ca9cd774768",
+        "name": "caddy_2.11.9_linux_s390x.tar.gz"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:09:02.8046551+07:00",
@@ -774,9 +1696,84 @@
     "key": "coder/code-server",
     "software_route": "/software/code-server",
     "store_url": "https://apps.bdsg.vn/vi/app/coder/code-server",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/coder/code-server"
+    "metadata_evidence": "https://api.github.com/repos/coder/code-server",
+    "release_source": "https://github.com/coder/code-server/releases/tag/v4.151.0",
+    "assets": [
+      {
+        "size": 227872528,
+        "platform": "linux",
+        "id": 894363161,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server_4.151.0_amd64.deb",
+        "sha256": "e1b6f213383e0c5021ee5652a68769b99879fbdcc01cc0eac01a16967143be01",
+        "name": "code-server_4.151.0_amd64.deb"
+      },
+      {
+        "size": 227661073,
+        "platform": "linux",
+        "id": 894362479,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-amd64.rpm",
+        "sha256": "5d4ca6a801208e158daf9c35fef139abe880550a39f710f912143f6a7200cb05",
+        "name": "code-server-4.151.0-amd64.rpm"
+      },
+      {
+        "size": 223948752,
+        "platform": "linux",
+        "id": 894362476,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-linux-amd64.tar.gz",
+        "sha256": "91df6a8166151ff511b353a9e6b55eb07ac510c72f22d1ec2b6283e97a3bdd1a",
+        "name": "code-server-4.151.0-linux-amd64.tar.gz"
+      },
+      {
+        "size": 230105176,
+        "platform": "macos",
+        "id": 894362482,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-macos-amd64.tar.gz",
+        "sha256": "91fd50e7cc3671f37975b97d4ae47fd91d8e5a4a65fcc4a8c6b15dfa6b8457f8",
+        "name": "code-server-4.151.0-macos-amd64.tar.gz"
+      },
+      {
+        "size": 209475623,
+        "platform": "windows",
+        "id": 894363117,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-windows-amd64.tar.gz",
+        "sha256": "5a6b0e7f6044877beb09ab6ec3a80f4df09dce88f30609e1cd863cfce3ee734c",
+        "name": "code-server-4.151.0-windows-amd64.tar.gz"
+      },
+      {
+        "size": 230584648,
+        "platform": "linux",
+        "id": 894363164,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server_4.151.0_arm64.deb",
+        "sha256": "a7bfacea27dd6540399102df2f4e82197090e933081212d1187b170a809466f2",
+        "name": "code-server_4.151.0_arm64.deb"
+      },
+      {
+        "size": 230453633,
+        "platform": "linux",
+        "id": 894362485,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-arm64.rpm",
+        "sha256": "5d78a8fb8ec4d729ce979d121621c50fd6251b12e692a2dc1573678767234286",
+        "name": "code-server-4.151.0-arm64.rpm"
+      },
+      {
+        "size": 224300164,
+        "platform": "linux",
+        "id": 894362483,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-linux-arm64.tar.gz",
+        "sha256": "c63a93feaf4f902ca3af7a0ce784777d0a0abbcfcf29376a722406696b75b4ef",
+        "name": "code-server-4.151.0-linux-arm64.tar.gz"
+      },
+      {
+        "size": 215624849,
+        "platform": "macos",
+        "id": 894363007,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-macos-arm64.tar.gz",
+        "sha256": "8c52d4e66586bd2ba4c5d29ebd013d9a6a6f0e66f4d7ce65f56c9d09aa78cdc5",
+        "name": "code-server-4.151.0-macos-arm64.tar.gz"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T20:09:03.5228339+07:00",
@@ -804,9 +1801,116 @@
     "key": "traefik/traefik",
     "software_route": "/software/traefik",
     "store_url": "https://apps.bdsg.vn/vi/app/traefik/traefik",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/traefik/traefik"
+    "metadata_evidence": "https://api.github.com/repos/traefik/traefik",
+    "release_source": "https://github.com/traefik/traefik/releases/tag/v3.8.3",
+    "assets": [
+      {
+        "size": 61843651,
+        "platform": "macos",
+        "id": 896170185,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_darwin_amd64.tar.gz",
+        "sha256": "ba44ec47558e0012daaebc50fa608fde17a264a1ab41434eb47ac173798eeb43",
+        "name": "traefik_v3.8.3_darwin_amd64.tar.gz"
+      },
+      {
+        "size": 60342416,
+        "platform": "linux",
+        "id": 896170485,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_amd64.tar.gz",
+        "sha256": "363fd1d499dd6a17b9acab8650a254f9d3581f115c0d46c8f6ad21fc98743cd1",
+        "name": "traefik_v3.8.3_linux_amd64.tar.gz"
+      },
+      {
+        "size": 60972915,
+        "platform": "windows",
+        "id": 896170201,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_windows_amd64.zip",
+        "sha256": "2f364fbc860e38cecf189fae82c4fb52ba324330490241816267e93226a81d82",
+        "name": "traefik_v3.8.3_windows_amd64.zip"
+      },
+      {
+        "size": 56985352,
+        "platform": "macos",
+        "id": 896170190,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_darwin_arm64.tar.gz",
+        "sha256": "ab20082d50d670e80918dfd675651c6c762b13cc90f783fa5c568b53915660ef",
+        "name": "traefik_v3.8.3_darwin_arm64.tar.gz"
+      },
+      {
+        "size": 53920254,
+        "platform": "linux",
+        "id": 896170891,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_arm64.tar.gz",
+        "sha256": "eba6d6d2ba625e757aa1c4eb0556aff69427939defa769199e45792d4b6dea23",
+        "name": "traefik_v3.8.3_linux_arm64.tar.gz"
+      },
+      {
+        "size": 53425539,
+        "platform": "windows",
+        "id": 896170184,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_windows_arm64.zip",
+        "sha256": "1a1697f759c11023cb2d35f2a2636a2737702f5e0590f2899889203a276306f1",
+        "name": "traefik_v3.8.3_windows_arm64.zip"
+      },
+      {
+        "size": 55015214,
+        "platform": "linux",
+        "id": 896170478,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_386.tar.gz",
+        "sha256": "cd3563bdeb6f556d062fead84346133a94ef0f76d4754272a9be46793042c8a0",
+        "name": "traefik_v3.8.3_linux_386.tar.gz"
+      },
+      {
+        "size": 55546681,
+        "platform": "linux",
+        "id": 896170727,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_armv6.tar.gz",
+        "sha256": "49cf85eddc61e878847e4c60382dbacb29e42649ff0e935cc227569e6a2fbc50",
+        "name": "traefik_v3.8.3_linux_armv6.tar.gz"
+      },
+      {
+        "size": 55519252,
+        "platform": "linux",
+        "id": 896170875,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_armv7.tar.gz",
+        "sha256": "2949560c9edecff026eb2c6ee7332348d90639bf089a5eb161fa56f324aea4f2",
+        "name": "traefik_v3.8.3_linux_armv7.tar.gz"
+      },
+      {
+        "size": 52592642,
+        "platform": "linux",
+        "id": 896170898,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_ppc64le.tar.gz",
+        "sha256": "862d0800a00f13fda5eca0a4bc7413051ac81a607740b738d252ac7cd3e81022",
+        "name": "traefik_v3.8.3_linux_ppc64le.tar.gz"
+      },
+      {
+        "size": 57966798,
+        "platform": "linux",
+        "id": 896171087,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_riscv64.tar.gz",
+        "sha256": "3d4489911caed35d4a6e0dc14b4c450835a9e739128358f764d8112e3e4840d1",
+        "name": "traefik_v3.8.3_linux_riscv64.tar.gz"
+      },
+      {
+        "size": 57992390,
+        "platform": "linux",
+        "id": 896171090,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_s390x.tar.gz",
+        "sha256": "c93e8fef12002043a5ac67e1b8c27215719c418c0823d6d186a708134bdb7a9d",
+        "name": "traefik_v3.8.3_linux_s390x.tar.gz"
+      },
+      {
+        "size": 57275568,
+        "platform": "windows",
+        "id": 896170183,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_windows_386.zip",
+        "sha256": "d9f4a1a420becbd94e0e6627d844a80e4232ade6de9e2a061127542d1ecf9ed9",
+        "name": "traefik_v3.8.3_windows_386.zip"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T21:07:06.9055201+07:00",
@@ -814,9 +1918,28 @@
     "key": "9001/copyparty",
     "software_route": "/software/copyparty",
     "store_url": "https://apps.bdsg.vn/vi/app/9001/copyparty",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/9001/copyparty"
+    "metadata_evidence": "https://api.github.com/repos/9001/copyparty",
+    "release_source": "https://github.com/9001/copyparty/releases/tag/v1.20.29",
+    "assets": [
+      {
+        "size": 13232236,
+        "platform": "windows",
+        "id": 834392861,
+        "url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.exe",
+        "sha256": "8f8b1d1b5a7a85d7b0621749e0acd9bce1578ae92c6e595bf8d17f95ae522d8b",
+        "name": "copyparty.exe"
+      },
+      {
+        "size": 6640077,
+        "platform": "windows",
+        "id": 834392968,
+        "url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty32.exe",
+        "sha256": "f70da845be1f412bf79580c3b4278968191f1433a8b6e26e87dce5dd39290ec1",
+        "name": "copyparty32.exe"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T21:07:19.4355166+07:00",
@@ -824,9 +1947,148 @@
     "key": "adguardteam/adguardhome",
     "software_route": "/software/adguardhome",
     "store_url": "https://apps.bdsg.vn/vi/app/AdguardTeam/AdGuardHome",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/gpl-3.0",
-    "metadata_evidence": "https://api.github.com/repos/adguardteam/adguardhome"
+    "metadata_evidence": "https://api.github.com/repos/adguardteam/adguardhome",
+    "release_source": "https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.3",
+    "assets": [
+      {
+        "size": 13022200,
+        "platform": "macos",
+        "id": 916135803,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_darwin_amd64.zip",
+        "sha256": "48d33be494af730cd79f774ab45c8e77a77c10f91bc7a81cc5fad186253e890a",
+        "name": "AdGuardHome_darwin_amd64.zip"
+      },
+      {
+        "size": 12940616,
+        "platform": "linux",
+        "id": 916135756,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_amd64.tar.gz",
+        "sha256": "a0c599480f511178abec1fe1c05a7a7656a9772611618f1968243bd62ccabd2e",
+        "name": "AdGuardHome_linux_amd64.tar.gz"
+      },
+      {
+        "size": 12067217,
+        "platform": "windows",
+        "id": 916135749,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_windows_amd64.zip",
+        "sha256": "bf945559d2fa55ac5c61ed7b53a41e05e565cb6a3c6835169d4f5d1e1e1003b1",
+        "name": "AdGuardHome_windows_amd64.zip"
+      },
+      {
+        "size": 12095321,
+        "platform": "macos",
+        "id": 916135765,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_darwin_arm64.zip",
+        "sha256": "50f5f09d8779ec8330ccd5a2070e398ef848fe35fe25b975d4873d1e977ccbe7",
+        "name": "AdGuardHome_darwin_arm64.zip"
+      },
+      {
+        "size": 11733598,
+        "platform": "linux",
+        "id": 916135752,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_arm64.tar.gz",
+        "sha256": "87ccc0d235f4d6b1746ca173d4df9e6badda0a03ff91c499c4bf6d2df78cee45",
+        "name": "AdGuardHome_linux_arm64.tar.gz"
+      },
+      {
+        "size": 10847998,
+        "platform": "windows",
+        "id": 916135745,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_windows_arm64.zip",
+        "sha256": "3a98ea07f746671e02c20b11709a33c3977dc4006fc6bc390fe68d2b7ae8b2e0",
+        "name": "AdGuardHome_windows_arm64.zip"
+      },
+      {
+        "size": 12446444,
+        "platform": "linux",
+        "id": 916135770,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_386.tar.gz",
+        "sha256": "e60a6157c23b529b92c823d2796a00f77baaeb753ba58e4e4790f9b8472968e8",
+        "name": "AdGuardHome_linux_386.tar.gz"
+      },
+      {
+        "size": 12551529,
+        "platform": "linux",
+        "id": 916135806,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_armv5.tar.gz",
+        "sha256": "64fc6e33cca36691c9d6ec670205dbb1d850d7d92a95729c19d5d7e7d7d07d8a",
+        "name": "AdGuardHome_linux_armv5.tar.gz"
+      },
+      {
+        "size": 12306659,
+        "platform": "linux",
+        "id": 916135761,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_armv6.tar.gz",
+        "sha256": "5dd4edbf71e096864f145dc7c9a0701010c94e2e41942facf5002008b7bec2ff",
+        "name": "AdGuardHome_linux_armv6.tar.gz"
+      },
+      {
+        "size": 12270091,
+        "platform": "linux",
+        "id": 916135746,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_armv7.tar.gz",
+        "sha256": "08616f8bc62a696c9b7fc0514a217fbdfcf6114c194f7e6ce2e009c2367e37b7",
+        "name": "AdGuardHome_linux_armv7.tar.gz"
+      },
+      {
+        "size": 11987588,
+        "platform": "linux",
+        "id": 916135762,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_mips_softfloat.tar.gz",
+        "sha256": "9b63a466d7f413e99ee81e43f729ae812d404cf26f5251cfd6911a65dd4f81fd",
+        "name": "AdGuardHome_linux_mips_softfloat.tar.gz"
+      },
+      {
+        "size": 11492483,
+        "platform": "linux",
+        "id": 916135743,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_mips64_softfloat.tar.gz",
+        "sha256": "e277884d7c4f8f0cd9275e78cdbff4bf8db48d880f4f13a1587d3f807f635ead",
+        "name": "AdGuardHome_linux_mips64_softfloat.tar.gz"
+      },
+      {
+        "size": 11396933,
+        "platform": "linux",
+        "id": 916135786,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_mips64le_softfloat.tar.gz",
+        "sha256": "5a928fea26ea8d634f72c4951d2e596329ad94eb28838ee6dbce5ed26663be5a",
+        "name": "AdGuardHome_linux_mips64le_softfloat.tar.gz"
+      },
+      {
+        "size": 11902770,
+        "platform": "linux",
+        "id": 916135763,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_mipsle_softfloat.tar.gz",
+        "sha256": "e416e42821aa23419a8df83c39d63cd75688aaa7b9b5853ed8a3b62431b57bbd",
+        "name": "AdGuardHome_linux_mipsle_softfloat.tar.gz"
+      },
+      {
+        "size": 11886886,
+        "platform": "linux",
+        "id": 916135753,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_ppc64le.tar.gz",
+        "sha256": "d5a5dccf443a133ed6b92e0e123e67ea6ab6328f4acf5a3579c4b8195a680108",
+        "name": "AdGuardHome_linux_ppc64le.tar.gz"
+      },
+      {
+        "size": 12166142,
+        "platform": "linux",
+        "id": 916135742,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_riscv64.tar.gz",
+        "sha256": "946f48a2cd60980fc69b23e1a3d701f68ab1bab0a809bbbc751684e51032360d",
+        "name": "AdGuardHome_linux_riscv64.tar.gz"
+      },
+      {
+        "size": 11825349,
+        "platform": "windows",
+        "id": 916135750,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_windows_386.zip",
+        "sha256": "febca853c5c0134e3c99ca5883c328ad7f67425bfde1a348679144d6d8b8cb50",
+        "name": "AdGuardHome_windows_386.zip"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T21:07:22.2174744+07:00",
@@ -874,9 +2136,52 @@
     "key": "seaweedfs/seaweedfs",
     "software_route": "/software/seaweedfs",
     "store_url": "https://apps.bdsg.vn/vi/app/seaweedfs/seaweedfs",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/apache-2.0",
-    "metadata_evidence": "https://api.github.com/repos/seaweedfs/seaweedfs"
+    "metadata_evidence": "https://api.github.com/repos/seaweedfs/seaweedfs",
+    "release_source": "https://github.com/seaweedfs/seaweedfs/releases/tag/4.59",
+    "assets": [
+      {
+        "size": 55755741,
+        "platform": "macos",
+        "id": 914242635,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/darwin_amd64.tar.gz",
+        "sha256": "3cfc0e8a0bf0e7e3062cc178827a6ce99d1395780457c3679cd18d447030597a",
+        "name": "darwin_amd64.tar.gz"
+      },
+      {
+        "size": 54603496,
+        "platform": "linux",
+        "id": 914246202,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/linux_amd64.tar.gz",
+        "sha256": "6d4d63ecde9772b34aea4a23d159179dab050ad5d0163d2718d619c88728d8ab",
+        "name": "linux_amd64.tar.gz"
+      },
+      {
+        "size": 54878313,
+        "platform": "windows",
+        "id": 914217077,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/windows_amd64.zip",
+        "sha256": "319d9bcf31f5b3bf011519c141a7670cb03db219240353c5a5703f72f8a94481",
+        "name": "windows_amd64.zip"
+      },
+      {
+        "size": 50546833,
+        "platform": "macos",
+        "id": 914249978,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/darwin_arm64.tar.gz",
+        "sha256": "a4264d3e8aacc785be75a8e1b6407724c0d9d64dd398f0ba9d02846be3cdde67",
+        "name": "darwin_arm64.tar.gz"
+      },
+      {
+        "size": 48106177,
+        "platform": "linux",
+        "id": 914256066,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/linux_arm64.tar.gz",
+        "sha256": "671fec214cf7ffcd92be414524790d726f77676e874d12f7d0f58d504456bf08",
+        "name": "linux_arm64.tar.gz"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T22:06:32.7421865+07:00",
@@ -894,9 +2199,124 @@
     "key": "rtk-ai/rtk",
     "software_route": "/software/rtk",
     "store_url": "https://apps.bdsg.vn/vi/app/rtk-ai/rtk",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/apache-2.0",
-    "metadata_evidence": "https://api.github.com/repos/rtk-ai/rtk"
+    "metadata_evidence": "https://api.github.com/repos/rtk-ai/rtk",
+    "release_source": "https://github.com/rtk-ai/rtk/releases/tag/v1.4.0",
+    "assets": [
+      {
+        "size": 4851356,
+        "platform": "linux",
+        "id": 889513695,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_1.4.0-1_amd64.deb",
+        "sha256": "72bd6603a6a94bb97eb92c5185c06b52297e0ef826ffe56b3e9ab32541adc753",
+        "name": "rtk-oss_1.4.0-1_amd64.deb"
+      },
+      {
+        "size": 4851356,
+        "platform": "linux",
+        "id": 889513700,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_amd64.deb",
+        "sha256": "72bd6603a6a94bb97eb92c5185c06b52297e0ef826ffe56b3e9ab32541adc753",
+        "name": "rtk-oss_amd64.deb"
+      },
+      {
+        "size": 6352931,
+        "platform": "linux",
+        "id": 889513691,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-1.4.0-1.x86_64.rpm",
+        "sha256": "c83df58a6f02e587bfbd28ae179c641ed5babb343ef422d60606cb2be0f65a79",
+        "name": "rtk-oss-1.4.0-1.x86_64.rpm"
+      },
+      {
+        "size": 5846592,
+        "platform": "macos",
+        "id": 889513712,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-apple-darwin.tar.gz",
+        "sha256": "30c5fb9f9a72008fc0b66788035157cce4d8ff27e8d48bc52ce135fdcc5a615e",
+        "name": "rtk-oss-x86_64-apple-darwin.tar.gz"
+      },
+      {
+        "size": 6153146,
+        "platform": "windows",
+        "id": 889513722,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-pc-windows-msvc.zip",
+        "sha256": "21b784caca5ade58b7db59ef91cd57d6ba453fe16f4416d47351526b0f65ae37",
+        "name": "rtk-oss-x86_64-pc-windows-msvc.zip"
+      },
+      {
+        "size": 6401239,
+        "platform": "linux",
+        "id": 889513704,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "73a40ba6c7a1c4d2dc92f59976dfb043203e52d714d20efc906297a254a7a838",
+        "name": "rtk-oss-x86_64-unknown-linux-musl.tar.gz"
+      },
+      {
+        "size": 6352931,
+        "platform": "linux",
+        "id": 889513687,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss.x86_64.rpm",
+        "sha256": "c83df58a6f02e587bfbd28ae179c641ed5babb343ef422d60606cb2be0f65a79",
+        "name": "rtk-oss.x86_64.rpm"
+      },
+      {
+        "size": 4071320,
+        "platform": "linux",
+        "id": 889513714,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_1.4.0-1_arm64.deb",
+        "sha256": "2a17fe8dcd0e43502310189a797b821a538937612179c2ef322b65066145412a",
+        "name": "rtk-oss_1.4.0-1_arm64.deb"
+      },
+      {
+        "size": 4071320,
+        "platform": "linux",
+        "id": 889513694,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_arm64.deb",
+        "sha256": "2a17fe8dcd0e43502310189a797b821a538937612179c2ef322b65066145412a",
+        "name": "rtk-oss_arm64.deb"
+      },
+      {
+        "size": 5695703,
+        "platform": "linux",
+        "id": 889513715,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-1.4.0-1.aarch64.rpm",
+        "sha256": "48e63e8eea8d8dac0028d77bfa09e5519ee4e552865f17a493d6be2cf7ceb8f3",
+        "name": "rtk-oss-1.4.0-1.aarch64.rpm"
+      },
+      {
+        "size": 5385439,
+        "platform": "macos",
+        "id": 889513696,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-apple-darwin.tar.gz",
+        "sha256": "a8914701b8b7406924b48f2427e819c79fc6e0a56c7f4ef871301cf4fe1b56cc",
+        "name": "rtk-oss-aarch64-apple-darwin.tar.gz"
+      },
+      {
+        "size": 5647558,
+        "platform": "linux",
+        "id": 889513707,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "3ee81b89d0e10da1f5de4bf9041763bf97f013ebaf6b09e7b0fa68b20dcd31a3",
+        "name": "rtk-oss-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      {
+        "size": 5736025,
+        "platform": "linux",
+        "id": 889513717,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-unknown-linux-musl.tar.gz",
+        "sha256": "0e36be83aaffe3e7d035547b5c7bd496c27c9b1d0956353ed47fcae39f9f3f08",
+        "name": "rtk-oss-aarch64-unknown-linux-musl.tar.gz"
+      },
+      {
+        "size": 5695703,
+        "platform": "linux",
+        "id": 889513718,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss.aarch64.rpm",
+        "sha256": "48e63e8eea8d8dac0028d77bfa09e5519ee4e552865f17a493d6be2cf7ceb8f3",
+        "name": "rtk-oss.aarch64.rpm"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T22:07:18.3729996+07:00",
@@ -904,9 +2324,140 @@
     "key": "techarohq/anubis",
     "software_route": "/software/anubis",
     "store_url": "https://apps.bdsg.vn/vi/app/TecharoHQ/anubis",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_GITHUB_RELEASE_METADATA_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mit",
-    "metadata_evidence": "https://api.github.com/repos/techarohq/anubis"
+    "metadata_evidence": "https://api.github.com/repos/techarohq/anubis",
+    "release_source": "https://github.com/TecharoHQ/anubis/releases/tag/v1.29.1",
+    "assets": [
+      {
+        "size": 25036922,
+        "platform": "linux",
+        "id": 912856460,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis_1.29.1_amd64.deb",
+        "sha256": "daf114cf6c37402a7910e24144f77ab2d35b64dd1277dfeec7df4638a39890b5",
+        "name": "anubis_1.29.1_amd64.deb"
+      },
+      {
+        "size": 25051615,
+        "platform": "linux",
+        "id": 912856421,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-1.x86_64.rpm",
+        "sha256": "126b2e1d04fbff3bd8ed9d9d9a03cee7e946bfaf5f6819b4b65f2ab98dbc85f5",
+        "name": "anubis-1.29.1-1.x86_64.rpm"
+      },
+      {
+        "size": 25036997,
+        "platform": "linux",
+        "id": 912856332,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-linux-amd64.tar.gz",
+        "sha256": "14ee37ef62cba426539ee8560d5a9f1bbf3a7e5b756f4ad49151982df06d29c7",
+        "name": "anubis-1.29.1-linux-amd64.tar.gz"
+      },
+      {
+        "size": 27838976,
+        "platform": "windows",
+        "id": 912855373,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-windows-amd64.msi",
+        "sha256": "419e0d3cfd63872966391708bc276489d5a69a1e188bdb39cfa157efbf69d351",
+        "name": "anubis-1.29.1-windows-amd64.msi"
+      },
+      {
+        "size": 26988071,
+        "platform": "windows",
+        "id": 912855576,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-windows-amd64.zip",
+        "sha256": "e0b0d2fd5656f5d7229ba442b30dfa58df6378b745febb1e30e60de8013d3b8c",
+        "name": "anubis-1.29.1-windows-amd64.zip"
+      },
+      {
+        "size": 22329112,
+        "platform": "linux",
+        "id": 912856271,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis_1.29.1_arm64.deb",
+        "sha256": "843b09aed68ee5f0cf367b459378c07163f4f164d2ab323719a04633e01c7973",
+        "name": "anubis_1.29.1_arm64.deb"
+      },
+      {
+        "size": 22347217,
+        "platform": "linux",
+        "id": 912856227,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-1.aarch64.rpm",
+        "sha256": "5f737d63a90993c204477e3b46c39010714131a85e3ddc8f15075bfd0f327849",
+        "name": "anubis-1.29.1-1.aarch64.rpm"
+      },
+      {
+        "size": 22327937,
+        "platform": "linux",
+        "id": 912856158,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-linux-arm64.tar.gz",
+        "sha256": "085a1792acdb9a74ca6d70f7bb3f3cf6c1852b57a29769413981eb5fd1b768ab",
+        "name": "anubis-1.29.1-linux-arm64.tar.gz"
+      },
+      {
+        "size": 24571904,
+        "platform": "windows",
+        "id": 912855328,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-windows-arm64.msi",
+        "sha256": "5f4d1a8e5b691092109feb3a9881c85d724696a439a9d57be385bedceb3f8b4f",
+        "name": "anubis-1.29.1-windows-arm64.msi"
+      },
+      {
+        "size": 23592000,
+        "platform": "windows",
+        "id": 912855527,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-windows-arm64.zip",
+        "sha256": "041a89bf7a101fa33acfb14aa141077466ad3c7aeb40cea92dbacf0ea2d60b21",
+        "name": "anubis-1.29.1-windows-arm64.zip"
+      },
+      {
+        "size": 21864120,
+        "platform": "linux",
+        "id": 912856129,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis_1.29.1_ppc64el.deb",
+        "sha256": "7dd1c7537fb8bd61a44d3ad95c17ae769f0abf0d4e8c682a9b109f362cd86e96",
+        "name": "anubis_1.29.1_ppc64el.deb"
+      },
+      {
+        "size": 23346718,
+        "platform": "linux",
+        "id": 912855886,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis_1.29.1_riscv64.deb",
+        "sha256": "0247c433db6b89b9505ee0e1c2fb2c660c4c0ae90415e27b9a68e5cc1a304107",
+        "name": "anubis_1.29.1_riscv64.deb"
+      },
+      {
+        "size": 21880267,
+        "platform": "linux",
+        "id": 912856084,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-1.ppc64le.rpm",
+        "sha256": "1478b23b9c45ec67c6d5926acd9709267a148eaaecc1fb4022c244ccee94d95f",
+        "name": "anubis-1.29.1-1.ppc64le.rpm"
+      },
+      {
+        "size": 23358112,
+        "platform": "linux",
+        "id": 912855839,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-1.riscv64.rpm",
+        "sha256": "e0c37e6864f96338a53c500267ecb3987c9fed846fc37521333f32632e147c11",
+        "name": "anubis-1.29.1-1.riscv64.rpm"
+      },
+      {
+        "size": 21858182,
+        "platform": "linux",
+        "id": 912855986,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-linux-ppc64le.tar.gz",
+        "sha256": "031d4e0d6a7461b1aa5dd091de8371688f07f894f10eed099168cae37966cd35",
+        "name": "anubis-1.29.1-linux-ppc64le.tar.gz"
+      },
+      {
+        "size": 23344756,
+        "platform": "linux",
+        "id": 912855717,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-linux-riscv64.tar.gz",
+        "sha256": "498422944277bb3a3d424721d894ecf82d6d0a051ad46d8dbbe75fcc0aa3fc34",
+        "name": "anubis-1.29.1-linux-riscv64.tar.gz"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T22:07:13.13023+07:00",

@@ -62,7 +62,7 @@ export function Glance({ app, platforms, version, released, others, steps }: { a
           <div className="gl-t"><table>
             <thead><tr><th>App</th><th>Stars</th><th>License</th><th>Last change</th><th>Platforms</th></tr></thead>
             <tbody>{rows.map((a, i) => (
-              <tr key={a.fullName}><th scope="row" translate="no">{i ? <Link className="link" href={`/app/${a.owner}/${a.name}`}>{appTitle(a.name)}</Link> : appTitle(a.name)}</th><td>{compact(a.stars)}</td><td translate="no">{a.license || "None found"}</td><td>{ago(a.pushedAt)}</td><td>{plats(a).join(", ") || "Source code"}</td></tr>
+              <tr key={a.fullName}><th scope="row" translate="no">{i ? <Link className="link" href={`/app/${a.owner}/${a.name}`}>{appTitle(a.name)}</Link> : appTitle(a.name)}</th><td>{a.stars>0?compact(a.stars):"—"}</td><td translate="no">{a.license || "None found"}</td><td>{ago(a.pushedAt)}</td><td>{plats(a).join(", ") || "Source code"}</td></tr>
             ))}</tbody>
           </table></div>
         </>

@@ -129,13 +129,33 @@
       "search-harness"
     ],
     "stars": 95928,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "ragflow-cli-v1.1.0-windows-amd64.exe",
+        "size": 34846208,
+        "file": true,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-windows-amd64.exe"
+      },
+      "macos": {
+        "name": "ragflow-cli-v1.1.0-darwin-amd64",
+        "size": 34962208,
+        "file": true,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-darwin-amd64"
+      },
+      "linux": {
+        "name": "ragflow-cli-v1.1.0-linux-amd64",
+        "size": 34082976,
+        "file": true,
+        "url": "https://github.com/infiniflow/ragflow/releases/download/v1.1.0/ragflow-cli-v1.1.0-linux-amd64"
+      }
+    },
     "url": "https://github.com/infiniflow/ragflow",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "ragflow",
     "homepage": "https://ragflow.io",
-    "owner": "infiniflow"
+    "owner": "infiniflow",
+    "version": "v1.1.0"
   },
   {
     "avatar": "",
@@ -164,13 +184,33 @@
       "vector-database"
     ],
     "stars": 69669,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "AnythingLLMDesktop-Arm64.exe",
+        "size": 332230368,
+        "file": true,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Arm64.exe"
+      },
+      "macos": {
+        "name": "AnythingLLMDesktop-Silicon.dmg",
+        "size": 548575684,
+        "file": true,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Silicon.dmg"
+      },
+      "linux": {
+        "name": "AnythingLLMDesktop-Arm64.AppImage",
+        "size": 685581895,
+        "file": true,
+        "url": "https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Arm64.AppImage"
+      }
+    },
     "url": "https://github.com/Mintplex-Labs/anything-llm",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "JavaScript",
     "name": "anything-llm",
     "homepage": "https://anythingllm.com",
-    "owner": "Mintplex-Labs"
+    "owner": "Mintplex-Labs",
+    "version": "v1.21.0"
   },
   {
     "avatar": "",
@@ -228,13 +268,21 @@
       "stable-diffusion"
     ],
     "stars": 153238,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "ComfyUI_windows_portable_nvidia_arm64.7z",
+        "size": 1804132530,
+        "file": true,
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.50.0/ComfyUI_windows_portable_nvidia_arm64.7z"
+      }
+    },
     "url": "https://github.com/Comfy-Org/ComfyUI",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Python",
     "name": "ComfyUI",
     "homepage": "https://www.comfy.org/",
-    "owner": "Comfy-Org"
+    "owner": "Comfy-Org",
+    "version": "v0.50.0"
   },
   {
     "avatar": "",
@@ -247,13 +295,33 @@
     "descriptionVi": "Khám phá pi, toolkit tác nhân AI có API LLM thống nhất, vòng lặp tác nhân, TUI và CLI lập trình. Hồ sơ nghiên cứu cấu trúc công cụ, đầu vào và cách kiểm soát thao tác mã nguồn.",
     "topics": [],
     "stars": 129859,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "pi-windows-x64.zip",
+        "size": 62104500,
+        "file": true,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-windows-x64.zip"
+      },
+      "macos": {
+        "name": "pi-darwin-x64.tar.gz",
+        "size": 50749610,
+        "file": true,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-darwin-x64.tar.gz"
+      },
+      "linux": {
+        "name": "pi-linux-x64.tar.gz",
+        "size": 59087655,
+        "file": true,
+        "url": "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-linux-x64.tar.gz"
+      }
+    },
     "url": "https://github.com/earendil-works/pi",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "TypeScript",
     "name": "pi",
     "homepage": null,
-    "owner": "earendil-works"
+    "owner": "earendil-works",
+    "version": "v1.12.0"
   },
   {
     "avatar": "",
@@ -358,13 +426,33 @@
       "tts"
     ],
     "stars": 51163,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "local-ai-v5.3.1-windows-amd64.exe",
+        "size": 233142784,
+        "file": true,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/local-ai-v5.3.1-windows-amd64.exe"
+      },
+      "macos": {
+        "name": "local-ai-v5.3.1-darwin-arm64",
+        "size": 220613298,
+        "file": true,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/local-ai-v5.3.1-darwin-arm64"
+      },
+      "linux": {
+        "name": "local-ai-v5.3.1-linux-amd64",
+        "size": 228737186,
+        "file": true,
+        "url": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/local-ai-v5.3.1-linux-amd64"
+      }
+    },
     "url": "https://github.com/mudler/LocalAI",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "LocalAI",
     "homepage": "https://localai.io",
-    "owner": "mudler"
+    "owner": "mudler",
+    "version": "v5.3.1"
   },
   {
     "avatar": "",
@@ -398,13 +486,27 @@
       "vibe-coding"
     ],
     "stars": 113655,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "open-design-0.27.4-win-x64-setup.exe",
+        "size": 466074077,
+        "file": true,
+        "url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-win-x64-setup.exe"
+      },
+      "macos": {
+        "name": "open-design-0.27.4-mac-x64.dmg",
+        "size": 451916686,
+        "file": true,
+        "url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-x64.dmg"
+      }
+    },
     "url": "https://github.com/nexu-io/open-design",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "TypeScript",
     "name": "open-design",
     "homepage": "https://open-design.ai",
-    "owner": "nexu-io"
+    "owner": "nexu-io",
+    "version": "open-design-v0.27.4"
   },
   {
     "avatar": "",
@@ -446,13 +548,33 @@
       "openai"
     ],
     "stars": 96449,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "OpenHands-Agent-Canvas-Setup-1.60.0.exe",
+        "size": 169447207,
+        "file": true,
+        "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands-Agent-Canvas-Setup-1.60.0.exe"
+      },
+      "macos": {
+        "name": "OpenHands-Agent-Canvas-1.60.0-universal.dmg",
+        "size": 351163322,
+        "file": true,
+        "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands-Agent-Canvas-1.60.0-universal.dmg"
+      },
+      "linux": {
+        "name": "agent-canvas_1.60.0_amd64.deb",
+        "size": 158804688,
+        "file": true,
+        "url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/agent-canvas_1.60.0_amd64.deb"
+      }
+    },
     "url": "https://github.com/OpenHands/OpenHands",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "TypeScript",
     "name": "OpenHands",
     "homepage": "https://openhands.dev",
-    "owner": "OpenHands"
+    "owner": "OpenHands",
+    "version": "v1.60.0"
   },
   {
     "avatar": "",
@@ -482,13 +604,33 @@
       "visualizer"
     ],
     "stars": 33823,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "Netron-Setup-9.4.2.exe",
+        "size": 221534720,
+        "file": true,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-Setup-9.4.2.exe"
+      },
+      "macos": {
+        "name": "Netron-9.4.2-mac.zip",
+        "size": 221496174,
+        "file": true,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-9.4.2-mac.zip"
+      },
+      "linux": {
+        "name": "Netron-9.4.2-amd64.deb",
+        "size": 105170204,
+        "file": true,
+        "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-9.4.2-amd64.deb"
+      }
+    },
     "url": "https://github.com/lutzroeder/netron",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "JavaScript",
     "name": "netron",
     "homepage": "https://netron.app",
-    "owner": "lutzroeder"
+    "owner": "lutzroeder",
+    "version": "v9.4.2"
   },
   {
     "avatar": "",
@@ -1036,13 +1178,33 @@
       "personal-finance"
     ],
     "stars": 31069,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "Actual-windows-x64.appx",
+        "size": 188774104,
+        "file": true,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-x64.appx"
+      },
+      "macos": {
+        "name": "Actual-mac-x64.dmg",
+        "size": 156133372,
+        "file": true,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-x64.dmg"
+      },
+      "linux": {
+        "name": "Actual-linux-x86_64.AppImage",
+        "size": 151585516,
+        "file": true,
+        "url": "https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-x86_64.AppImage"
+      }
+    },
     "url": "https://github.com/actualbudget/actual",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "TypeScript",
     "name": "actual",
     "homepage": "https://actualbudget.org",
-    "owner": "actualbudget"
+    "owner": "actualbudget",
+    "version": "v26.12.0"
   },
   {
     "avatar": "",
@@ -1327,13 +1489,33 @@
       "supergraph"
     ],
     "stars": 32128,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "cli-hasura-windows-amd64.exe",
+        "size": 88361608,
+        "file": true,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-windows-amd64.exe"
+      },
+      "macos": {
+        "name": "cli-hasura-darwin-amd64",
+        "size": 93752016,
+        "file": true,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-darwin-amd64"
+      },
+      "linux": {
+        "name": "cli-hasura-linux-amd64",
+        "size": 29782504,
+        "file": true,
+        "url": "https://github.com/hasura/graphql-engine/releases/download/v2.50.12/cli-hasura-linux-amd64"
+      }
+    },
     "url": "https://github.com/hasura/graphql-engine",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "TypeScript",
     "name": "graphql-engine",
     "homepage": "https://hasura.io",
-    "owner": "hasura"
+    "owner": "hasura",
+    "version": "v2.50.12"
   },
   {
     "avatar": "",
@@ -1593,13 +1775,39 @@
       "wiki"
     ],
     "stars": 80957,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "AppFlowy-0.16.0-windows-x86_64.exe",
+        "size": 105683736,
+        "file": true,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-windows-x86_64.exe"
+      },
+      "android": {
+        "name": "AppFlowy-0.16.0-android.apk",
+        "size": 246851828,
+        "file": true,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-android.apk"
+      },
+      "macos": {
+        "name": "AppFlowy-0.16.0-macos-universal.dmg",
+        "size": 249141349,
+        "file": true,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-universal.dmg"
+      },
+      "linux": {
+        "name": "AppFlowy-0.16.0-linux-x86_64.AppImage",
+        "size": 191490552,
+        "file": true,
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.AppImage"
+      }
+    },
     "url": "https://github.com/AppFlowy-IO/AppFlowy",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Dart",
     "name": "AppFlowy",
     "homepage": "https://appflowy.com",
-    "owner": "AppFlowy-IO"
+    "owner": "AppFlowy-IO",
+    "version": "0.16.0"
   },
   {
     "avatar": "",
@@ -1823,13 +2031,33 @@
       "golang"
     ],
     "stars": 29108,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "cloudreve_4.20.0_windows_amd64.zip",
+        "size": 40357967,
+        "file": true,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_windows_amd64.zip"
+      },
+      "macos": {
+        "name": "cloudreve_4.20.0_darwin_amd64.tar.gz",
+        "size": 40364908,
+        "file": true,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_darwin_amd64.tar.gz"
+      },
+      "linux": {
+        "name": "cloudreve_4.20.0_linux_amd64.tar.gz",
+        "size": 39935659,
+        "file": true,
+        "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_linux_amd64.tar.gz"
+      }
+    },
     "url": "https://github.com/cloudreve/cloudreve",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "cloudreve",
     "homepage": "https://cloudreve.org",
-    "owner": "cloudreve"
+    "owner": "cloudreve",
+    "version": "4.20.0"
   },
   {
     "avatar": "",
@@ -2092,13 +2320,33 @@
       "youtube-shorts"
     ],
     "stars": 150969,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "MoneyPrinterTurbo-Desktop-windows-x64.zip",
+        "size": 455725534,
+        "file": true,
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-windows-x64.zip"
+      },
+      "macos": {
+        "name": "MoneyPrinterTurbo-Desktop-macos-arm64.zip",
+        "size": 407986201,
+        "file": true,
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-macos-arm64.zip"
+      },
+      "linux": {
+        "name": "MoneyPrinterTurbo-Desktop-ubuntu-x64.zip",
+        "size": 552911750,
+        "file": true,
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/download/v1.3.14/MoneyPrinterTurbo-Desktop-ubuntu-x64.zip"
+      }
+    },
     "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Python",
     "name": "MoneyPrinterTurbo",
     "homepage": null,
-    "owner": "harry0703"
+    "owner": "harry0703",
+    "version": "v1.3.14"
   },
   {
     "avatar": "",
@@ -2407,13 +2655,33 @@
       "web-server"
     ],
     "stars": 80497,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "caddy_2.11.9_windows_amd64.zip",
+        "size": 18384117,
+        "file": true,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_amd64.zip"
+      },
+      "macos": {
+        "name": "caddy_2.11.9_mac_amd64.tar.gz",
+        "size": 18468908,
+        "file": true,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_mac_amd64.tar.gz"
+      },
+      "linux": {
+        "name": "caddy_2.11.9_linux_amd64.deb",
+        "size": 18049414,
+        "file": true,
+        "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_linux_amd64.deb"
+      }
+    },
     "url": "https://github.com/caddyserver/caddy",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "caddy",
     "homepage": "https://caddyserver.com",
-    "owner": "caddyserver"
+    "owner": "caddyserver",
+    "version": "v2.11.9"
   },
   {
     "avatar": "",
@@ -2434,13 +2702,33 @@
       "vscode-remote"
     ],
     "stars": 80135,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "code-server-4.151.0-windows-amd64.tar.gz",
+        "size": 209475623,
+        "file": true,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-windows-amd64.tar.gz"
+      },
+      "macos": {
+        "name": "code-server-4.151.0-macos-amd64.tar.gz",
+        "size": 230105176,
+        "file": true,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server-4.151.0-macos-amd64.tar.gz"
+      },
+      "linux": {
+        "name": "code-server_4.151.0_amd64.deb",
+        "size": 227872528,
+        "file": true,
+        "url": "https://github.com/coder/code-server/releases/download/v4.151.0/code-server_4.151.0_amd64.deb"
+      }
+    },
     "url": "https://github.com/coder/code-server",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "TypeScript",
     "name": "code-server",
     "homepage": "https://coder.com",
-    "owner": "coder"
+    "owner": "coder",
+    "version": "v4.151.0"
   },
   {
     "avatar": "",
@@ -2532,13 +2820,33 @@
       "traefik"
     ],
     "stars": 66197,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "traefik_v3.8.3_windows_amd64.zip",
+        "size": 60972915,
+        "file": true,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_windows_amd64.zip"
+      },
+      "macos": {
+        "name": "traefik_v3.8.3_darwin_amd64.tar.gz",
+        "size": 61843651,
+        "file": true,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_darwin_amd64.tar.gz"
+      },
+      "linux": {
+        "name": "traefik_v3.8.3_linux_amd64.tar.gz",
+        "size": 60342416,
+        "file": true,
+        "url": "https://github.com/traefik/traefik/releases/download/v3.8.3/traefik_v3.8.3_linux_amd64.tar.gz"
+      }
+    },
     "url": "https://github.com/traefik/traefik",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "traefik",
     "homepage": "https://traefik.io",
-    "owner": "traefik"
+    "owner": "traefik",
+    "version": "v3.8.3"
   },
   {
     "avatar": "",
@@ -2560,13 +2868,21 @@
       "webdav-server"
     ],
     "stars": 47752,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "copyparty.exe",
+        "size": 13232236,
+        "file": true,
+        "url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.exe"
+      }
+    },
     "url": "https://github.com/9001/copyparty",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Python",
     "name": "copyparty",
     "homepage": "https://copyparty.eu/",
-    "owner": "9001"
+    "owner": "9001",
+    "version": "v1.20.29"
   },
   {
     "avatar": "",
@@ -2590,13 +2906,33 @@
       "privacy"
     ],
     "stars": 39579,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "AdGuardHome_windows_amd64.zip",
+        "size": 12067217,
+        "file": true,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_windows_amd64.zip"
+      },
+      "macos": {
+        "name": "AdGuardHome_darwin_amd64.zip",
+        "size": 13022200,
+        "file": true,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_darwin_amd64.zip"
+      },
+      "linux": {
+        "name": "AdGuardHome_linux_amd64.tar.gz",
+        "size": 12940616,
+        "file": true,
+        "url": "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.3/AdGuardHome_linux_amd64.tar.gz"
+      }
+    },
     "url": "https://github.com/AdguardTeam/AdGuardHome",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "AdGuardHome",
     "homepage": "https://adguard.com/adguard-home/overview.html",
-    "owner": "AdguardTeam"
+    "owner": "AdguardTeam",
+    "version": "v1.0.3"
   },
   {
     "avatar": "",
@@ -2752,13 +3088,33 @@
       "vector-search"
     ],
     "stars": 36778,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "windows_amd64.zip",
+        "size": 54878313,
+        "file": true,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/windows_amd64.zip"
+      },
+      "macos": {
+        "name": "darwin_amd64.tar.gz",
+        "size": 55755741,
+        "file": true,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/darwin_amd64.tar.gz"
+      },
+      "linux": {
+        "name": "linux_amd64.tar.gz",
+        "size": 54603496,
+        "file": true,
+        "url": "https://github.com/seaweedfs/seaweedfs/releases/download/4.59/linux_amd64.tar.gz"
+      }
+    },
     "url": "https://github.com/seaweedfs/seaweedfs",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "seaweedfs",
     "homepage": "https://seaweedfs.com",
-    "owner": "seaweedfs"
+    "owner": "seaweedfs",
+    "version": "4.59"
   },
   {
     "avatar": "",
@@ -2817,13 +3173,33 @@
       "token-optimization"
     ],
     "stars": 91287,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "name": "rtk-oss-x86_64-pc-windows-msvc.zip",
+        "size": 6153146,
+        "file": true,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-pc-windows-msvc.zip"
+      },
+      "macos": {
+        "name": "rtk-oss-x86_64-apple-darwin.tar.gz",
+        "size": 5846592,
+        "file": true,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-apple-darwin.tar.gz"
+      },
+      "linux": {
+        "name": "rtk-oss_1.4.0-1_amd64.deb",
+        "size": 4851356,
+        "file": true,
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_1.4.0-1_amd64.deb"
+      }
+    },
     "url": "https://github.com/rtk-ai/rtk",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Rust",
     "name": "rtk",
     "homepage": "https://www.rtk-ai.app",
-    "owner": "rtk-ai"
+    "owner": "rtk-ai",
+    "version": "v1.4.0"
   },
   {
     "avatar": "",
@@ -2839,13 +3215,27 @@
       "security"
     ],
     "stars": 25157,
-    "downloads": {},
+    "downloads": {
+      "linux": {
+        "name": "anubis_1.29.1_amd64.deb",
+        "size": 25036922,
+        "file": true,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis_1.29.1_amd64.deb"
+      },
+      "windows": {
+        "name": "anubis-1.29.1-windows-amd64.msi",
+        "size": 27838976,
+        "file": true,
+        "url": "https://github.com/TecharoHQ/anubis/releases/download/v1.29.1/anubis-1.29.1-windows-amd64.msi"
+      }
+    },
     "url": "https://github.com/TecharoHQ/anubis",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "anubis",
     "homepage": "https://anubis.techaro.lol/",
-    "owner": "TecharoHQ"
+    "owner": "TecharoHQ",
+    "version": "v1.29.1"
   },
   {
     "avatar": "",

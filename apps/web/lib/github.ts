@@ -154,9 +154,9 @@ const JUNK = /(source|src|debug|sha\d*|checksum|\.sig|\.asc|\.sbom|\.blockmap|\.
 /** Best release file for a platform (skips checksums, sources, debug builds). */
 export function pickAsset(assets: Asset[], id: PlatformId): Asset | undefined {
   const re = PLATFORMS[id].asset;
-  const matches = (a: Asset) => re.test(a.name) && !JUNK.test(a.name);
+  const matches = (a: Asset) => a.platforms.includes(id) && !JUNK.test(a.name);
   // Prefer a general Linux download over a distro-specific Alpine package.
-  return (id === "windows" ? assets.find(a=>matches(a)&&/(?:x64|x86_64|amd64)/i.test(a.name)) : id === "macos" ? assets.find(a=>matches(a)&&/universal/i.test(a.name)) : undefined) ?? (id === "linux" ? assets.find((a) => matches(a) && !/\.apk$/i.test(a.name)) : undefined)
+  return ((id === "windows" || id === "linux") ? assets.find(a=>matches(a)&&/(?:x64|x86_64|amd64)/i.test(a.name)) : id === "macos" ? assets.find(a=>matches(a)&&/universal/i.test(a.name)) : undefined) ?? (id === "linux" ? assets.find((a) => matches(a) && !/\.apk$/i.test(a.name)) : undefined)
     ?? assets.find(matches);
 }
 
