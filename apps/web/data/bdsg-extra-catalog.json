@@ -108,7 +108,8 @@
     "language": "Python",
     "name": "langflow",
     "homepage": null,
-    "owner": "langflow-ai"
+    "owner": "langflow-ai",
+    "icon": "/publisher-icons/langflow-ai-langflow.ico"
   },
   {
     "avatar": "",
@@ -332,7 +333,8 @@
     "name": "pi",
     "homepage": null,
     "owner": "earendil-works",
-    "version": "v1.12.0"
+    "version": "v1.12.0",
+    "icon": "/publisher-icons/earendil-works-pi.png"
   },
   {
     "avatar": "",
@@ -1065,7 +1067,8 @@
     "language": "PHP",
     "name": "laravel-crm",
     "homepage": "https://krayincrm.com",
-    "owner": "krayin"
+    "owner": "krayin",
+    "icon": "/publisher-icons/krayin-laravel-crm.svg"
   },
   {
     "avatar": "",
@@ -1272,7 +1275,8 @@
     "language": "TypeScript",
     "name": "plane",
     "homepage": null,
-    "owner": "makeplane"
+    "owner": "makeplane",
+    "icon": "/publisher-icons/makeplane-plane.png"
   },
   {
     "avatar": "",
@@ -1451,7 +1455,8 @@
     "language": "TypeScript",
     "name": "umami",
     "homepage": "https://umami.is",
-    "owner": "umami-software"
+    "owner": "umami-software",
+    "icon": "/publisher-icons/umami-software-umami.svg"
   },
   {
     "avatar": "",
@@ -1933,7 +1938,8 @@
     "language": "Clojure",
     "name": "penpot",
     "homepage": "https://penpot.app",
-    "owner": "penpot"
+    "owner": "penpot",
+    "icon": "/publisher-icons/penpot-penpot.svg"
   },
   {
     "avatar": "",
@@ -3322,5 +3328,210 @@
     "name": "typesense",
     "homepage": "https://typesense.org",
     "owner": "typesense"
+  },
+  {
+    "owner": "jordanbaird",
+    "name": "Ice",
+    "fullName": "jordanbaird/Ice",
+    "description": "Open-source menu bar manager for macOS. Publisher Ice.zip version 0.11.12 verified by URL and size; publisher SHA-256 not provided. macOS 14+ per official README.",
+    "stars": 30303,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "macos",
+      "menu-bar",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "Swift",
+    "homepage": "https://icemenubar.app",
+    "url": "https://github.com/jordanbaird/Ice",
+    "pushedAt": "",
+    "version": "0.11.12",
+    "downloads": {
+      "macos": {
+        "size": 3497507,
+        "name": "Ice.zip",
+        "file": true,
+        "url": "https://github.com/jordanbaird/Ice/releases/download/0.11.12/Ice.zip"
+      }
+    },
+    "icon": "/publisher-icons/jordanbaird-ice.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "Anuken",
+    "name": "Mindustry",
+    "fullName": "Anuken/Mindustry",
+    "description": "Automation tower-defense RTS. Official Mindustry.jar desktop Java package, not a native OS installer; requires compatible Java runtime. Publisher README describes desktop builds on Windows, Linux and macOS.",
+    "stars": 30280,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "game",
+      "strategy",
+      "desktop",
+      "java"
+    ],
+    "avatar": "",
+    "language": "Java",
+    "homepage": "https://mindustrygame.github.io",
+    "url": "https://github.com/Anuken/Mindustry",
+    "pushedAt": "",
+    "version": "v160.9",
+    "downloads": {
+      "windows": {
+        "size": 88584607,
+        "name": "Mindustry.jar",
+        "file": true,
+        "url": "https://github.com/Anuken/Mindustry/releases/download/v160.9/Mindustry.jar"
+      },
+      "macos": {
+        "size": 88584607,
+        "name": "Mindustry.jar",
+        "file": true,
+        "url": "https://github.com/Anuken/Mindustry/releases/download/v160.9/Mindustry.jar"
+      },
+      "linux": {
+        "size": 88584607,
+        "name": "Mindustry.jar",
+        "file": true,
+        "url": "https://github.com/Anuken/Mindustry/releases/download/v160.9/Mindustry.jar"
+      }
+    },
+    "icon": "/publisher-icons/anuken-mindustry.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "cmderdev",
+    "name": "cmder",
+    "fullName": "cmderdev/cmder",
+    "description": "Open-source Windows console emulator collection. Official portable full and mini archives; extract according to publisher instructions.",
+    "stars": 27037,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "windows",
+      "terminal",
+      "command-line"
+    ],
+    "avatar": "",
+    "language": "PowerShell",
+    "homepage": "https://cmder.app",
+    "url": "https://github.com/cmderdev/cmder",
+    "pushedAt": "",
+    "version": "v1.3.26",
+    "downloads": {
+      "windows": {
+        "size": 167740063,
+        "name": "cmder.zip",
+        "file": true,
+        "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.zip"
+      }
+    },
+    "icon": "/publisher-icons/cmderdev-cmder.ico",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "nikitabobko",
+    "name": "AeroSpace",
+    "fullName": "nikitabobko/AeroSpace",
+    "description": "An i3-like tiling window manager for macOS. Official v0.23.0-Beta package; explicitly beta, not a production certification.",
+    "stars": 24227,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "macos",
+      "window-manager",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "Swift",
+    "homepage": "https://nikitabobko.github.io/AeroSpace/guide",
+    "url": "https://github.com/nikitabobko/AeroSpace",
+    "pushedAt": "",
+    "version": "v0.23.0-Beta",
+    "downloads": {
+      "macos": {
+        "size": 6175640,
+        "name": "AeroSpace-v0.23.0-Beta.zip",
+        "file": true,
+        "url": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.23.0-Beta/AeroSpace-v0.23.0-Beta.zip"
+      }
+    },
+    "icon": "/publisher-icons/nikitabobko-aerospace.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "google-ai-edge",
+    "name": "gallery",
+    "fullName": "google-ai-edge/gallery",
+    "description": "On-device AI demonstration gallery. Official Android general and device-specific APKs; pick compatible variants using the publisher documentation. Not BDSG signed or scanned.",
+    "stars": 25932,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "android",
+      "ai",
+      "assistant"
+    ],
+    "avatar": "",
+    "language": "Kotlin",
+    "homepage": "https://github.com/google-ai-edge/gallery",
+    "url": "https://github.com/google-ai-edge/gallery",
+    "pushedAt": "",
+    "version": "1.0.25",
+    "downloads": {
+      "android": {
+        "size": 101804156,
+        "name": "ai_edge_gallery_app.apk",
+        "file": true,
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app.apk"
+      }
+    },
+    "icon": "/publisher-icons/google-ai-edge-gallery.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "fastfetch-cli",
+    "name": "fastfetch",
+    "fullName": "fastfetch-cli/fastfetch",
+    "description": "Open-source command-line system information tool. Official desktop binary archives and Linux packages; select the matching OS and architecture. Not a graphical app.",
+    "stars": 25768,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "command-line",
+      "system-info",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "C",
+    "homepage": "https://github.com/fastfetch-cli/fastfetch",
+    "url": "https://github.com/fastfetch-cli/fastfetch",
+    "pushedAt": "",
+    "version": "2.73.1",
+    "downloads": {
+      "macos": {
+        "size": 2138477,
+        "name": "fastfetch-macos-universal.zip",
+        "file": true,
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-macos-universal.zip"
+      },
+      "linux": {
+        "size": 1539716,
+        "name": "fastfetch-linux-amd64.deb",
+        "file": true,
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.deb"
+      },
+      "windows": {
+        "size": 1523240,
+        "name": "fastfetch-windows-amd64.zip",
+        "file": true,
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-windows-amd64.zip"
+      }
+    },
+    "icon": "/publisher-icons/fastfetch-cli-fastfetch.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

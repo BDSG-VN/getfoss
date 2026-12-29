@@ -26,5 +26,11 @@
   "node-red/node-red": "Node-RED",
   "arendst/tasmota": "Tasmota",
   "krayin/laravel-crm": "Krayin CRM",
-  "actualbudget/actual": "Actual Budget"
+  "actualbudget/actual": "Actual Budget",
+  "jordanbaird/ice": "Ice",
+  "anuken/mindustry": "Mindustry",
+  "cmderdev/cmder": "Cmder",
+  "nikitabobko/aerospace": "AeroSpace",
+  "google-ai-edge/gallery": "Google AI Edge Gallery",
+  "fastfetch-cli/fastfetch": "Fastfetch"
 }

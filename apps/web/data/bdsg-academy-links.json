@@ -718,5 +718,80 @@
     "title": "Maccy: Khám phá quản lý lịch sử clipboard macOS",
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0992-p0deje-maccy",
     "state": "forthcoming"
+  },
+  "jordanbaird/ice": {
+    "state": "forthcoming",
+    "title": "Ice: Khám phá sắp xếp thanh menu macOS",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0810-jordanbaird-ice"
+  },
+  "anuken/mindustry": {
+    "state": "forthcoming",
+    "title": "Mindustry: Đọc mô hình tự động hóa trong trò chơi",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0813-anuken-mindustry"
+  },
+  "cmderdev/cmder": {
+    "state": "forthcoming",
+    "title": "Cmder: Khám phá giao diện console Windows",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0871-cmderdev-cmder"
+  },
+  "nikitabobko/aerospace": {
+    "state": "forthcoming",
+    "title": "AeroSpace: Khám phá trình quản lý cửa sổ dạng cây",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0949-nikitabobko-aerospace"
+  },
+  "google-ai-edge/gallery": {
+    "state": "forthcoming",
+    "title": "Google AI Edge Gallery: Khám phá mẫu AI chạy trên thiết bị",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0901-google-ai-edge-gallery"
+  },
+  "fastfetch-cli/fastfetch": {
+    "state": "forthcoming",
+    "title": "Fastfetch: Đọc thông tin hệ thống từ terminal",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0904-fastfetch-cli-fastfetch"
+  },
+  "quantumnous/new-api": {
+    "state": "forthcoming",
+    "title": "New API: Tìm hiểu lớp gateway LLM và kiểm soát truy cập",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0098-quantumnous-new-api"
+  },
+  "zackriya-solutions/meetily": {
+    "state": "forthcoming",
+    "title": "Meetily: Khám phá xử lý ghi chú cuộc họp tại thiết bị",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0130-zackriya-solutions-meetily"
+  },
+  "tisfeng/easydict": {
+    "state": "forthcoming",
+    "title": "Easydict: Khám phá giao diện từ điển và dịch macOS",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0167-tisfeng-easydict"
+  },
+  "palmier-io/palmier-pro": {
+    "state": "forthcoming",
+    "title": "Palmier Pro: Khám phá cấu trúc editor video macOS",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0169-palmier-io-palmier-pro"
+  },
+  "altic-dev/fluidvoice": {
+    "state": "forthcoming",
+    "title": "FluidVoice: Khám phá quy trình nhập văn bản bằng giọng nói",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0175-altic-dev-fluidvoice"
+  },
+  "wangzan101/mika": {
+    "state": "forthcoming",
+    "title": "Mika: Khám phá agent tương tác ứng dụng Android",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0183-wangzan101-mika"
+  },
+  "lollipopkit/serverbox": {
+    "state": "forthcoming",
+    "title": "ServerBox: Khám phá giao diện theo dõi máy chủ",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0190-lollipopkit-serverbox"
+  },
+  "clash-verge-rev/clash-verge-rev": {
+    "state": "forthcoming",
+    "title": "Clash Verge Rev: Tìm hiểu cấu trúc giao diện quản lý proxy",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0222-clash-verge-rev-clash-verge-rev"
+  },
+  "2dust/v2rayn": {
+    "state": "forthcoming",
+    "title": "v2rayN: Đọc cấu trúc giao diện kết nối proxy đa nền tảng",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0249-2dust-v2rayn"
   }
 }

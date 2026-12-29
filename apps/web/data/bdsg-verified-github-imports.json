@@ -1696,5 +1696,263 @@
     "api": "https://api.github.com/repos/techarohq/anubis/releases/latest",
     "name": "v1.29.1: Y'mhitra Rhul: Echo 1",
     "date": "2026-12-20T22:34:38Z"
+  },
+  {
+    "name": "Ice 0.11.12",
+    "date": "2024-10-29T19:29:03Z",
+    "tag": "0.11.12",
+    "api": "https://api.github.com/repos/jordanbaird/Ice/releases/latest",
+    "assets": [
+      {
+        "name": "Ice.zip",
+        "url": "https://github.com/jordanbaird/Ice/releases/download/0.11.12/Ice.zip",
+        "head200": true,
+        "size": 3497507,
+        "platform": "macos",
+        "id": 202659926,
+        "sha256": ""
+      }
+    ],
+    "repo": "jordanbaird/ice",
+    "source": "https://github.com/jordanbaird/Ice/releases/tag/0.11.12"
+  },
+  {
+    "name": "v8 Build 160.9",
+    "date": "2026-12-21T23:21:02Z",
+    "tag": "v160.9",
+    "api": "https://api.github.com/repos/Anuken/Mindustry/releases/latest",
+    "assets": [
+      {
+        "name": "Mindustry.jar",
+        "url": "https://github.com/Anuken/Mindustry/releases/download/v160.9/Mindustry.jar",
+        "head200": true,
+        "size": 88584607,
+        "platform": "desktop-java",
+        "id": 918421877,
+        "sha256": "6ba1e7d9464d212eba7b1aa1808a1812b9924c0be766faa4a54a2f1511fb31a1"
+      }
+    ],
+    "repo": "anuken/mindustry",
+    "source": "https://github.com/Anuken/Mindustry/releases/tag/v160.9"
+  },
+  {
+    "name": "Cmder 1.3.26",
+    "date": "2026-11-10T02:11:51Z",
+    "tag": "v1.3.26",
+    "api": "https://api.github.com/repos/cmderdev/cmder/releases/latest",
+    "assets": [
+      {
+        "name": "cmder.7z",
+        "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.7z",
+        "head200": true,
+        "size": 74475832,
+        "platform": "windows",
+        "id": 729756959,
+        "sha256": "904c032214b6deee66e7e582763680522722efac4d4039d9388d898432270c13"
+      },
+      {
+        "name": "cmder.zip",
+        "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.zip",
+        "head200": true,
+        "size": 167740063,
+        "platform": "windows",
+        "id": 729756958,
+        "sha256": "f00d7fbcc7a5ec41151d68176e14af7b006e67384d6adb9e5f80b11ebecdf65b"
+      },
+      {
+        "name": "cmder_mini.zip",
+        "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder_mini.zip",
+        "head200": true,
+        "size": 12801331,
+        "platform": "windows",
+        "id": 729756957,
+        "sha256": "cfb3accdf0f90d4e56a51f6b82eeaf96b6c9f8f7cd9f58e5c996ff1f515d19c6"
+      }
+    ],
+    "repo": "cmderdev/cmder",
+    "source": "https://github.com/cmderdev/cmder/releases/tag/v1.3.26"
+  },
+  {
+    "name": "",
+    "date": "2026-12-24T21:12:40Z",
+    "tag": "v0.23.0-Beta",
+    "api": "https://api.github.com/repos/nikitabobko/AeroSpace/releases/latest",
+    "assets": [
+      {
+        "name": "AeroSpace-v0.23.0-Beta.zip",
+        "url": "https://github.com/nikitabobko/AeroSpace/releases/download/v0.23.0-Beta/AeroSpace-v0.23.0-Beta.zip",
+        "head200": true,
+        "size": 6175640,
+        "platform": "macos",
+        "id": 936784167,
+        "sha256": "fb0e882b84ec27db4e191324b14fa00ad0d0994e5c17e11048f9ca6518929f32"
+      }
+    ],
+    "repo": "nikitabobko/aerospace",
+    "source": "https://github.com/nikitabobko/AeroSpace/releases/tag/v0.23.0-Beta"
+  },
+  {
+    "name": "1.0.25",
+    "date": "2026-12-17T18:11:29Z",
+    "tag": "1.0.25",
+    "api": "https://api.github.com/repos/google-ai-edge/gallery/releases/latest",
+    "assets": [
+      {
+        "name": "ai_edge_gallery_app.apk",
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app.apk",
+        "head200": true,
+        "size": 101804156,
+        "platform": "android",
+        "id": 897134496,
+        "sha256": "3973d6abc44396e7c629fee2300a7e7c0a69e9a21818be5cc805160e20823b6a"
+      },
+      {
+        "name": "ai_edge_gallery_app_sm8550.apk",
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app_sm8550.apk",
+        "head200": true,
+        "size": 124410891,
+        "platform": "android",
+        "id": 897131045,
+        "sha256": "249fb660cbe114e81a824221a1c2268051a1b936cd50cd4112edafd0b5b7221f"
+      },
+      {
+        "name": "ai_edge_gallery_app_sm8650.apk",
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app_sm8650.apk",
+        "head200": true,
+        "size": 124439563,
+        "platform": "android",
+        "id": 897131531,
+        "sha256": "73135c88dbeb850f6ab04621b135f3c50addcd4b95ef67bd079fc64cea22738d"
+      },
+      {
+        "name": "ai_edge_gallery_app_sm8750.apk",
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app_sm8750.apk",
+        "head200": true,
+        "size": 124554251,
+        "platform": "android",
+        "id": 897131960,
+        "sha256": "cb7ec79f124c5923a6ae0fd44351a05fd7a6563a76df5e01ed2ae2d53da7ed57"
+      },
+      {
+        "name": "ai_edge_gallery_app_sm8850.apk",
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app_sm8850.apk",
+        "head200": true,
+        "size": 125324299,
+        "platform": "android",
+        "id": 897132518,
+        "sha256": "64f62e77d30d9cda0bcb303af19af990c023bdaa1e86965ce1baea19833b3d3a"
+      },
+      {
+        "name": "ai_edge_gallery_app_tensor_g5.apk",
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app_tensor_g5.apk",
+        "head200": true,
+        "size": 108140989,
+        "platform": "android",
+        "id": 897133258,
+        "sha256": "87de400d2585298a30ce235de216d49b859028038a4e0768812a5d659129c224"
+      },
+      {
+        "name": "ai_edge_gallery_app_tensor_g6.apk",
+        "url": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app_tensor_g6.apk",
+        "head200": true,
+        "size": 108140989,
+        "platform": "android",
+        "id": 897133784,
+        "sha256": "87de400d2585298a30ce235de216d49b859028038a4e0768812a5d659129c224"
+      }
+    ],
+    "repo": "google-ai-edge/gallery",
+    "source": "https://github.com/google-ai-edge/gallery/releases/tag/1.0.25"
+  },
+  {
+    "name": "2.73.1",
+    "date": "2026-12-19T14:30:40Z",
+    "tag": "2.73.1",
+    "api": "https://api.github.com/repos/fastfetch-cli/fastfetch/releases/latest",
+    "assets": [
+      {
+        "name": "fastfetch-linux-aarch64.deb",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-aarch64.deb",
+        "head200": true,
+        "size": 1569672,
+        "platform": "linux",
+        "id": 906311964,
+        "sha256": "9067204d178549d4109dc264b629f496c46af84ceb913648048d5c7d5cdfce78"
+      },
+      {
+        "name": "fastfetch-linux-aarch64.rpm",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-aarch64.rpm",
+        "head200": true,
+        "size": 1579149,
+        "platform": "linux",
+        "id": 906311920,
+        "sha256": "8ccc7deb38c5ed2732feef8a9d006236507d207fc819ded4c201d7d5bf102cbd"
+      },
+      {
+        "name": "fastfetch-linux-aarch64.tar.gz",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-aarch64.tar.gz",
+        "head200": true,
+        "size": 1568125,
+        "platform": "linux",
+        "id": 906311869,
+        "sha256": "3bec241616475d39bc98d1e039e6e01ebc5ed108a990f5daedd0f7f35159c9d6"
+      },
+      {
+        "name": "fastfetch-linux-amd64.deb",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.deb",
+        "head200": true,
+        "size": 1539716,
+        "platform": "linux",
+        "id": 906311491,
+        "sha256": "2654351546c3a3ecb81f8ace541d797a35c88aa350b69649108d83ab07c2cc39"
+      },
+      {
+        "name": "fastfetch-linux-amd64.rpm",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.rpm",
+        "head200": true,
+        "size": 1547182,
+        "platform": "linux",
+        "id": 906311430,
+        "sha256": "45b7c261093f3aa87f1b99d9154e6f14d5e01e02c3d13afbc8fc5d03069dd7a9"
+      },
+      {
+        "name": "fastfetch-linux-amd64.tar.gz",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.tar.gz",
+        "head200": true,
+        "size": 1537226,
+        "platform": "linux",
+        "id": 906311374,
+        "sha256": "2d767ae15277135cb3eafb9b2b03db1f59670b6722bf70a4defbdff2a86ec30e"
+      },
+      {
+        "name": "fastfetch-macos-universal.zip",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-macos-universal.zip",
+        "head200": true,
+        "size": 2138477,
+        "platform": "macos",
+        "id": 906309867,
+        "sha256": "6ad0d37c97beef9b438f973e4e80f9459706c7d684f6b5afd7f815e44b011ac6"
+      },
+      {
+        "name": "fastfetch-windows-aarch64.zip",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-windows-aarch64.zip",
+        "head200": true,
+        "size": 1429155,
+        "platform": "windows",
+        "id": 906308941,
+        "sha256": "bde398dfd7c917506a1277519e7f7f7cf23a826b97c5c06458b02ad9e7ee7882"
+      },
+      {
+        "name": "fastfetch-windows-amd64.zip",
+        "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-windows-amd64.zip",
+        "head200": true,
+        "size": 1523240,
+        "platform": "windows",
+        "id": 906308803,
+        "sha256": "1fa6d2e258d128c4853aa28e1adaa66e67aaa407efa87b30a4d742c71f3e593c"
+      }
+    ],
+    "repo": "fastfetch-cli/fastfetch",
+    "source": "https://github.com/fastfetch-cli/fastfetch/releases/tag/2.73.1"
   }
 ]
