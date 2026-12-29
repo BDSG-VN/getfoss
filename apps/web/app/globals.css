@@ -912,3 +912,5 @@ details.more summary::-webkit-details-marker{display:none}
 .bdsg-source-pager button{min-width:78px;background:var(--surface-2);padding:8px 12px;border-radius:10px;color:var(--text)}
 .bdsg-source-pager button:disabled{opacity:.45;cursor:default}
 .bdsg-source-pending{padding:6px 10px;border-radius:8px;background:var(--surface-2);color:var(--text);font-size:14px;font-weight:500}
+
+.bdsg-source-list>li[data-anchor-selected=true]{outline:2px solid var(--accent);outline-offset:2px}

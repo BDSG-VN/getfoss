@@ -22,6 +22,7 @@ export default function SourceRepositoryIndex({initialRepo=null}:{initialRepo?:s
   useEffect(()=>{
     const reveal=()=>{
       cancelFrame();
+      setTargetRequest(null);
       const hash=window.location.hash;
       let key:string|null=initialRepo;
       if(hash){let id:string;try{id=decodeURIComponent(hash.slice(1))}catch{return};if(!id.startsWith("source-"))return;key=id.slice(7)}
@@ -62,7 +63,7 @@ export default function SourceRepositoryIndex({initialRepo=null}:{initialRepo?:s
     <div className="bdsg-source-search"><label htmlFor="source-repo-query">{t[2]}</label><div><input id="source-repo-query" type="search" maxLength={120} value={query} onChange={e=>changeQuery(e.target.value)} placeholder={t[2]}/><button type="button" onClick={()=>changeQuery("")} disabled={!query}>{t[3]}</button></div></div>
     <p className="bdsg-source-result" aria-live="polite">{t[11]}: {rows.length} / {all.length}</p>
     {rows.length>PAGE_SIZE&&pager("1")}
-    {!rows.length?<p className="empty" role="status">{t[4]}</p>:<ul className="bdsg-source-list">{visible.map(row=><li data-source-repo={row.repo_key} data-developer-sync={row.developer_sync} id={canonicalId(row.repo_key)} tabIndex={-1} key={row.repo_key}>
+    {!rows.length?<p className="empty" role="status">{t[4]}</p>:<ul className="bdsg-source-list">{visible.map(row=><li data-source-repo={row.repo_key} data-developer-sync={row.developer_sync} data-anchor-selected={targetRequest?.id===canonicalId(row.repo_key)?"true":undefined} id={canonicalId(row.repo_key)} tabIndex={-1} key={row.repo_key}>
       <h2><a href={row.developer_url||row.source_url} target="_blank" rel="noreferrer noopener">{row.repo_key}</a> <a className="bdsg-source-anchor" href={directHref(row.repo_key)} aria-label={t[0]+": "+row.repo_key}>#</a></h2>
       <p>{row.description}</p><dl><div><dt>{t[5]}</dt><dd>{row.license}</dd></div><div><dt>{row.source_commit?t[18]:t[6]}</dt><dd><code>{row.source_commit||row.commit}</code></dd></div></dl>
       <nav aria-label={row.repo_key}>{row.developer_url?<a href={row.developer_url} target="_blank" rel="noopener noreferrer">BDSG Developer</a>:<span className="bdsg-source-pending" role="status">{t[15]}</span>}<a href={row.source_url} target="_blank" rel="noopener noreferrer">{t[7]}</a>{row.source_license_url&&<a href={row.source_license_url} target="_blank" rel="noopener noreferrer">{t[16]}</a>}{row.source_readme_url&&<a href={row.source_readme_url} target="_blank" rel="noopener noreferrer">{t[17]}</a>}{row.academy_url&&<a href={row.academy_url} target="_blank" rel="noopener noreferrer">{t[8]}{row.academy_upcoming?" · "+t[9]:""}</a>}{row.software_url&&<a href={row.software_url} target="_blank" rel="noopener noreferrer">{t[10]}</a>}</nav>
