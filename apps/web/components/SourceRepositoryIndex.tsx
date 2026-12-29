@@ -9,19 +9,38 @@ export default function SourceRepositoryIndex(){
   const [query,setQuery]=useState("");
   // Canonical fragments deliberately use the literal owner/repo ID; URL encodes that exact key.
   useEffect(()=>{
+    let first=0,second=0;
+    const cancel=()=>{cancelAnimationFrame(first);cancelAnimationFrame(second);first=second=0};
     const reveal=()=>{
+      cancel();
+      const fragment=window.location.hash;
       let id:string;
-      try{id=decodeURIComponent(window.location.hash.slice(1))}catch{return}
+      try{id=decodeURIComponent(fragment.slice(1))}catch{return}
       if(!id.startsWith("source-")||!data.some(row=>"source-"+row.repo_key===id))return;
       setQuery("");
-      requestAnimationFrame(()=>requestAnimationFrame(()=>{
-        const target=document.getElementById(id);if(!target)return;
-        target.scrollIntoView({block:"start",behavior:"instant" as ScrollBehavior});
-        target.focus({preventScroll:true});
-      }));
+      first=requestAnimationFrame(()=>{
+        second=requestAnimationFrame(()=>{
+          if(window.location.hash!==fragment)return;
+          const target=document.getElementById(id);if(!target)return;
+          target.scrollIntoView({block:"start",behavior:"instant" as ScrollBehavior});
+          target.focus({preventScroll:true});
+        });
+      });
     };
-    reveal();window.addEventListener("hashchange",reveal);
-    return()=>window.removeEventListener("hashchange",reveal);
+    // A user who explicitly starts searching must not lose input focus to a pending fragment callback.
+    const beginSearch=(event:Event)=>{
+      if(event.target instanceof Element&&event.target.closest(".bdsg-source-search"))cancel();
+    };
+    reveal();
+    window.addEventListener("hashchange",reveal);
+    document.addEventListener("pointerdown",beginSearch,true);
+    document.addEventListener("focusin",beginSearch,true);
+    return()=>{
+      cancel();
+      window.removeEventListener("hashchange",reveal);
+      document.removeEventListener("pointerdown",beginSearch,true);
+      document.removeEventListener("focusin",beginSearch,true);
+    };
   },[]);
   const norm=(v:string)=>v.normalize("NFKC").toLocaleLowerCase();
   const rows=useMemo(()=>{const q=norm(query.trim());return q?data.filter(row=>norm(row.repo_key+" "+row.description+" "+row.license).includes(q)):data},[query]);
