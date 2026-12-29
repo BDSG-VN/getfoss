@@ -1063,5 +1063,30 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0131-alibaba-nacos",
     "title": "Nacos: Đăng ký dịch vụ và cấu hình động",
     "state": "forthcoming"
+  },
+  "derailed/k9s": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0703-derailed-k9s",
+    "title": "K9s: Khám phá quan sát Kubernetes từ terminal",
+    "state": "forthcoming"
+  },
+  "juanfont/headscale": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0530-juanfont-headscale",
+    "title": "Headscale: Khám phá control server cho mạng mesh",
+    "state": "forthcoming"
+  },
+  "herdrdev/herdr": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0451-herdrdev-herdr",
+    "title": "Herdr: Khám phá runtime dành cho coding agent",
+    "state": "forthcoming"
+  },
+  "visit-dav/visit": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1050-visit-dav-visit",
+    "title": "VisIt: Khám phá trực quan dữ liệu lưới khoa học",
+    "state": "forthcoming"
+  },
+  "postgrest/postgrest": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0859-postgrest-postgrest",
+    "title": "PostgREST: Khám phá REST API từ PostgreSQL",
+    "state": "forthcoming"
   }
 }

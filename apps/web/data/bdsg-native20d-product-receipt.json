@@ -1,0 +1,299 @@
+[
+  {
+    "repo": "derailed/k9s",
+    "app_title": "K9s",
+    "source_commit": "0ec2c3227ba4c32d8853bb6fe2cfbe4f09897b3a",
+    "root_license_url": "https://raw.githubusercontent.com/derailed/k9s/0ec2c3227ba4c32d8853bb6fe2cfbe4f09897b3a/LICENSE",
+    "root_license_sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "art_license": "Apache-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/derailed/k9s/0ec2c3227ba4c32d8853bb6fe2cfbe4f09897b3a/LICENSE",
+    "icon_url": "/publisher-icons/derailed-k9s.png",
+    "icon_source": "https://raw.githubusercontent.com/derailed/k9s/0ec2c3227ba4c32d8853bb6fe2cfbe4f09897b3a/assets/logo.png",
+    "icon_sha256": "9071cc7521adb5d347b9c55563c8807f8dd0981e6da7067ee5589f14f4a9f2e8",
+    "release_url": "https://github.com/derailed/k9s/releases/tag/v0.60.0",
+    "files": [
+      {
+        "name": "k9s_Darwin_amd64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz",
+        "head200": true,
+        "size": 45062262,
+        "platform": "macos",
+        "id": 841831080,
+        "sha256": "2bce2cb1104d65a6d20ad96c336183b2d4f5f94664c751f5f95d946f650f4140"
+      },
+      {
+        "name": "k9s_Darwin_arm64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_arm64.tar.gz",
+        "head200": true,
+        "size": 41853183,
+        "platform": "macos",
+        "id": 841831091,
+        "sha256": "5a4c07e8c3192791ff0a84b1a61741ae3991830bf01b5d4753d0427af147a3ed"
+      },
+      {
+        "name": "k9s_Linux_amd64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz",
+        "head200": true,
+        "size": 44268568,
+        "platform": "linux",
+        "id": 841831085,
+        "sha256": "5a85507b091a02d5891c90c2265d94f3ceb87b37bd9104f463fb919e7d71c53d"
+      },
+      {
+        "name": "k9s_Linux_arm64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_arm64.tar.gz",
+        "head200": true,
+        "size": 40023931,
+        "platform": "linux",
+        "id": 841831074,
+        "sha256": "02f77292730706f30448a7ed30024558505b889a8d04d0a33fbb89ee9a1d3acc"
+      },
+      {
+        "name": "k9s_Windows_amd64.zip",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip",
+        "head200": true,
+        "size": 45171931,
+        "platform": "windows",
+        "id": 841831083,
+        "sha256": "054cf1ccfb98971d7518ebe35006b1f61cf3e08cab16a7f82ee69d2cff01e226"
+      },
+      {
+        "name": "k9s_Windows_arm64.zip",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip",
+        "head200": true,
+        "size": 40152876,
+        "platform": "windows",
+        "id": 841831082,
+        "sha256": "da9f2eb499226185d6b65680dcf6cb87b01d777510ac34e555e45727b6a2897f"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0703-derailed-k9s",
+    "publisher_docs": "https://k9scli.io/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "juanfont/headscale",
+    "app_title": "Headscale",
+    "source_commit": "fe073de1c621ce3f729145a1271c8c2d70d42fb4",
+    "root_license_url": "https://raw.githubusercontent.com/juanfont/headscale/fe073de1c621ce3f729145a1271c8c2d70d42fb4/LICENSE",
+    "root_license_sha256": "e77c52635a2043a215a2905d3cf5288562acdf119a32bc8fd794d45b542c9fd8",
+    "art_license": "BSD-3-Clause",
+    "art_notice_url": "https://raw.githubusercontent.com/juanfont/headscale/fe073de1c621ce3f729145a1271c8c2d70d42fb4/LICENSE",
+    "icon_url": "/publisher-icons/juanfont-headscale.png",
+    "icon_source": "https://raw.githubusercontent.com/juanfont/headscale/fe073de1c621ce3f729145a1271c8c2d70d42fb4/docs/assets/logo/headscale3-dots.png",
+    "icon_sha256": "7f4620d77ca5b89150a573ab042fef49bc09a8adf805cee2574d0b2f4eebae43",
+    "release_url": "https://github.com/juanfont/headscale/releases/tag/v0.29.9",
+    "files": [
+      {
+        "name": "headscale_0.29.9_linux_amd64.deb",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64.deb",
+        "head200": true,
+        "size": 19858464,
+        "platform": "linux",
+        "id": 920685486,
+        "sha256": "cfda760efbbc2d619e02a4054a9eca5ac52797acb7120a0845d43535e816e0b5"
+      },
+      {
+        "name": "headscale_0.29.9_linux_arm64.deb",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_arm64.deb",
+        "head200": true,
+        "size": 18190976,
+        "platform": "linux",
+        "id": 920685431,
+        "sha256": "f806a35c05a2e73c002844b0987b0c731d5c7201ce24fa68abdb3c3c6af671a7"
+      },
+      {
+        "name": "headscale_0.29.9_darwin_amd64",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_darwin_amd64",
+        "head200": true,
+        "size": 52765168,
+        "platform": "macos",
+        "id": 920685175,
+        "sha256": "c2c87f4b45c93652f600a7e7d25d453fa181810d4acd07c9218290dc08eacdb2"
+      },
+      {
+        "name": "headscale_0.29.9_darwin_arm64",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_darwin_arm64",
+        "head200": true,
+        "size": 49862818,
+        "platform": "macos",
+        "id": 920685387,
+        "sha256": "cccc19dbfc704f150ba8be5ee5195091ea2f45a98588e3e7923c698d5bce10e9"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0530-juanfont-headscale",
+    "publisher_docs": "https://headscale.net/stable/about/releases/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "herdrdev/herdr",
+    "app_title": "Herdr TUI",
+    "source_commit": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
+    "root_license_url": "https://raw.githubusercontent.com/herdrdev/herdr/fc0f99a5c54e40e60270c4f91c20ebaef03bb924/LICENSE",
+    "root_license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "art_license": "Apache-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/herdrdev/herdr/fc0f99a5c54e40e60270c4f91c20ebaef03bb924/LICENSE",
+    "icon_url": "/publisher-icons/herdrdev-herdr.png",
+    "icon_source": "https://raw.githubusercontent.com/herdrdev/herdr/fc0f99a5c54e40e60270c4f91c20ebaef03bb924/assets/logo.png",
+    "icon_sha256": "56fc2db845c16eb521022549890fbe239659957caee1f4fc718a634d7a66cf0a",
+    "release_url": "https://github.com/herdrdev/herdr/releases/tag/v0.9.5",
+    "files": [
+      {
+        "name": "herdr-linux-aarch64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-aarch64",
+        "head200": true,
+        "size": 27900752,
+        "platform": "linux",
+        "id": 640898231,
+        "sha256": "17d7536f2da50859523680ef279dffcac8e4a235f4e46fe8da6c2ec44141897c"
+      },
+      {
+        "name": "herdr-linux-x86_64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64",
+        "head200": true,
+        "size": 30285672,
+        "platform": "linux",
+        "id": 640898235,
+        "sha256": "14d9e8bc8b4a9e0118d77c32266f76d461f09b40342eb23752960bd89f59929d"
+      },
+      {
+        "name": "herdr-macos-aarch64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-aarch64",
+        "head200": true,
+        "size": 22536176,
+        "platform": "macos",
+        "id": 640898230,
+        "sha256": "fb77c2232a05a8035421382c894392f4174e4e38a18e48af3dd0290157c3a7e2"
+      },
+      {
+        "name": "herdr-macos-x86_64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-x86_64",
+        "head200": true,
+        "size": 24367600,
+        "platform": "macos",
+        "id": 640898229,
+        "sha256": "5fb0a908ec7f6745e3e245738b06bfad56c46391c391ab3c0955fbead01f1369"
+      },
+      {
+        "name": "herdr-windows-x86_64.zip",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip",
+        "head200": true,
+        "size": 10037141,
+        "platform": "windows",
+        "id": 640898234,
+        "sha256": "d2c6c9c971c43a0bfdde8c692a9a1a7a45c3e4807cd01ae45662b4734fac1cbf"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0451-herdrdev-herdr",
+    "publisher_docs": "https://herdr.dev/tui/docs/install/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "visit-dav/visit",
+    "app_title": "VisIt",
+    "source_commit": "2dd534c85235335c185a576e342dfa41ccc24f3a",
+    "root_license_url": "https://raw.githubusercontent.com/visit-dav/visit/2dd534c85235335c185a576e342dfa41ccc24f3a/LICENSE",
+    "root_license_sha256": "bad6b3fe1fde919a415a1ae9f0e85fa5ddc92d74c33113dc34c02bd551a10e63",
+    "art_license": "BSD-3-Clause",
+    "art_notice_url": "https://raw.githubusercontent.com/visit-dav/visit/2dd534c85235335c185a576e342dfa41ccc24f3a/LICENSE",
+    "icon_url": "/publisher-icons/visit-dav-visit.png",
+    "icon_source": "https://raw.githubusercontent.com/visit-dav/visit/2dd534c85235335c185a576e342dfa41ccc24f3a/src/common/icons/VisIt3.5-square-macos-256x256.png",
+    "icon_sha256": "26bfe439fb37482bf618d2faa363907f9d74efeda8a19f3cbd91f2583cb75aa9",
+    "release_url": "https://github.com/visit-dav/visit/releases/tag/v3.5.0",
+    "files": [
+      {
+        "name": "visit3_5_0.darwin24-arm64.dmg",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.darwin24-arm64.dmg",
+        "head200": true,
+        "size": 394564385,
+        "platform": "macos",
+        "id": 408349795,
+        "sha256": "a22479b7349a215ace6887c8b624ec2313323a744544588e4132ceb28850a1fa"
+      },
+      {
+        "name": "visit3_5_0.linux-x86_64-debian12.tar.gz",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.linux-x86_64-debian12.tar.gz",
+        "head200": true,
+        "size": 598941891,
+        "platform": "linux",
+        "id": 408350029,
+        "sha256": "c0b3602d93134eaf14aa347d4e57db5f72392cd78f9867840a7df30802b9e891"
+      },
+      {
+        "name": "visit3_5_0.linux-x86_64-ubuntu24.tar.gz",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.linux-x86_64-ubuntu24.tar.gz",
+        "head200": true,
+        "size": 607146807,
+        "platform": "linux",
+        "id": 408349216,
+        "sha256": "037bac788b0f6f11eb6b138a20db6afcebaf914b768a03323003a2bec89697fd"
+      },
+      {
+        "name": "visit3_5_0.win11.exe",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.win11.exe",
+        "head200": true,
+        "size": 290951104,
+        "platform": "windows",
+        "id": 408349617,
+        "sha256": "9033729138d256b55a58aa6a1631ef798953fd30f3ae03fd3b7db1164840de57"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1050-visit-dav-visit",
+    "publisher_docs": "https://visit.llnl.gov/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "PostgREST/postgrest",
+    "app_title": "PostgREST",
+    "source_commit": "2869bb0c85da5edc98fc961f535f58c5fa806c11",
+    "root_license_url": "https://raw.githubusercontent.com/PostgREST/postgrest/2869bb0c85da5edc98fc961f535f58c5fa806c11/LICENSE",
+    "root_license_sha256": "1729d66741c5844f47962f91838bae897aa23d7e08272f5f012fca576288fafb",
+    "art_license": "MIT",
+    "art_notice_url": "https://raw.githubusercontent.com/PostgREST/postgrest/2869bb0c85da5edc98fc961f535f58c5fa806c11/LICENSE",
+    "icon_url": "/publisher-icons/postgrest-postgrest.png",
+    "icon_source": "https://raw.githubusercontent.com/PostgREST/postgrest/2869bb0c85da5edc98fc961f535f58c5fa806c11/static/postgrest.png",
+    "icon_sha256": "58d982d020e6b95bbf0f7cf10f8630d024eb096356fafcd5be9a9b6f90120432",
+    "release_url": "https://github.com/PostgREST/postgrest/releases/tag/v18.0",
+    "files": [
+      {
+        "name": "postgrest-v18.0-linux-static-aarch64.tar.xz",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-linux-static-aarch64.tar.xz",
+        "head200": true,
+        "size": 5593652,
+        "platform": "linux",
+        "id": 942637515,
+        "sha256": "14d28145284cbc3c44787e19566aafe860e6a8afb8e8f133682b6d1e0febdf06"
+      },
+      {
+        "name": "postgrest-v18.0-linux-static-x86-64.tar.xz",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-linux-static-x86-64.tar.xz",
+        "head200": true,
+        "size": 6497964,
+        "platform": "linux",
+        "id": 942637512,
+        "sha256": "28729c0247706677e65ceeeea73f39601eddcd86006721593c888dc031e93776"
+      },
+      {
+        "name": "postgrest-v18.0-macos-aarch64.tar.xz",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-macos-aarch64.tar.xz",
+        "head200": true,
+        "size": 11003064,
+        "platform": "macos",
+        "id": 942637510,
+        "sha256": "0bd3ff21733cd0b51e4417008f68c83cedc967dcd59e6866ae8a348fb2b13434"
+      },
+      {
+        "name": "postgrest-v18.0-windows-x86-64.zip",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-windows-x86-64.zip",
+        "head200": true,
+        "size": 11534514,
+        "platform": "windows",
+        "id": 942637514,
+        "sha256": "cb4f025d2b4231fd8d039238a1d7a019c534779140bb1b51b1fd5a588b8a24c9"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0859-postgrest-postgrest",
+    "publisher_docs": "https://docs.postgrest.org/en/stable/explanations/install.html",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  }
+]

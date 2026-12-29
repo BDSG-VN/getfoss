@@ -4047,5 +4047,262 @@
     ],
     "repo": "alibaba/nacos",
     "source": "https://github.com/alibaba/nacos/releases/tag/3.3.1"
+  },
+  {
+    "name": "v0.60.0",
+    "date": "2026-12-06T17:24:13Z",
+    "tag": "v0.60.0",
+    "api": "https://api.github.com/repos/derailed/k9s/releases/latest",
+    "assets": [
+      {
+        "name": "k9s_Darwin_amd64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz",
+        "head200": true,
+        "size": 45062262,
+        "platform": "macos",
+        "id": 841831080,
+        "sha256": "2bce2cb1104d65a6d20ad96c336183b2d4f5f94664c751f5f95d946f650f4140"
+      },
+      {
+        "name": "k9s_Darwin_arm64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_arm64.tar.gz",
+        "head200": true,
+        "size": 41853183,
+        "platform": "macos",
+        "id": 841831091,
+        "sha256": "5a4c07e8c3192791ff0a84b1a61741ae3991830bf01b5d4753d0427af147a3ed"
+      },
+      {
+        "name": "k9s_Linux_amd64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz",
+        "head200": true,
+        "size": 44268568,
+        "platform": "linux",
+        "id": 841831085,
+        "sha256": "5a85507b091a02d5891c90c2265d94f3ceb87b37bd9104f463fb919e7d71c53d"
+      },
+      {
+        "name": "k9s_Linux_arm64.tar.gz",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_arm64.tar.gz",
+        "head200": true,
+        "size": 40023931,
+        "platform": "linux",
+        "id": 841831074,
+        "sha256": "02f77292730706f30448a7ed30024558505b889a8d04d0a33fbb89ee9a1d3acc"
+      },
+      {
+        "name": "k9s_Windows_amd64.zip",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip",
+        "head200": true,
+        "size": 45171931,
+        "platform": "windows",
+        "id": 841831083,
+        "sha256": "054cf1ccfb98971d7518ebe35006b1f61cf3e08cab16a7f82ee69d2cff01e226"
+      },
+      {
+        "name": "k9s_Windows_arm64.zip",
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip",
+        "head200": true,
+        "size": 40152876,
+        "platform": "windows",
+        "id": 841831082,
+        "sha256": "da9f2eb499226185d6b65680dcf6cb87b01d777510ac34e555e45727b6a2897f"
+      }
+    ],
+    "repo": "derailed/k9s",
+    "source": "https://github.com/derailed/k9s/releases/tag/v0.60.0"
+  },
+  {
+    "name": "v0.29.9",
+    "date": "2026-12-22T13:08:40Z",
+    "tag": "v0.29.9",
+    "api": "https://api.github.com/repos/juanfont/headscale/releases/latest",
+    "assets": [
+      {
+        "name": "headscale_0.29.9_linux_amd64.deb",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64.deb",
+        "head200": true,
+        "size": 19858464,
+        "platform": "linux",
+        "id": 920685486,
+        "sha256": "cfda760efbbc2d619e02a4054a9eca5ac52797acb7120a0845d43535e816e0b5"
+      },
+      {
+        "name": "headscale_0.29.9_linux_arm64.deb",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_arm64.deb",
+        "head200": true,
+        "size": 18190976,
+        "platform": "linux",
+        "id": 920685431,
+        "sha256": "f806a35c05a2e73c002844b0987b0c731d5c7201ce24fa68abdb3c3c6af671a7"
+      },
+      {
+        "name": "headscale_0.29.9_darwin_amd64",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_darwin_amd64",
+        "head200": true,
+        "size": 52765168,
+        "platform": "macos",
+        "id": 920685175,
+        "sha256": "c2c87f4b45c93652f600a7e7d25d453fa181810d4acd07c9218290dc08eacdb2"
+      },
+      {
+        "name": "headscale_0.29.9_darwin_arm64",
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_darwin_arm64",
+        "head200": true,
+        "size": 49862818,
+        "platform": "macos",
+        "id": 920685387,
+        "sha256": "cccc19dbfc704f150ba8be5ee5195091ea2f45a98588e3e7923c698d5bce10e9"
+      }
+    ],
+    "repo": "juanfont/headscale",
+    "source": "https://github.com/juanfont/headscale/releases/tag/v0.29.9"
+  },
+  {
+    "name": "v0.9.5",
+    "date": "2026-10-14T16:07:28Z",
+    "tag": "v0.9.5",
+    "api": "https://api.github.com/repos/herdrdev/herdr/releases/latest",
+    "assets": [
+      {
+        "name": "herdr-linux-aarch64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-aarch64",
+        "head200": true,
+        "size": 27900752,
+        "platform": "linux",
+        "id": 640898231,
+        "sha256": "17d7536f2da50859523680ef279dffcac8e4a235f4e46fe8da6c2ec44141897c"
+      },
+      {
+        "name": "herdr-linux-x86_64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64",
+        "head200": true,
+        "size": 30285672,
+        "platform": "linux",
+        "id": 640898235,
+        "sha256": "14d9e8bc8b4a9e0118d77c32266f76d461f09b40342eb23752960bd89f59929d"
+      },
+      {
+        "name": "herdr-macos-aarch64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-aarch64",
+        "head200": true,
+        "size": 22536176,
+        "platform": "macos",
+        "id": 640898230,
+        "sha256": "fb77c2232a05a8035421382c894392f4174e4e38a18e48af3dd0290157c3a7e2"
+      },
+      {
+        "name": "herdr-macos-x86_64",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-x86_64",
+        "head200": true,
+        "size": 24367600,
+        "platform": "macos",
+        "id": 640898229,
+        "sha256": "5fb0a908ec7f6745e3e245738b06bfad56c46391c391ab3c0955fbead01f1369"
+      },
+      {
+        "name": "herdr-windows-x86_64.zip",
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip",
+        "head200": true,
+        "size": 10037141,
+        "platform": "windows",
+        "id": 640898234,
+        "sha256": "d2c6c9c971c43a0bfdde8c692a9a1a7a45c3e4807cd01ae45662b4734fac1cbf"
+      }
+    ],
+    "repo": "herdrdev/herdr",
+    "source": "https://github.com/herdrdev/herdr/releases/tag/v0.9.5"
+  },
+  {
+    "name": "v3.5.0",
+    "date": "2026-04-29T18:45:02Z",
+    "tag": "v3.5.0",
+    "api": "https://api.github.com/repos/visit-dav/visit/releases/latest",
+    "assets": [
+      {
+        "name": "visit3_5_0.darwin24-arm64.dmg",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.darwin24-arm64.dmg",
+        "head200": true,
+        "size": 394564385,
+        "platform": "macos",
+        "id": 408349795,
+        "sha256": "a22479b7349a215ace6887c8b624ec2313323a744544588e4132ceb28850a1fa"
+      },
+      {
+        "name": "visit3_5_0.linux-x86_64-debian12.tar.gz",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.linux-x86_64-debian12.tar.gz",
+        "head200": true,
+        "size": 598941891,
+        "platform": "linux",
+        "id": 408350029,
+        "sha256": "c0b3602d93134eaf14aa347d4e57db5f72392cd78f9867840a7df30802b9e891"
+      },
+      {
+        "name": "visit3_5_0.linux-x86_64-ubuntu24.tar.gz",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.linux-x86_64-ubuntu24.tar.gz",
+        "head200": true,
+        "size": 607146807,
+        "platform": "linux",
+        "id": 408349216,
+        "sha256": "037bac788b0f6f11eb6b138a20db6afcebaf914b768a03323003a2bec89697fd"
+      },
+      {
+        "name": "visit3_5_0.win11.exe",
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.win11.exe",
+        "head200": true,
+        "size": 290951104,
+        "platform": "windows",
+        "id": 408349617,
+        "sha256": "9033729138d256b55a58aa6a1631ef798953fd30f3ae03fd3b7db1164840de57"
+      }
+    ],
+    "repo": "visit-dav/visit",
+    "source": "https://github.com/visit-dav/visit/releases/tag/v3.5.0"
+  },
+  {
+    "name": "v18.0",
+    "date": "2026-12-25T20:32:49Z",
+    "tag": "v18.0",
+    "api": "https://api.github.com/repos/PostgREST/postgrest/releases/latest",
+    "assets": [
+      {
+        "name": "postgrest-v18.0-linux-static-aarch64.tar.xz",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-linux-static-aarch64.tar.xz",
+        "head200": true,
+        "size": 5593652,
+        "platform": "linux",
+        "id": 942637515,
+        "sha256": "14d28145284cbc3c44787e19566aafe860e6a8afb8e8f133682b6d1e0febdf06"
+      },
+      {
+        "name": "postgrest-v18.0-linux-static-x86-64.tar.xz",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-linux-static-x86-64.tar.xz",
+        "head200": true,
+        "size": 6497964,
+        "platform": "linux",
+        "id": 942637512,
+        "sha256": "28729c0247706677e65ceeeea73f39601eddcd86006721593c888dc031e93776"
+      },
+      {
+        "name": "postgrest-v18.0-macos-aarch64.tar.xz",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-macos-aarch64.tar.xz",
+        "head200": true,
+        "size": 11003064,
+        "platform": "macos",
+        "id": 942637510,
+        "sha256": "0bd3ff21733cd0b51e4417008f68c83cedc967dcd59e6866ae8a348fb2b13434"
+      },
+      {
+        "name": "postgrest-v18.0-windows-x86-64.zip",
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-windows-x86-64.zip",
+        "head200": true,
+        "size": 11534514,
+        "platform": "windows",
+        "id": 942637514,
+        "sha256": "cb4f025d2b4231fd8d039238a1d7a019c534779140bb1b51b1fd5a588b8a24c9"
+      }
+    ],
+    "repo": "PostgREST/postgrest",
+    "source": "https://github.com/PostgREST/postgrest/releases/tag/v18.0"
   }
 ]

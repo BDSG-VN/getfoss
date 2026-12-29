@@ -73,5 +73,10 @@
   "dolthub/dolt": "Dolt",
   "rqlite/rqlite": "rqlite",
   "victoriametrics/victoriametrics": "VictoriaMetrics",
-  "alibaba/nacos": "Nacos"
+  "alibaba/nacos": "Nacos",
+  "derailed/k9s": "K9s",
+  "juanfont/headscale": "Headscale",
+  "herdrdev/herdr": "Herdr TUI",
+  "visit-dav/visit": "VisIt",
+  "postgrest/postgrest": "PostgREST"
 }

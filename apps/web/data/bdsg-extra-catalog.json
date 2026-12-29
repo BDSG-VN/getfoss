@@ -5143,5 +5143,204 @@
     },
     "icon": "/publisher-icons/alibaba-nacos.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "derailed",
+    "name": "k9s",
+    "fullName": "derailed/k9s",
+    "description": "Terminal UI for observing and operating Kubernetes clusters. Official Linux, macOS and Windows packages. Requires an existing cluster and authorized configuration; no cluster access is provided.",
+    "stars": 35389,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "developer-tools",
+      "management"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://k9scli.io/",
+    "url": "https://github.com/derailed/k9s",
+    "pushedAt": "",
+    "version": "0.60.0",
+    "downloads": {
+      "linux": {
+        "size": 44268568,
+        "name": "k9s_Linux_amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz"
+      },
+      "macos": {
+        "size": 45062262,
+        "name": "k9s_Darwin_amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz"
+      },
+      "windows": {
+        "size": 45171931,
+        "name": "k9s_Windows_amd64.zip",
+        "file": true,
+        "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip"
+      }
+    },
+    "icon": "/publisher-icons/derailed-k9s.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "juanfont",
+    "name": "headscale",
+    "fullName": "juanfont/headscale",
+    "description": "Self-hosted control server compatible with Tailscale clients. Verified Linux DEB and macOS standalone publisher binaries; production Linux/BSD deployment is recommended and configuration required. Not a VPN client or managed service.",
+    "stars": 47521,
+    "forks": 0,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "network",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://headscale.net/stable/about/releases/",
+    "url": "https://github.com/juanfont/headscale",
+    "pushedAt": "",
+    "version": "0.29.9",
+    "downloads": {
+      "linux": {
+        "size": 19858464,
+        "name": "headscale_0.29.9_linux_amd64.deb",
+        "file": true,
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64.deb"
+      },
+      "macos": {
+        "size": 49862818,
+        "name": "headscale_0.29.9_darwin_arm64",
+        "file": true,
+        "url": "https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_darwin_arm64"
+      }
+    },
+    "icon": "/publisher-icons/juanfont-headscale.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "herdrdev",
+    "name": "herdr",
+    "fullName": "herdrdev/herdr",
+    "description": "Terminal multiplexer and runtime for coding agents. Official TUI binaries, not the separate desktop GUI or mobile app. Windows support has limitations; review publisher documentation and use only authorized agents and machines.",
+    "stars": 56846,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "developer-tools",
+      "ai"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://herdr.dev/tui/docs/install/",
+    "url": "https://github.com/herdrdev/herdr",
+    "pushedAt": "",
+    "version": "0.9.5",
+    "downloads": {
+      "linux": {
+        "size": 30285672,
+        "name": "herdr-linux-x86_64",
+        "file": true,
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-linux-x86_64"
+      },
+      "macos": {
+        "size": 22536176,
+        "name": "herdr-macos-aarch64",
+        "file": true,
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-aarch64"
+      },
+      "windows": {
+        "size": 10037141,
+        "name": "herdr-windows-x86_64.zip",
+        "file": true,
+        "url": "https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip"
+      }
+    },
+    "icon": "/publisher-icons/herdrdev-herdr.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "visit-dav",
+    "name": "visit",
+    "fullName": "visit-dav/visit",
+    "description": "Scientific visualization and data-analysis desktop application. Official platform-specific macOS Apple Silicon, Linux distribution archives, and Windows 11 installer; check exact OS prerequisites.",
+    "stars": 542,
+    "forks": 0,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "science",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "C",
+    "homepage": "https://visit.llnl.gov/",
+    "url": "https://github.com/visit-dav/visit",
+    "pushedAt": "",
+    "version": "3.5.0",
+    "downloads": {
+      "linux": {
+        "size": 607146807,
+        "name": "visit3_5_0.linux-x86_64-ubuntu24.tar.gz",
+        "file": true,
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.linux-x86_64-ubuntu24.tar.gz"
+      },
+      "macos": {
+        "size": 394564385,
+        "name": "visit3_5_0.darwin24-arm64.dmg",
+        "file": true,
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.darwin24-arm64.dmg"
+      },
+      "windows": {
+        "size": 290951104,
+        "name": "visit3_5_0.win11.exe",
+        "file": true,
+        "url": "https://github.com/visit-dav/visit/releases/download/v3.5.0/visit3_5_0.win11.exe"
+      }
+    },
+    "icon": "/publisher-icons/visit-dav-visit.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "PostgREST",
+    "name": "postgrest",
+    "fullName": "PostgREST/postgrest",
+    "description": "Self-hosted REST API server for PostgreSQL databases. Official Linux, macOS ARM64 and Windows precompiled archives; requires a compatible PostgreSQL database and controlled production permissions.",
+    "stars": 27809,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "database",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Haskell",
+    "homepage": "https://docs.postgrest.org/en/stable/explanations/install.html",
+    "url": "https://github.com/PostgREST/postgrest",
+    "pushedAt": "",
+    "version": "18.0",
+    "downloads": {
+      "linux": {
+        "size": 6497964,
+        "name": "postgrest-v18.0-linux-static-x86-64.tar.xz",
+        "file": true,
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-linux-static-x86-64.tar.xz"
+      },
+      "macos": {
+        "size": 11003064,
+        "name": "postgrest-v18.0-macos-aarch64.tar.xz",
+        "file": true,
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-macos-aarch64.tar.xz"
+      },
+      "windows": {
+        "size": 11534514,
+        "name": "postgrest-v18.0-windows-x86-64.zip",
+        "file": true,
+        "url": "https://github.com/PostgREST/postgrest/releases/download/v18.0/postgrest-v18.0-windows-x86-64.zip"
+      }
+    },
+    "icon": "/publisher-icons/postgrest-postgrest.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]
