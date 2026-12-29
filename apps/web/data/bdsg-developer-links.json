@@ -142,5 +142,45 @@
     "public_verified": true,
     "upstream_commit": "c462688f114c12177d4f6e91896001e4b635d87c",
     "public_verified_at": "2026-12-29T20:55:26Z"
+  },
+  {
+    "repo_key": "nikitabobko/aerospace",
+    "repo_url": "https://developer.bdsg.vn/BDSG/AeroSpace",
+    "clone_url": "https://developer.bdsg.vn/BDSG/AeroSpace.git",
+    "public_verified": true,
+    "upstream_commit": "0f0fc0e36e61f3a39a834c2073cb17fad24ad5f7",
+    "public_verified_at": "2026-12-29T21:08:41Z"
+  },
+  {
+    "repo_key": "codeeditapp/codeedit",
+    "repo_url": "https://developer.bdsg.vn/BDSG/CodeEdit",
+    "clone_url": "https://developer.bdsg.vn/BDSG/CodeEdit.git",
+    "public_verified": true,
+    "upstream_commit": "fa2aebd86373211c78626074b53ab75010767575",
+    "public_verified_at": "2026-12-29T21:08:46Z"
+  },
+  {
+    "repo_key": "cjpais/handy",
+    "repo_url": "https://developer.bdsg.vn/BDSG/Handy",
+    "clone_url": "https://developer.bdsg.vn/BDSG/Handy.git",
+    "public_verified": true,
+    "upstream_commit": "cbde284ecdd9c157a9fea81ee7459b4967f9d840",
+    "public_verified_at": "2026-12-29T21:08:48Z"
+  },
+  {
+    "repo_key": "dokku/dokku",
+    "repo_url": "https://developer.bdsg.vn/BDSG/dokku",
+    "clone_url": "https://developer.bdsg.vn/BDSG/dokku.git",
+    "public_verified": true,
+    "upstream_commit": "a1df9e643830c0579e19f0d956a04732d619d44a",
+    "public_verified_at": "2026-12-29T21:08:50Z"
+  },
+  {
+    "repo_key": "vscodium/vscodium",
+    "repo_url": "https://developer.bdsg.vn/BDSG/vscodium",
+    "clone_url": "https://developer.bdsg.vn/BDSG/vscodium.git",
+    "public_verified": true,
+    "upstream_commit": "822731d026fbdad499a488542b56c96c08e9e68d",
+    "public_verified_at": "2026-12-29T21:08:51Z"
   }
 ]
