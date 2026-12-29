@@ -4,7 +4,7 @@ const prod = process.env.NODE_ENV === "production";
 // support domain allow-lists (its scripts, frames and beacons come from many changing domains).
 const common = ["default-src 'self'", "style-src 'self' 'unsafe-inline'", "img-src 'self' data: blob: https:", "font-src 'self' data:", "frame-ancestors 'self'", "base-uri 'self'", "form-action 'self'", "object-src 'none'"];
 const adminCsp = [...common, `script-src 'self' 'unsafe-inline'${prod ? "" : " 'unsafe-eval'"}`, "connect-src 'self'"].join("; ");
-const siteCsp = [...common, "script-src 'self' 'unsafe-inline' 'unsafe-eval' https:", "connect-src 'self' https:", "frame-src https:"].join("; ");
+const siteCsp = [...common, "script-src 'self' 'unsafe-inline'", "connect-src 'self'", "frame-src 'none'"].join("; ");
 
 // language prefixes (/ta/about) show the same page; keep in step with lib/i18n.ts. Admin and API have none.
 const LANGS = "en|zh-cn|zh-tw|hi|es|ar|fr|bn|pt|ru|ur|id|de|ja|mr|te|tr|ta|vi|ko";

@@ -1,4 +1,5 @@
 import { AdSense } from "@/components/AdSense";
+import { isOfficialVerified } from "@/lib/bdsg-releases";
 import { ApkLink } from "@/components/ApkLink";
 import { GetFossButton } from "@/components/GetFossButton";
 import { SidebarAd } from "@/components/SidebarAd";
@@ -86,16 +87,16 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
   }
   const [similar, liveIcon, installs, shots, playId] = await Promise.all([
     Promise.resolve(catalogSimilar(app, 4)),
-    catalogGet(app.fullName)?.icon ? Promise.resolve(undefined) : getIcon(owner, repo, false),
-    catalogGet(app.fullName)?.installs ? Promise.resolve(catalogGet(app.fullName)!.installs!) : getInstallCommands(owner, repo),
-    catalogGet(app.fullName)?.screenshots ? Promise.resolve(catalogGet(app.fullName)!.screenshots!) : getScreenshots(owner, repo),
-    getPlayPackage(owner, repo, !!release && !!pickAsset(release.assets, "android")),
+    Promise.resolve(undefined),
+    Promise.resolve([] as Awaited<ReturnType<typeof getInstallCommands>>),
+    Promise.resolve(catalogGet(app.fullName)?.screenshots??[]),
+    Promise.resolve(undefined as Awaited<ReturnType<typeof getPlayPackage>>),
   ]);
   const icon = catalogGet(app.fullName)?.icon ?? liveIcon;
   const [reviews, threads] = await Promise.all([getReviews(app.fullName), listThreads({ repo: app.fullName })]);
   const cats = categoriesOf(app);
   const writeup = writeupOf(app.fullName);
-  const showAds = !!writeup && !!app.license && adsAllowed(app); // ads only beside our own text
+  const showAds = false; // ads only beside our own text
 
   // one direct download per platform
   const perPlatform: { p: PlatformId; a: Asset }[] = [];
@@ -114,7 +115,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
   const apk = perPlatform.find((x) => x.p === "android")?.a;
   // the files behind the buttons; the catalog's list stands in while GitHub is busy
   const listed: ListedFile[] = release ? perPlatform.map((x) => x.a) : Object.values(catalogGet(app.fullName)?.downloads ?? {}).filter((d) => d.file);
-  const security = await securityOf(app.fullName, listed, release?.tag ?? catalogGet(app.fullName)?.version);
+  const security:Awaited<ReturnType<typeof securityOf>>={state:listed.length?"unscanned":"none",queued:false,files:listed.map(a=>({name:a.name,result:"unscanned",sha256:a.sha256})),advisories:null,scorecard:null};
   const held = isHeld(app.fullName); // flagged by the malware scan: nothing to download until reviewed
 
   const platformNames = perPlatform.map((x) => PLATFORMS[x.p].label);
@@ -170,7 +171,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               {app.stars > 0 && <span><Icon n="star" filled />{compact(app.stars)}</span>}
               {app.forks > 0 && <span><Icon n="fork" />{compact(app.forks)}</span>}
               <span><Icon n="clock" />{ago(app.pushedAt)}</span>
-              <a href="#community"><Icon n="chat" />{reviews.count ? `${reviews.average.toFixed(1)} / 5 (${reviews.count})` : "Review"}</a>
+
             </div>
             <h1><span translate="no">{appTitle(app.name)}</span> <LicenseShield license={app.license} size={24} /></h1>
             <p className="desc">{app.description || "No description provided."}</p>
@@ -201,7 +202,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
             </section>
           )}
 
-          <AppCommunity repo={app.fullName} name={appTitle(app.name)} r={reviews} threads={threads} />
+
         </div>
 
         <aside className="col">
@@ -239,7 +240,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                 )}
               </>
             )}
-            {!held && apk && <GetFossButton repo={app.fullName} name={app.name} url={apk.url} />}
+            {release && <p style={{fontSize:13,marginTop:12}}>{isOfficialVerified(app.fullName)?"Official GitHub release metadata checked by BDSG, including publisher SHA-256 where provided. Files are not BDSG-signed or malware-scanned.":"Official GitHub file link from the pinned GetFoss catalog, independently unverified by BDSG. Check the publisher and file checksum before installing."}</p>}<a className="btn-2" href={`${app.url}/releases`} target="_blank" rel="noreferrer">Official releases on GitHub</a>
             {!held && playId && (
               <a className="btn-2" href={playUrl(playId)} target="_blank" rel="noreferrer">
                 <Icon n="android" size={18} />Get it on Google Play

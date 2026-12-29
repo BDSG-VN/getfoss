@@ -5,9 +5,9 @@ export const SITE = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "production" ? "https://getfoss.space" : "http://localhost:3000")).replace(/\/$/, ""),
   tagline: "Free and open-source apps for Android, iOS, Windows, macOS, Linux and the web",
   /** e.g. "https://github.com/your-org/getfoss": enables the "open an issue" links */
-  repo: "https://github.com/Setups-Works/getfoss",
+  repo: "https://github.com/BDSG-VN/getfoss",
   /** public contact address */
-  email: "nitheeraj1@gmail.com",
+  email: "",
   updated: "27 December 2026",
   /** Our own apps: first in lists and picks, in this order. */
   ownApps: ["Setups-Works/Naazhi", "nitheeshdr/openwidget-ai"],

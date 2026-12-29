@@ -1,0 +1,268 @@
+{
+  "schema": "bdsg.getfoss.releases.v1",
+  "apps": [
+    {
+      "api": "https://api.github.com/repos/marktext/marktext/releases/latest",
+      "assets": [
+        {
+          "sha256": "3a2dfa5f7ef081733fefd63c57dfea8407100e2d1f32413a94c3e3d7118b25db",
+          "size": 177672554,
+          "name": "marktext-linux-0.24.0.AppImage",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.AppImage",
+          "id": 818609242,
+          "head200": true
+        },
+        {
+          "sha256": "3c668b582bc5f18686bf9b47879f3b3e93a41c5e154fb35e00ac85c4c68137ed",
+          "size": 139357244,
+          "name": "marktext-linux-0.24.0.deb",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.deb",
+          "id": 818609255,
+          "head200": false
+        },
+        {
+          "sha256": "9e026187c5516c8d86b684aef63354b59ef4f8dc6128ed34ba3206fd6df9ba6b",
+          "size": 122044777,
+          "name": "marktext-linux-0.24.0.rpm",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.rpm",
+          "id": 818609226,
+          "head200": false
+        },
+        {
+          "sha256": "94e5ed798bac3a01484d7dc0fda07d840fac3f0bd9c82b7138257f6852aa73f0",
+          "size": 178675692,
+          "name": "marktext-linux-arm64-0.24.0.AppImage",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-arm64-0.24.0.AppImage",
+          "id": 818609247,
+          "head200": false
+        },
+        {
+          "sha256": "b313c37f07cadbd5dc5105613367cfbe9b27def14cde90a5c79d9baf42ab0776",
+          "size": 134019400,
+          "name": "marktext-linux-arm64-0.24.0.deb",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-arm64-0.24.0.deb",
+          "id": 818609228,
+          "head200": false
+        },
+        {
+          "sha256": "2fb3a2a26dcdc88e29890bf663bbd9f56a5d25f6c8aeb683eb7de7cd950d05a8",
+          "size": 117109585,
+          "name": "marktext-linux-arm64-0.24.0.rpm",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-arm64-0.24.0.rpm",
+          "id": 818609244,
+          "head200": false
+        },
+        {
+          "sha256": "726631145cf2255be9ae2e4fbe06ac81181bf44da8425e73da59c9c12469a5cf",
+          "size": 170916488,
+          "name": "marktext-mac-arm64-0.24.0.dmg",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-arm64-0.24.0.dmg",
+          "id": 818609237,
+          "head200": false
+        },
+        {
+          "sha256": "05acf2e446fb67af67df926fa2aca98b4d68404a94e92927ba9857aa15c8d970",
+          "size": 177022140,
+          "name": "marktext-mac-x64-0.24.0.dmg",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-x64-0.24.0.dmg",
+          "id": 818609250,
+          "head200": false
+        },
+        {
+          "sha256": "5931d99780453fec410b4513e63ad6668652994425a43931bd2714e8e5733c5b",
+          "size": 149793100,
+          "name": "marktext-win-arm64-0.24.0-setup.exe",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-arm64-0.24.0-setup.exe",
+          "id": 818609230,
+          "head200": false
+        },
+        {
+          "sha256": "5570fb9158e05c81ac7903ce5e8a8e9eac11b33ea0e834c9f10ba1fdfe3d8fec",
+          "size": 155848059,
+          "name": "marktext-win-x64-0.24.0-setup.exe",
+          "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe",
+          "id": 818609241,
+          "head200": true
+        }
+      ],
+      "tag": "v0.24.0",
+      "source": "https://github.com/marktext/marktext/releases/tag/v0.24.0",
+      "date": "2026-12-01T18:08:25.0000000Z",
+      "name": "v0.24.0",
+      "repo": "marktext/marktext"
+    },
+    {
+      "api": "https://api.github.com/repos/FreeCAD/FreeCAD/releases/latest",
+      "assets": [
+        {
+          "sha256": "6615a77b55c613bb5b9faeff87c37ef74cd6c67458b3c2af619fa1ebdfe8c181",
+          "size": 697035272,
+          "name": "FreeCAD_26.3-Linux-aarch64.AppImage",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-aarch64.AppImage",
+          "id": 828001690,
+          "head200": false
+        },
+        {
+          "sha256": "e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2",
+          "size": 767343096,
+          "name": "FreeCAD_26.3-Linux-x86_64.AppImage",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-x86_64.AppImage",
+          "id": 827986047,
+          "head200": false
+        },
+        {
+          "sha256": "77a6b4b424a71227ed71fc09c05acb9f7becdd08df55fee8d2792cadb667d00b",
+          "size": 640266342,
+          "name": "FreeCAD_26.3-macOS10-x86_64.dmg",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-macOS10-x86_64.dmg",
+          "id": 828507756,
+          "head200": false
+        },
+        {
+          "sha256": "3b296b443528135074378be6fea5ed7c69d507e9bb6f3605eeeae6163b550ce8",
+          "size": 606208016,
+          "name": "FreeCAD_26.3-macOS11-arm64.dmg",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-macOS11-arm64.dmg",
+          "id": 828322799,
+          "head200": false
+        },
+        {
+          "sha256": "ae6e50eac61e826b7beb48502f612f7ab7b28c0306a79f4e6c9625f047dfbb42",
+          "size": 605994537,
+          "name": "FreeCAD_26.3-macOS15-arm64.dmg",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-macOS15-arm64.dmg",
+          "id": 828296211,
+          "head200": true
+        },
+        {
+          "sha256": "c5d515f2c1266c986f0f4cb319ae6e6ace7ce83c4fd9d1fd5db3d5d41daecd0b",
+          "size": 451798984,
+          "name": "FreeCAD_26.3-Windows-x86_64-installer.exe",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
+          "id": 828418947,
+          "head200": false
+        }
+      ],
+      "tag": "26.3",
+      "source": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "date": "2026-12-03T15:07:52.0000000Z",
+      "name": "FreeCAD 26.3",
+      "repo": "FreeCAD/FreeCAD"
+    },
+    {
+      "api": "https://api.github.com/repos/super-productivity/super-productivity/releases/latest",
+      "assets": [
+        {
+          "sha256": "b628704d300bf6bb3b0439c6e178c28567e035292f70367279465c4c8f980ccf",
+          "size": 19163929,
+          "name": "app-play-release.apk",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/app-play-release.apk",
+          "id": 902030906,
+          "head200": true
+        },
+        {
+          "sha256": "4529ebca3da3c184c0ac2d5154a10c0bf81dee017b75ccb53817694c5712ba9e",
+          "size": 261322672,
+          "name": "Super-Productivity-Setup-arm64.exe",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/Super-Productivity-Setup-arm64.exe",
+          "id": 902171080,
+          "head200": false
+        },
+        {
+          "sha256": "4529ebca3da3c184c0ac2d5154a10c0bf81dee017b75ccb53817694c5712ba9e",
+          "size": 261322672,
+          "name": "Super-Productivity-Setup-x64.exe",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/Super-Productivity-Setup-x64.exe",
+          "id": 902171083,
+          "head200": false
+        },
+        {
+          "sha256": "4529ebca3da3c184c0ac2d5154a10c0bf81dee017b75ccb53817694c5712ba9e",
+          "size": 261322672,
+          "name": "Super-Productivity-Setup.exe",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/Super-Productivity-Setup.exe",
+          "id": 902171078,
+          "head200": false
+        },
+        {
+          "sha256": "9c61c6eae916fcfd23cd1247d0f7a0a4a660ebd5b8ab9bf1e3712a41dd8a34c3",
+          "size": 114672868,
+          "name": "superProductivity-amd64.deb",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-amd64.deb",
+          "id": 902194817,
+          "head200": false
+        },
+        {
+          "sha256": "b18c923e4253a509e6bafff8910dc13874ead8d5c7dff60c447efe9feb251041",
+          "size": 148568921,
+          "name": "superProductivity-arm64.dmg",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-arm64.dmg",
+          "id": 902121676,
+          "head200": false
+        },
+        {
+          "sha256": "b37016db47aea5d02f4ab7ade315bf1c67bb6aabfd3c8851afbef92227d3c12a",
+          "size": 261084000,
+          "name": "superProductivity-arm64.exe",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-arm64.exe",
+          "id": 902171082,
+          "head200": false
+        },
+        {
+          "sha256": "e71ef79938180fc047d5b96f956100c6d8298286762e49dc69cd6a4ab153e021",
+          "size": 250240297,
+          "name": "superProductivity-universal.dmg",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-universal.dmg",
+          "id": 902160110,
+          "head200": false
+        },
+        {
+          "sha256": "c60834fb206c69b7b3dee851cdd865a73faa0c4b6cd2e3dd40144cf3a1d51a88",
+          "size": 153894225,
+          "name": "superProductivity-x64.dmg",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-x64.dmg",
+          "id": 902137537,
+          "head200": false
+        },
+        {
+          "sha256": "b37016db47aea5d02f4ab7ade315bf1c67bb6aabfd3c8851afbef92227d3c12a",
+          "size": 261084000,
+          "name": "superProductivity-x64.exe",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-x64.exe",
+          "id": 902171084,
+          "head200": false
+        },
+        {
+          "sha256": "e88aaffdbb12cfff6bcb7aec3ce01c1918422b5cf601aded636c701fda239025",
+          "size": 142575030,
+          "name": "superProductivity-x86_64.AppImage",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-x86_64.AppImage",
+          "id": 902192057,
+          "head200": false
+        },
+        {
+          "sha256": "156ed230f8be71b5b3203acb2bc576b116726b647c742a670026af8c06f09308",
+          "size": 101058028,
+          "name": "superProductivity-x86_64.rpm",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-x86_64.rpm",
+          "id": 902201534,
+          "head200": false
+        },
+        {
+          "sha256": "b37016db47aea5d02f4ab7ade315bf1c67bb6aabfd3c8851afbef92227d3c12a",
+          "size": 261084000,
+          "name": "superProductivity.exe",
+          "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity.exe",
+          "id": 902171085,
+          "head200": false
+        }
+      ],
+      "tag": "v20.4.0",
+      "source": "https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0",
+      "date": "2026-12-18T18:39:45.0000000Z",
+      "name": "v20.4.0",
+      "repo": "super-productivity/super-productivity"
+    }
+  ],
+  "verified_at": "2026-12-29T17:08:53.2641663Z"
+}

@@ -1,4 +1,5 @@
 import { SITE } from "./site";
+import { sourceRelease } from "./bdsg-releases";
 import { cache } from "react";
 import { catalogByOwner, catalogGet, isDaily } from "./catalog";
 import { getApp, getDeveloper, getDeveloperRepos, getIndexedReleases } from "./ecosystems";
@@ -21,23 +22,7 @@ function catalogRelease(app: App): Release | null {
  * so when the index has not seen the catalog's version yet, that version goes on top.
  * live: also ask GitHub for the newest release of an app the daily job does not check (see liveRelease).
  */
-export async function loadReleases(owner: string, repo: string, n = 100, live = false): Promise<Release[]> {
-  const known = catalogGet(`${owner}/${repo}`);
-  const current = known && catalogRelease(known);
-  const own = SITE.repo.toLowerCase().endsWith(`/${owner}/${repo}`.toLowerCase());
-  let list: Release[] = [];
-  let failed: unknown;
-  try {
-    list = await getIndexedReleases(owner, repo, n);
-  } catch (e) {
-    if (!(e instanceof GhError && e.missing)) failed = e;
-  }
-  // GetFoss's own newest release comes straight from GitHub: the app's update check depends on it,
-  // and the index can lag behind or not have the project at all
-  const newest = own ? await getLatestRelease(owner, repo, 600, true) : live ? await liveRelease(owner, repo) : null;
-  if (failed && !current && !newest) throw failed; // could not ask, which is not the same as having no releases
-  return [current, newest].reduce<Release[]>((all, r) => (r && !all.some((x) => x.tag === r.tag) ? [r, ...all] : all), list);
-}
+export async function loadReleases(owner:string,repo:string,n=100,live=false):Promise<Release[]> { const known=catalogGet(`${owner}/${repo}`); const release=known&&sourceRelease(known); return release?[release]:[]; }
 
 /**
  * The newest stable release from GitHub, for apps the daily job does not check: the index can be weeks behind or have
@@ -63,20 +48,7 @@ async function latestRelease(owner: string, repo: string): Promise<Release | nul
  * Everything an app page needs: the catalog first, then ecosyste.ms, then GitHub for repos the index does not have.
  * Throws GhError(404) for a repo none of them has. Memoised per request.
  */
-export const loadRepo = cache(async (owner: string, repo: string): Promise<RepoView> => {
-  const known = catalogGet(`${owner}/${repo}`);
-  // if GitHub can't help either, the index's own answer (missing, or busy) is the one to report
-  let app = known ?? (await getApp(owner, repo).catch((e) => getRepo(owner, repo).catch(() => { throw e; })));
-  if (known && !isDaily(known.fullName)) {
-    // a manually added app is stored as it was that day: its stars, license and dates need asking for again
-    const now = await getRepo(owner, repo).catch(() => null);
-    if (now) app = { ...known, stars: now.stars, forks: now.forks, license: now.license || known.license, pushedAt: now.pushedAt, language: now.language, description: known.description || now.description, topics: known.topics.length ? known.topics : now.topics };
-  }
-  const release = await latestRelease(owner, repo);
-  if (!known || isDaily(known.fullName) || !release || release.tag === known.version) return { app, release };
-  // a manually added app with a newer release than when it was added
-  return { app: { ...app, version: release.tag, downloads: { ...(app.downloads?.web ? { web: app.downloads.web } : {}), ...downloadsOf(release) } }, release };
-});
+export const loadRepo = cache(async (owner:string,repo:string):Promise<RepoView> => { const known=catalogGet(`${owner}/${repo}`); if(!known)throw new GhError(404,`${owner}/${repo}`); return {app:known,release:sourceRelease(known)}; });
 
 /** Developer profile. Throws GhError(404) only if neither source knows the account. */
 export const loadDeveloper = cache(async (login: string): Promise<Developer> => {

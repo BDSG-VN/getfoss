@@ -17,18 +17,18 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <JsonLd data={siteSchema()} />
       <Sidebar />
       <main className="wrap">
-        <SponsorBar />
+
         <Header repo={SITE.repo || undefined} />
         {children}
         <footer className="site-foot">
-          <Link href="/categories">Categories</Link><Link href="/community">Community</Link><Link href="/get-app?download=1">Get the app</Link><Link href="/submit">Submit an app</Link><Link href="/sponsor">Sponsor</Link><Link href="/about">About</Link><Link href="/privacy">Privacy policy</Link><Link href="/terms">Terms</Link><Link href="/refund">Refund policy</Link><Link href="/contact">Contact</Link>
+          <Link href="/categories">Categories</Link><a href="https://developer.bdsg.vn/">BDSG Developer</a><a href="https://github.com/BDSG-VN/getfoss">Source fork (MIT)</a><Link href="/about">About</Link><Link href="/privacy">Privacy policy</Link><Link href="/terms">Terms</Link>
         </footer>
       </main>
       <MobileNav />
       <ToTop />
-      <Translator />
-      <Analytics />
-      {SITE.repo && <StarPrompt repo={SITE.repo} />}
+
+
+
     </>
   );
 }

@@ -19,7 +19,6 @@ export const metadata: Metadata = { title: { absolute: "GetFoss: free and open-s
 const slides: Slide[] = [
   { over: "OpenWidget AI", title: "Build your own widgets: describe one and the AI makes it", cta: "Get OpenWidget AI", href: "/app/nitheeshdr/openwidget-ai", bg: "linear-gradient(135deg,#F3F8FF,#CFE2FF)", light: true, blue: true, img: "https://raw.githubusercontent.com/nitheeshdr/openwidget-ai/HEAD/brand/app-icon.svg", tags: ["Android", "No login", "Free templates", "Open source"] },
   { over: "Welcome", title: "GetFoss: free and open-source apps, for every device you own", cta: "Start exploring", href: "/platform/android", bg: "linear-gradient(135deg,#1453B8,#3F8CFF)" },
-  { over: "Now on mobile", title: "GetFoss is now on Android: download, install and update apps from your phone", cta: "Get the app", href: "/get-app?download=1", bg: "linear-gradient(135deg,#0061E0,var(--accent))", logo: true },
   { over: "From the GetFoss team · Naazhi", title: "Your personal workspace for notes, tasks and journal", cta: "Get Naazhi", href: "/app/Setups-Works/Naazhi", bg: "linear-gradient(135deg,#FBF4E4,#DDEBDD)", light: true, img: "/naazhi.png", tags: ["Notes", "Tasks", "Journal", "Open source"], connect: { label: "Connects with Google Workspace", items: ["Gmail", "Calendar", "Drive"] } },
   { over: "Linux", title: "The best open-source desktop apps for Linux", cta: "Browse Linux", href: "/platform/linux", bg: "linear-gradient(160deg,#3A2430,#8A3A2E 60%,#D9783A)" },
   { over: "Android", title: "Replace your closed-source apps with FOSS alternatives", cta: "Browse Android", href: "/platform/android", bg: "linear-gradient(135deg,#2F7D32,#66B53F)" },
@@ -46,7 +45,7 @@ export default async function Home() {
       )}
       {picks.length > 0 && (
         <section className="sec" id="picks">
-          <div className="sec-h"><h2>Editor’s picks</h2><Link className="link" href="/community">Reviews and discussions</Link></div>
+          <div className="sec-h"><h2>Editor’s picks</h2><Link className="link" href="/categories">Browse all categories</Link></div>
           <Grid apps={picks} />
         </section>
       )}

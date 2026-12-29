@@ -25,7 +25,7 @@ export function ApkLink({ repo, url, children, ...rest }: { repo: string; url: s
     location.href = appLink(repo, url);
   }
   return (
-    <a {...rest} href={url} onClick={open}>
+    <a {...rest} href={url}>
       {children}
     </a>
   );
