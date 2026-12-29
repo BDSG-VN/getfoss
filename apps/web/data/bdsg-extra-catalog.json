@@ -5342,5 +5342,87 @@
     },
     "icon": "/publisher-icons/postgrest-postgrest.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "NationalSecurityAgency",
+    "name": "ghidra",
+    "fullName": "NationalSecurityAgency/ghidra",
+    "description": "Software analysis and reverse-engineering desktop suite for lawful analysis of software you are authorized to examine. The publisher distributes one multi-platform ZIP for Linux, macOS and Windows, requires a 64-bit JDK 25, and advises reviewing security advisories before use. No BDSG build or signature.",
+    "stars": 104294,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "developer-tools",
+      "security"
+    ],
+    "avatar": "",
+    "language": "Java",
+    "homepage": "https://github.com/NationalSecurityAgency/ghidra/blob/15e2d889dffc2e7fa2fc78a31410eb46c300c78d/README.md",
+    "url": "https://github.com/NationalSecurityAgency/ghidra",
+    "pushedAt": "",
+    "version": "12.2",
+    "downloads": {
+      "windows": {
+        "size": 569712708,
+        "name": "ghidra_12.2_PUBLIC_20261016.zip",
+        "file": true,
+        "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip"
+      },
+      "linux": {
+        "size": 569712708,
+        "name": "ghidra_12.2_PUBLIC_20261016.zip",
+        "file": true,
+        "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip"
+      },
+      "macos": {
+        "size": 569712708,
+        "name": "ghidra_12.2_PUBLIC_20261016.zip",
+        "file": true,
+        "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip"
+      }
+    },
+    "icon": "/publisher-icons/nationalsecurityagency-ghidra.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "telegramdesktop",
+    "name": "tdesktop",
+    "fullName": "telegramdesktop/tdesktop",
+    "description": "Official Telegram Desktop messaging client for Windows, Linux and macOS. Telegram account/service terms apply. BDSG lists publisher downloads independently and is not Telegram or an affiliated service.",
+    "stars": 34068,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "communication",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://desktop.telegram.org/",
+    "url": "https://github.com/telegramdesktop/tdesktop",
+    "pushedAt": "",
+    "version": "7.5.4",
+    "downloads": {
+      "windows": {
+        "size": 70837512,
+        "name": "td-setup-win-x64-7.5.4.exe",
+        "file": true,
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe"
+      },
+      "linux": {
+        "size": 96282316,
+        "name": "td-setup-linux-x64-7.5.4.tar.xz",
+        "file": true,
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-linux-x64-7.5.4.tar.xz"
+      },
+      "macos": {
+        "size": 194776904,
+        "name": "td-setup-mac-7.5.4.dmg",
+        "file": true,
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-mac-7.5.4.dmg"
+      }
+    },
+    "icon": "/publisher-icons/telegramdesktop-tdesktop.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]
