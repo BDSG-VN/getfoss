@@ -1319,33 +1319,22 @@
     "license": "MIT"
   },
   {
-    "license_notice": "/publisher-icon-notices/nationalsecurityagency-ghidra-LICENSE.txt",
-    "icon_url": "/publisher-icons/nationalsecurityagency-ghidra.png",
-    "license_source": "https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/15e2d889dffc2e7fa2fc78a31410eb46c300c78d/LICENSE",
-    "source_path": "Ghidra/Framework/Gui/src/main/resources/images/GhidraIcon64.png",
-    "policy_url": "https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/15e2d889dffc2e7fa2fc78a31410eb46c300c78d/LICENSE",
-    "repo": "nationalsecurityagency/ghidra",
-    "sha256": "374a1da95ea42c9dd3495196c268d86d1a89f74d2e80aa105d25ca92d9ab6656",
-    "usage": "Exact unmodified Ghidra application dragon icon, not an NSA seal. Apache-2.0 root and source NOTICE retained; no government or publisher sponsorship.",
-    "source_url": "https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/15e2d889dffc2e7fa2fc78a31410eb46c300c78d/Ghidra/Framework/Gui/src/main/resources/images/GhidraIcon64.png",
-    "commit": "15e2d889dffc2e7fa2fc78a31410eb46c300c78d",
-    "git_blob": "013e4e20835196cae003f6d512df2ef7a9d99990",
-    "state": "SOURCE_DISTRIBUTED_FACTUAL_IDENTIFICATION",
-    "license": "Apache-2.0"
-  },
-  {
     "license_notice": "/publisher-icon-notices/telegramdesktop-tdesktop-LICENSE.txt",
     "icon_url": "/publisher-icons/telegramdesktop-tdesktop.png",
     "license_source": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/ee5819bf3913f9e61cb4135c07bb37f58798711e/LICENSE",
-    "source_path": "Telegram/Resources/art/logo_256.png",
+    "source_path": "Logo.png (official Telegram press archive)",
     "policy_url": "https://telegram.org/press",
     "repo": "telegramdesktop/tdesktop",
-    "sha256": "3fb1400c7dc9bbc3b5cb3ffedcbf4a9b09c53e28b57a7ff33a8a6b9048864090",
-    "usage": "Unmodified Telegram Desktop publisher logo; Telegram press permits factual illustration with independent identity clearly disclosed. GPL-3.0 root source notice, not a grant of ownership over trademark.",
-    "source_url": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/ee5819bf3913f9e61cb4135c07bb37f58798711e/Telegram/Resources/art/logo_256.png",
+    "sha256": "f91e9d7c30894cb0f00196581d4cc8867dd1139b2b1455de2c58071103475ca8",
+    "usage": "Exact unmodified Logo.png from publisher press archive. Telegram expressly permits illustrative use with clear independent identity; BDSG is not Telegram, not affiliated and does not endorse or modify the software.",
+    "source_url": "https://telegram.org/file/464001088/1/bI7AJLo7oX4.287931.zip/374fe3b0a59dc60005",
     "commit": "ee5819bf3913f9e61cb4135c07bb37f58798711e",
-    "git_blob": "8c4abee16dec0836f615df7266b234bc7a0ec033",
-    "state": "SOURCE_DISTRIBUTED_FACTUAL_IDENTIFICATION",
-    "license": "GPL-3.0"
+    "git_blob": "e2402f9e525f1fb6b7a0c395c1ad770b97b69e32",
+    "state": "PUBLISHER_PRESS_ARCHIVE_EXACT",
+    "license": "GPL-3.0",
+    "press_archive_sha256": "8b1924b30790b3557cd1a76c4028403035dae386f282aaa3d741c5bc5a03d8a7",
+    "press_archive_entry_bytes": 197144,
+    "pinned_source_icon_url": "https://raw.githubusercontent.com/telegramdesktop/tdesktop/ee5819bf3913f9e61cb4135c07bb37f58798711e/Telegram/Resources/art/logo_256.png",
+    "pinned_source_icon_sha256": "3fb1400c7dc9bbc3b5cb3ffedcbf4a9b09c53e28b57a7ff33a8a6b9048864090"
   }
 ]

@@ -4306,25 +4306,6 @@
     "source": "https://github.com/PostgREST/postgrest/releases/tag/v18.0"
   },
   {
-    "name": "Ghidra 12.2",
-    "date": "2026-10-22T08:31:12Z",
-    "tag": "Ghidra_12.2_build",
-    "api": "https://api.github.com/repos/NationalSecurityAgency/ghidra/releases/latest",
-    "assets": [
-      {
-        "name": "ghidra_12.2_PUBLIC_20261016.zip",
-        "url": "https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip",
-        "head200": true,
-        "size": 569712708,
-        "platform": "desktop-java",
-        "id": 665189215,
-        "sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67"
-      }
-    ],
-    "repo": "NationalSecurityAgency/ghidra",
-    "source": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build"
-  },
-  {
     "name": "v 7.5.4",
     "date": "2026-12-22T10:12:34Z",
     "tag": "v7.5.4",

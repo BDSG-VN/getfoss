@@ -62,5 +62,29 @@
     "public_verified": true,
     "upstream_commit": "a85e6a03a1746494e54e898c96bd6aa1ffae7ced",
     "public_verified_at": "2026-12-29T19:37:07Z"
+  },
+  {
+    "repo_key": "traefik/traefik",
+    "repo_url": "https://developer.bdsg.vn/BDSG/traefik",
+    "clone_url": "https://developer.bdsg.vn/BDSG/traefik.git",
+    "public_verified": true,
+    "upstream_commit": "b66bd2d9997f3e101644213552880acd6442bf78",
+    "public_verified_at": "2026-12-29T20:22:53Z"
+  },
+  {
+    "repo_key": "learningcircuit/local-deep-research",
+    "repo_url": "https://developer.bdsg.vn/BDSG/local-deep-research",
+    "clone_url": "https://developer.bdsg.vn/BDSG/local-deep-research.git",
+    "public_verified": true,
+    "upstream_commit": "7131b9ca58d3e01e6aadb8383dc346495dbc0618",
+    "public_verified_at": "2026-12-29T20:22:55Z"
+  },
+  {
+    "repo_key": "super-productivity/super-productivity",
+    "repo_url": "https://developer.bdsg.vn/BDSG/super-productivity",
+    "clone_url": "https://developer.bdsg.vn/BDSG/super-productivity.git",
+    "public_verified": true,
+    "upstream_commit": "5a2fae8e5a43557a7a341415d455a7cdbe784d58",
+    "public_verified_at": "2026-12-29T20:22:57Z"
   }
 ]
