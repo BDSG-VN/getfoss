@@ -603,5 +603,20 @@
     "git_blob": "06adb5d443e66126b803bf25c556f1c4fb032796",
     "state": "SOURCE_DISTRIBUTED_FACTUAL_IDENTIFICATION",
     "license": "MPL-2.0"
+  },
+  {
+    "license_notice": "/publisher-icon-notices/icsharpcode-ilspy-LICENSE.txt",
+    "icon_url": "/publisher-icons/icsharpcode-ilspy.ico",
+    "license_source": "https://raw.githubusercontent.com/icsharpcode/ILSpy/ec3ff21e1904fe15b3c7c563a9f7caa619ac2203/LICENSE",
+    "source_path": "ILSpy/Assets/ILSpy-Large.ico",
+    "policy_url": "https://raw.githubusercontent.com/icsharpcode/ILSpy/ec3ff21e1904fe15b3c7c563a9f7caa619ac2203/LICENSE",
+    "repo": "icsharpcode/ILSpy",
+    "sha256": "6a6056b3f271b95680eab14c90fe1a3ee8bd335e36091c34843e89fe5b795625",
+    "usage": "Actual native ApplicationIcon referenced by ILSpy.csproj at the same pinned source; unmodified publisher artwork for factual identification, not endorsement.",
+    "source_url": "https://raw.githubusercontent.com/icsharpcode/ILSpy/ec3ff21e1904fe15b3c7c563a9f7caa619ac2203/ILSpy/Assets/ILSpy-Large.ico",
+    "commit": "ec3ff21e1904fe15b3c7c563a9f7caa619ac2203",
+    "git_blob": "14a26f95a3aa8fa9e1f738502a482a9050d8b123",
+    "state": "SOURCE_DISTRIBUTED_FACTUAL_IDENTIFICATION",
+    "license": "MIT"
   }
 ]

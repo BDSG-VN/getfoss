@@ -1954,5 +1954,123 @@
     ],
     "repo": "fastfetch-cli/fastfetch",
     "source": "https://github.com/fastfetch-cli/fastfetch/releases/tag/2.73.1"
+  },
+  {
+    "name": "ILSpy 11.3",
+    "date": "2026-12-12T07:15:14Z",
+    "tag": "v11.3",
+    "api": "https://api.github.com/repos/icsharpcode/ILSpy/releases/latest",
+    "assets": [
+      {
+        "name": "ILSpy-11.3.0.10298-aarch64.AppImage",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy-11.3.0.10298-aarch64.AppImage",
+        "head200": true,
+        "size": 48192008,
+        "platform": "linux",
+        "id": 869017152,
+        "sha256": "36d5b8a2f9cf96521032a362d726020419d091d6c86b01fe60a31ab53cc5f717"
+      },
+      {
+        "name": "ILSpy-11.3.0.10298-x86_64.AppImage",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy-11.3.0.10298-x86_64.AppImage",
+        "head200": true,
+        "size": 50674168,
+        "platform": "linux",
+        "id": 869017822,
+        "sha256": "66d310d57e9f0f055b4107a371fb68df2c0fcbcfc8d82d3a62d1bc2d5da5b3af"
+      },
+      {
+        "name": "ilspy_11.3.0.10298-1_amd64.deb",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ilspy_11.3.0.10298-1_amd64.deb",
+        "head200": true,
+        "size": 54180788,
+        "platform": "linux",
+        "id": 869013644,
+        "sha256": "53cd66f568baf0856cf94428af84370203f76dfbbc46fa8b5c7f34c175872a68"
+      },
+      {
+        "name": "ilspy_11.3.0.10298-1_arm64.deb",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ilspy_11.3.0.10298-1_arm64.deb",
+        "head200": true,
+        "size": 51759526,
+        "platform": "linux",
+        "id": 869014592,
+        "sha256": "66bebbc9c3fd8eedc82138a18906e0cbb92ab7478c66eef696734ffab56e5055"
+      },
+      {
+        "name": "ILSpy_Installer_11.3.0.10298-arm64.msi",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_Installer_11.3.0.10298-arm64.msi",
+        "head200": true,
+        "size": 17526784,
+        "platform": "windows",
+        "id": 869016326,
+        "sha256": "bdb4ec7fffbf4c89ce752675e91b78ef733cdbabb6addf4ea3f83ced5dfd43a4"
+      },
+      {
+        "name": "ILSpy_Installer_11.3.0.10298-x64.msi",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_Installer_11.3.0.10298-x64.msi",
+        "head200": true,
+        "size": 18341888,
+        "platform": "windows",
+        "id": 869016752,
+        "sha256": "93b7454e4d048150f958bb6393338c6283e98d88760370566e59758d4c294c28"
+      },
+      {
+        "name": "ILSpy_linux-arm64_11.3.0.10298.zip",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_linux-arm64_11.3.0.10298.zip",
+        "head200": true,
+        "size": 52455525,
+        "platform": "linux",
+        "id": 869018674,
+        "sha256": "f5a2b2366a7acd6d941acbc6d2eb723df0111a11c20c6c1aa8d60e3009fed1cb"
+      },
+      {
+        "name": "ILSpy_linux-x64_11.3.0.10298.zip",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_linux-x64_11.3.0.10298.zip",
+        "head200": true,
+        "size": 54883591,
+        "platform": "linux",
+        "id": 869019564,
+        "sha256": "bad4899f0b3830874569d8a238ba92b2996142553619999ea5a1e33362a0c807"
+      },
+      {
+        "name": "ILSpy_macos-arm64_11.3.0.10298.zip",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_macos-arm64_11.3.0.10298.zip",
+        "head200": true,
+        "size": 55376006,
+        "platform": "macos",
+        "id": 869020801,
+        "sha256": "b5357e3f15f818f47547a15377a6f91912905abb86a9fddf5ca9a1e4fb17e2aa"
+      },
+      {
+        "name": "ILSpy_windows_11.3.0.10298-arm64.zip",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_windows_11.3.0.10298-arm64.zip",
+        "head200": true,
+        "size": 19913979,
+        "platform": "windows",
+        "id": 869011839,
+        "sha256": "1561bee4d168e677850ac9f45ad920b37f0435fa19b57c3e17a663f9815032f8"
+      },
+      {
+        "name": "ILSpy_windows_11.3.0.10298-x64.zip",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_windows_11.3.0.10298-x64.zip",
+        "head200": true,
+        "size": 20473195,
+        "platform": "windows",
+        "id": 869012261,
+        "sha256": "dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3"
+      },
+      {
+        "name": "ILSpy_windows_selfcontained_11.3.0.10298-x64.zip",
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_windows_selfcontained_11.3.0.10298-x64.zip",
+        "head200": true,
+        "size": 55309510,
+        "platform": "windows",
+        "id": 869012622,
+        "sha256": "9024b681d474f27fec90397d96d60ad466752f6f89be37be85ddb38f50431d90"
+      }
+    ],
+    "repo": "icsharpcode/ILSpy",
+    "source": "https://github.com/icsharpcode/ILSpy/releases/tag/v11.3"
   }
 ]

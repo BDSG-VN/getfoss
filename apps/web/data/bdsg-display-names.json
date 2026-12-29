@@ -32,5 +32,6 @@
   "cmderdev/cmder": "Cmder",
   "nikitabobko/aerospace": "AeroSpace",
   "google-ai-edge/gallery": "Google AI Edge Gallery",
-  "fastfetch-cli/fastfetch": "Fastfetch"
+  "fastfetch-cli/fastfetch": "Fastfetch",
+  "icsharpcode/ilspy": "ILSpy"
 }

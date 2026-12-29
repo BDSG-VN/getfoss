@@ -853,5 +853,10 @@
     "state": "forthcoming",
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0870-komi-store-komi-store",
     "title": "Komi Store: Khám phá cấu trúc khám phá ứng dụng từ source release"
+  },
+  "icsharpcode/ilspy": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0863-icsharpcode-ilspy",
+    "title": "ILSpy: Đọc cấu trúc assembly .NET",
+    "state": "forthcoming"
   }
 }

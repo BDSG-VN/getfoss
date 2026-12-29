@@ -3533,5 +3533,47 @@
     },
     "icon": "/publisher-icons/fastfetch-cli-fastfetch.svg",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "icsharpcode",
+    "name": "ILSpy",
+    "fullName": "icsharpcode/ILSpy",
+    "description": "Open-source .NET assembly browser and decompiler. Official Windows MSI or ZIP, Linux AppImage or Debian package, and macOS ARM64 ZIP. Choose the matching platform and CPU.",
+    "stars": 27439,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "decompiler",
+      "dotnet",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "C#",
+    "homepage": "https://github.com/icsharpcode/ILSpy",
+    "url": "https://github.com/icsharpcode/ILSpy",
+    "pushedAt": "",
+    "version": "11.3",
+    "downloads": {
+      "macos": {
+        "size": 55376006,
+        "name": "ILSpy_macos-arm64_11.3.0.10298.zip",
+        "file": true,
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_macos-arm64_11.3.0.10298.zip"
+      },
+      "linux": {
+        "size": 50674168,
+        "name": "ILSpy-11.3.0.10298-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy-11.3.0.10298-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 18341888,
+        "name": "ILSpy_Installer_11.3.0.10298-x64.msi",
+        "file": true,
+        "url": "https://github.com/icsharpcode/ILSpy/releases/download/v11.3/ILSpy_Installer_11.3.0.10298-x64.msi"
+      }
+    },
+    "icon": "/publisher-icons/icsharpcode-ilspy.ico",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]
