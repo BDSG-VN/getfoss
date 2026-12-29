@@ -4822,5 +4822,145 @@
     },
     "icon": "/publisher-icons/nomic-ai-gpt4all.svg",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "helix-editor",
+    "name": "helix",
+    "fullName": "helix-editor/helix",
+    "description": "Terminal-based modal text editor written in Rust. Official Linux, macOS and Windows packages; use a terminal and consult publisher installation documentation.",
+    "stars": 47494,
+    "forks": 0,
+    "license": "MPL-2.0",
+    "topics": [
+      "developer-tools",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/helix-editor/helix",
+    "url": "https://github.com/helix-editor/helix",
+    "pushedAt": "",
+    "version": "25.07.1",
+    "downloads": {
+      "macos": {
+        "size": 16114028,
+        "name": "helix-25.07.1-x86_64-macos.tar.xz",
+        "file": true,
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-macos.tar.xz"
+      },
+      "linux": {
+        "size": 24979960,
+        "name": "helix-25.07.1-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 28550028,
+        "name": "helix-25.07.1-x86_64-windows.zip",
+        "file": true,
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-windows.zip"
+      }
+    },
+    "icon": "/publisher-icons/helix-editor-helix.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "aristocratos",
+    "name": "btop",
+    "fullName": "aristocratos/btop",
+    "description": "Terminal system resource monitor. The selected official releases are Linux executables; they are not a graphical desktop installer. Architecture and terminal requirements apply.",
+    "stars": 35902,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "system",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://github.com/aristocratos/btop",
+    "url": "https://github.com/aristocratos/btop",
+    "pushedAt": "",
+    "version": "1.4.8",
+    "downloads": {
+      "linux": {
+        "size": 1068255,
+        "name": "btop-x86_64-unknown-linux-musl.tar.gz",
+        "file": true,
+        "url": "https://github.com/aristocratos/btop/releases/download/v1.4.8/btop-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "icon": "/publisher-icons/aristocratos-btop.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "SunshineStream",
+    "name": "Sunshine",
+    "fullName": "SunshineStream/Sunshine",
+    "description": "Self-hosted game streaming host for Moonlight. Choose the official release for your operating system and architecture; GPU/host configuration and a client are required.",
+    "stars": 45637,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "gaming",
+      "multimedia"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://github.com/SunshineStream/Sunshine",
+    "url": "https://github.com/SunshineStream/Sunshine",
+    "pushedAt": "",
+    "version": "2026.914.233613",
+    "downloads": {
+      "macos": {
+        "size": 43417393,
+        "name": "Sunshine-macOS-x86_64.dmg",
+        "file": true,
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine-macOS-x86_64.dmg"
+      },
+      "linux": {
+        "size": 43883000,
+        "name": "Sunshine_2026.914.233613_x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine_2026.914.233613_x86_64.AppImage"
+      },
+      "windows": {
+        "size": 33710080,
+        "name": "Sunshine-Windows-AMD64-installer.msi",
+        "file": true,
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine-Windows-AMD64-installer.msi"
+      }
+    },
+    "icon": "/publisher-icons/sunshinestream-sunshine.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "dgraph-io",
+    "name": "dgraph",
+    "fullName": "dgraph-io/dgraph",
+    "description": "Self-hosted distributed GraphQL graph database. Selected official Linux server archives are for deployment and administration, not end-user desktop installers. Configuration and infrastructure are required.",
+    "stars": 21869,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "database",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://github.com/dgraph-io/dgraph",
+    "url": "https://github.com/dgraph-io/dgraph",
+    "pushedAt": "",
+    "version": "25.5.2",
+    "downloads": {
+      "linux": {
+        "size": 38952729,
+        "name": "dgraph-linux-amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/dgraph-io/dgraph/releases/download/v25.5.2/dgraph-linux-amd64.tar.gz"
+      }
+    },
+    "icon": "/publisher-icons/dgraph-io-dgraph.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

@@ -64,5 +64,9 @@
   "fincept-corporation/finceptterminal": "Fincept Terminal",
   "steipete/codexbar": "CodexBar",
   "godotengine/godot": "Godot Engine",
-  "nomic-ai/gpt4all": "GPT4All"
+  "nomic-ai/gpt4all": "GPT4All",
+  "helix-editor/helix": "Helix",
+  "aristocratos/btop": "btop",
+  "sunshinestream/sunshine": "Sunshine",
+  "dgraph-io/dgraph": "Dgraph"
 }

@@ -1018,5 +1018,25 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0343-nomic-ai-gpt4all",
     "title": "GPT4All: Khám phá mô hình ngôn ngữ chạy cục bộ",
     "state": "forthcoming"
+  },
+  "helix-editor/helix": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0529-helix-editor-helix",
+    "title": "Helix: Biên tập văn bản theo chế độ lựa chọn",
+    "state": "forthcoming"
+  },
+  "aristocratos/btop": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0694-aristocratos-btop",
+    "title": "btop: Khám phá quan sát CPU, RAM và tiến trình",
+    "state": "forthcoming"
+  },
+  "sunshinestream/sunshine": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0553-sunshinestream-sunshine",
+    "title": "Sunshine: Khám phá truyền phát hình ảnh từ máy tự quản",
+    "state": "forthcoming"
+  },
+  "dgraph-io/dgraph": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1398-dgraph-io-dgraph",
+    "title": "Dgraph: Cơ sở dữ liệu đồ thị",
+    "state": "forthcoming"
   }
 }

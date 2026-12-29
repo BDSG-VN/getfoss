@@ -1,0 +1,223 @@
+[
+  {
+    "repo": "helix-editor/helix",
+    "app_title": "Helix",
+    "source_commit": "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4",
+    "root_license_url": "https://raw.githubusercontent.com/helix-editor/helix/ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4/LICENSE",
+    "root_license_sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+    "art_license": "MPL-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/helix-editor/helix/ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4/LICENSE",
+    "icon_url": "/publisher-icons/helix-editor-helix.svg",
+    "icon_source": "https://raw.githubusercontent.com/helix-editor/helix/ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4/logo.svg",
+    "icon_sha256": "88e1cc4119b9fff7cb4b5d7e926a72360731eab365c8d4e2b5e1efd74966f0dd",
+    "release_url": "https://github.com/helix-editor/helix/releases/tag/25.07.1",
+    "files": [
+      {
+        "name": "helix-25.07.1-aarch64-linux.tar.xz",
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-aarch64-linux.tar.xz",
+        "head200": true,
+        "size": 15607936,
+        "platform": "linux",
+        "id": 274144408,
+        "sha256": "ce23fa8d395e633e3e54c052012f11965d91d8d5c2bfa659685f50430b4f8175"
+      },
+      {
+        "name": "helix-25.07.1-x86_64-linux.tar.xz",
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-linux.tar.xz",
+        "head200": true,
+        "size": 16636076,
+        "platform": "linux",
+        "id": 274144380,
+        "sha256": "3f08e63ecd388fff657ad39722f88bb03dcf326f1f2da2700d99e1dc40ab2e8b"
+      },
+      {
+        "name": "helix-25.07.1-aarch64-macos.tar.xz",
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-aarch64-macos.tar.xz",
+        "head200": true,
+        "size": 16686080,
+        "platform": "macos",
+        "id": 274144403,
+        "sha256": "00b1651b4fdbbe0a2ae981c8e76b858bd26a7c33f5b3583f3b6bb9137d54f1ff"
+      },
+      {
+        "name": "helix-25.07.1-x86_64-macos.tar.xz",
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-macos.tar.xz",
+        "head200": true,
+        "size": 16114028,
+        "platform": "macos",
+        "id": 274144378,
+        "sha256": "84dc32d617d28d32f4aa21e3aafac47bd715d1154aeb977697d4d60b887b7103"
+      },
+      {
+        "name": "helix-25.07.1-x86_64-windows.zip",
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-windows.zip",
+        "head200": true,
+        "size": 28550028,
+        "platform": "windows",
+        "id": 274144377,
+        "sha256": "5c8325ced8bacd8418d62706f669e96d9c3578a9237526e34d546900cbc049b6"
+      },
+      {
+        "name": "helix-25.07.1-x86_64.AppImage",
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64.AppImage",
+        "head200": true,
+        "size": 24979960,
+        "platform": "linux",
+        "id": 274144375,
+        "sha256": "0d00848ca858e415a4b4a90612702a35aa491421c658c45a06774a265bc4c4f6"
+      },
+      {
+        "name": "helix_25.7.1-1_amd64.deb",
+        "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix_25.7.1-1_amd64.deb",
+        "head200": true,
+        "size": 16947844,
+        "platform": "linux",
+        "id": 274144356,
+        "sha256": "c9ff7ee3113f039c21c3ff31e8e2b71d1cc51a2c3e6c39face36e3cf25fe8788"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0529-helix-editor-helix",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "aristocratos/btop",
+    "app_title": "btop",
+    "source_commit": "58d661e3986415132f8560e3e561036759865160",
+    "root_license_url": "https://raw.githubusercontent.com/aristocratos/btop/58d661e3986415132f8560e3e561036759865160/LICENSE",
+    "root_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "art_license": "Apache-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/aristocratos/btop/58d661e3986415132f8560e3e561036759865160/LICENSE",
+    "icon_url": "/publisher-icons/aristocratos-btop.png",
+    "icon_source": "https://raw.githubusercontent.com/aristocratos/btop/58d661e3986415132f8560e3e561036759865160/Img/icon.png",
+    "icon_sha256": "5185d61d86b45f5674d8fefe8dc7dbea046cbe18d669375fc313e59e907a7a1e",
+    "release_url": "https://github.com/aristocratos/btop/releases/tag/v1.4.8",
+    "files": [
+      {
+        "name": "btop-aarch64-unknown-linux-musl.tar.gz",
+        "url": "https://github.com/aristocratos/btop/releases/download/v1.4.8/btop-aarch64-unknown-linux-musl.tar.gz",
+        "head200": true,
+        "size": 973166,
+        "platform": "linux",
+        "id": 674452393,
+        "sha256": "95328e26ab08f42033af26628e2d169206a5a420f35669ce17459ef85114c14c"
+      },
+      {
+        "name": "btop-x86_64-unknown-linux-musl.tar.gz",
+        "url": "https://github.com/aristocratos/btop/releases/download/v1.4.8/btop-x86_64-unknown-linux-musl.tar.gz",
+        "head200": true,
+        "size": 1068255,
+        "platform": "linux",
+        "id": 674452462,
+        "sha256": "af589cf82cc9ea9c29ce050b9239a13bef2d1492256d476156e1054a42ce89ad"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0694-aristocratos-btop",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "SunshineStream/Sunshine",
+    "app_title": "Sunshine",
+    "source_commit": "2db60ea3f8a623baefd736030465a5f445242db3",
+    "root_license_url": "https://raw.githubusercontent.com/SunshineStream/Sunshine/2db60ea3f8a623baefd736030465a5f445242db3/LICENSE",
+    "root_license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "art_license": "GPL-3.0",
+    "art_notice_url": "https://raw.githubusercontent.com/SunshineStream/Sunshine/2db60ea3f8a623baefd736030465a5f445242db3/LICENSE",
+    "icon_url": "/publisher-icons/sunshinestream-sunshine.svg",
+    "icon_source": "https://raw.githubusercontent.com/SunshineStream/Sunshine/2db60ea3f8a623baefd736030465a5f445242db3/src_assets/macos/sunshine-icon.svg",
+    "icon_sha256": "27adab2e214444405521f39052e068d1098926ab19dc378ab480145037f21d25",
+    "release_url": "https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613",
+    "files": [
+      {
+        "name": "Sunshine-macOS-arm64.dmg",
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine-macOS-arm64.dmg",
+        "head200": true,
+        "size": 40375035,
+        "platform": "macos",
+        "id": 564601037,
+        "sha256": "795f03a389c5726f9a7b15f501dc1ddf204b442cae565859ac83aae027a9e07c"
+      },
+      {
+        "name": "Sunshine-macOS-x86_64.dmg",
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine-macOS-x86_64.dmg",
+        "head200": true,
+        "size": 43417393,
+        "platform": "macos",
+        "id": 564600993,
+        "sha256": "764b11674babac0cd838c2883359207a481c462f355ccbfd1ec91f6d44672101"
+      },
+      {
+        "name": "Sunshine-Windows-AMD64-installer.msi",
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine-Windows-AMD64-installer.msi",
+        "head200": true,
+        "size": 33710080,
+        "platform": "windows",
+        "id": 564601268,
+        "sha256": "1d7fed8beecd5889dc7ff14cf9f42d6d38f37c3066c13c6c2a5f4e91847e0ccf"
+      },
+      {
+        "name": "Sunshine-Windows-ARM64-installer.msi",
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine-Windows-ARM64-installer.msi",
+        "head200": true,
+        "size": 24541615,
+        "platform": "windows",
+        "id": 564601120,
+        "sha256": "1e211404b924fcf421657c71e1aaa95cf1f76e172cacf8ff8430beacc0e30e4a"
+      },
+      {
+        "name": "Sunshine_2026.914.233613_aarch64.AppImage",
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine_2026.914.233613_aarch64.AppImage",
+        "head200": true,
+        "size": 42301960,
+        "platform": "linux",
+        "id": 564600944,
+        "sha256": "d352134d9e6161ac1e3d7d1699fb0e5eff0a3460eee4d5cc131d52b04cb91152"
+      },
+      {
+        "name": "Sunshine_2026.914.233613_x86_64.AppImage",
+        "url": "https://github.com/SunshineStream/Sunshine/releases/download/v2026.914.233613/Sunshine_2026.914.233613_x86_64.AppImage",
+        "head200": true,
+        "size": 43883000,
+        "platform": "linux",
+        "id": 564600884,
+        "sha256": "6f80297a853bcf8cda114ff131b5c0a8c9a4d96a2a9c3dee1f04c39c54206846"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0553-sunshinestream-sunshine",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "dgraph-io/dgraph",
+    "app_title": "Dgraph",
+    "source_commit": "6c1f2b642395c6a7d61ac98668fa8d8585c33b55",
+    "root_license_url": "https://raw.githubusercontent.com/dgraph-io/dgraph/6c1f2b642395c6a7d61ac98668fa8d8585c33b55/LICENSE.txt",
+    "root_license_sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+    "art_license": "Apache-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/dgraph-io/dgraph/6c1f2b642395c6a7d61ac98668fa8d8585c33b55/LICENSE.txt",
+    "icon_url": "/publisher-icons/dgraph-io-dgraph.png",
+    "icon_source": "https://raw.githubusercontent.com/dgraph-io/dgraph/6c1f2b642395c6a7d61ac98668fa8d8585c33b55/logo.png",
+    "icon_sha256": "f3dc89631e87e9724a6f9dd8da032f11b14ea154ee6c959975baf73ded906f1b",
+    "release_url": "https://github.com/dgraph-io/dgraph/releases/tag/v25.5.2",
+    "files": [
+      {
+        "name": "dgraph-linux-amd64.tar.gz",
+        "url": "https://github.com/dgraph-io/dgraph/releases/download/v25.5.2/dgraph-linux-amd64.tar.gz",
+        "head200": true,
+        "size": 38952729,
+        "platform": "linux",
+        "id": 906716407,
+        "sha256": "663bbbe57f26dd58412a8fc27d7496f61dc6872fb033c2fe552094a0c017052d"
+      },
+      {
+        "name": "dgraph-linux-arm64.tar.gz",
+        "url": "https://github.com/dgraph-io/dgraph/releases/download/v25.5.2/dgraph-linux-arm64.tar.gz",
+        "head200": true,
+        "size": 35938378,
+        "platform": "linux",
+        "id": 906716408,
+        "sha256": "f8ddd9d2fce82348c33a7aa5311509deb25fd76a6f0999a0077adc76a21341e0"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1398-dgraph-io-dgraph",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  }
+]
