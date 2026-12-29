@@ -1038,5 +1038,30 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1398-dgraph-io-dgraph",
     "title": "Dgraph: Cơ sở dữ liệu đồ thị",
     "state": "forthcoming"
+  },
+  "kovidgoyal/kitty": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0691-kovidgoyal-kitty",
+    "title": "kitty: Khám phá terminal GPU và bố cục cửa sổ",
+    "state": "forthcoming"
+  },
+  "dolthub/dolt": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1394-dolthub-dolt",
+    "title": "Dolt: Quản lý phiên bản dữ liệu kiểu Git",
+    "state": "forthcoming"
+  },
+  "rqlite/rqlite": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1403-rqlite-rqlite",
+    "title": "rqlite: Cơ sở dữ liệu phân tán dựa trên SQLite",
+    "state": "forthcoming"
+  },
+  "victoriametrics/victoriametrics": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1402-victoriametrics-victoriametrics",
+    "title": "VictoriaMetrics: Giám sát và cơ sở dữ liệu chuỗi thời gian",
+    "state": "forthcoming"
+  },
+  "alibaba/nacos": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0131-alibaba-nacos",
+    "title": "Nacos: Đăng ký dịch vụ và cấu hình động",
+    "state": "forthcoming"
   }
 }

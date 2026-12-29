@@ -1,0 +1,254 @@
+[
+  {
+    "repo": "kovidgoyal/kitty",
+    "app_title": "kitty",
+    "source_commit": "978e9d3c61976dc59626ad507fe0b78e6398c83b",
+    "root_license_url": "https://raw.githubusercontent.com/kovidgoyal/kitty/978e9d3c61976dc59626ad507fe0b78e6398c83b/LICENSE",
+    "root_license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "art_license": "GPL-3.0",
+    "art_notice_url": "https://sw.kovidgoyal.net/kitty/faq/",
+    "icon_url": "/publisher-icons/kovidgoyal-kitty.png",
+    "icon_source": "https://raw.githubusercontent.com/kovidgoyal/kitty/978e9d3c61976dc59626ad507fe0b78e6398c83b/logo/kitty-128.png",
+    "icon_sha256": "758a660e336b0f5437b5d41773a86ab38322e2c795b14a535149dec7513ea128",
+    "release_url": "https://github.com/kovidgoyal/kitty/releases/tag/v0.51.1",
+    "files": [
+      {
+        "name": "kitty-0.51.1-arm64.txz",
+        "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1-arm64.txz",
+        "head200": true,
+        "size": 44779676,
+        "platform": "linux",
+        "id": 781785432,
+        "sha256": "9c3e8e38a5068c511e3a94e065cbd2c5af4922d76d2d205d5084018e8572648d"
+      },
+      {
+        "name": "kitty-0.51.1-x86_64.txz",
+        "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1-x86_64.txz",
+        "head200": true,
+        "size": 47155928,
+        "platform": "linux",
+        "id": 781785194,
+        "sha256": "d309be978f017dbdcccae175d281092fefe7c8bc64478fa620581604ab0b53c0"
+      },
+      {
+        "name": "kitty-0.51.1.dmg",
+        "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg",
+        "head200": true,
+        "size": 80945095,
+        "platform": "macos",
+        "id": 781784753,
+        "sha256": "7a1c492103d7e5ff825351bdda1833bdf6f95d33da9e1ae22e52f61cc5ec013e"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0691-kovidgoyal-kitty",
+    "publisher_docs": "https://sw.kovidgoyal.net/kitty/binary/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "dolthub/dolt",
+    "app_title": "Dolt",
+    "source_commit": "39526cf074049ec873d94c307fcd28c34ae2c3f0",
+    "root_license_url": "https://raw.githubusercontent.com/dolthub/dolt/39526cf074049ec873d94c307fcd28c34ae2c3f0/LICENSE",
+    "root_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "art_license": "Apache-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/dolthub/dolt/39526cf074049ec873d94c307fcd28c34ae2c3f0/LICENSE",
+    "icon_url": "/publisher-icons/dolthub-dolt.svg",
+    "icon_source": "https://raw.githubusercontent.com/dolthub/dolt/39526cf074049ec873d94c307fcd28c34ae2c3f0/images/Dolt-Logo@3x.svg",
+    "icon_sha256": "2c056cd98affd3cc6cd75973991f885ac42bbc22c422e45b607f3515ba493928",
+    "release_url": "https://github.com/dolthub/dolt/releases/tag/v2.9.1",
+    "files": [
+      {
+        "name": "dolt-darwin-amd64.tar.gz",
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-darwin-amd64.tar.gz",
+        "head200": true,
+        "size": 44362203,
+        "platform": "macos",
+        "id": 931743664,
+        "sha256": "a43a4f09ceb8bd1dacd5b46727c5eb5f20e15f63b7620a26bb4120bb1e0669f6"
+      },
+      {
+        "name": "dolt-darwin-arm64.tar.gz",
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-darwin-arm64.tar.gz",
+        "head200": true,
+        "size": 41782429,
+        "platform": "macos",
+        "id": 931743816,
+        "sha256": "9774d944d6a36cafba581b5a34657985da1833e1e85888bee37dee534421c1e0"
+      },
+      {
+        "name": "dolt-linux-amd64.tar.gz",
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-linux-amd64.tar.gz",
+        "head200": true,
+        "size": 44720407,
+        "platform": "linux",
+        "id": 931743362,
+        "sha256": "1fec77161092096c88d5e8cc3be777316041c1c45bd9f12df974829cdd64fe73"
+      },
+      {
+        "name": "dolt-linux-arm64.tar.gz",
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-linux-arm64.tar.gz",
+        "head200": true,
+        "size": 41383631,
+        "platform": "linux",
+        "id": 931743533,
+        "sha256": "47e97a089555bc77241ebd03562b1617d529dc60d8b45dfe1f94fc69b0ec13ef"
+      },
+      {
+        "name": "dolt-windows-amd64.msi",
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-windows-amd64.msi",
+        "head200": true,
+        "size": 46489600,
+        "platform": "windows",
+        "id": 931805762,
+        "sha256": "dbdf989a017f47f2f382a79a94e1a13f2307e7c89633f49de6898c51ffea3745"
+      },
+      {
+        "name": "dolt-windows-amd64.zip",
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-windows-amd64.zip",
+        "head200": true,
+        "size": 40784251,
+        "platform": "windows",
+        "id": 931743991,
+        "sha256": "bd4eda2b2cbef0f07ab1387ebf41f878f1063068613980fa9dc52ccd9eae7f00"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1394-dolthub-dolt",
+    "publisher_docs": "https://www.dolthub.com/docs/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "rqlite/rqlite",
+    "app_title": "rqlite",
+    "source_commit": "0ba5f4cf30fea611beb1a372a5b3c029cfdeb6e7",
+    "root_license_url": "https://raw.githubusercontent.com/rqlite/rqlite/0ba5f4cf30fea611beb1a372a5b3c029cfdeb6e7/LICENSE",
+    "root_license_sha256": "eebaac1ed2a0deece5e8ea39c679bd2c8813aa8da3ec95cdda953b95ce349629",
+    "art_license": "MIT",
+    "art_notice_url": "https://raw.githubusercontent.com/rqlite/rqlite/0ba5f4cf30fea611beb1a372a5b3c029cfdeb6e7/LICENSE",
+    "icon_url": "/publisher-icons/rqlite-rqlite.png",
+    "icon_source": "https://raw.githubusercontent.com/rqlite/rqlite/0ba5f4cf30fea611beb1a372a5b3c029cfdeb6e7/DOC/logo-text-small.png",
+    "icon_sha256": "c4bd1fc590fe3760c9fff832980b67b22ad477cd42bdbc7f62d0e566bfc194b2",
+    "release_url": "https://github.com/rqlite/rqlite/releases/tag/v10.11.1",
+    "files": [
+      {
+        "name": "rqlite-v10.11.1-linux-amd64.tar.gz",
+        "url": "https://github.com/rqlite/rqlite/releases/download/v10.11.1/rqlite-v10.11.1-linux-amd64.tar.gz",
+        "head200": true,
+        "size": 19159315,
+        "platform": "linux",
+        "id": 949370379,
+        "sha256": "5a6c6c7a8c7ad4cc11760cf6597497421ddd03fa2f8499162df2482af71e22a2"
+      },
+      {
+        "name": "rqlite-v10.11.1-linux-arm64.tar.gz",
+        "url": "https://github.com/rqlite/rqlite/releases/download/v10.11.1/rqlite-v10.11.1-linux-arm64.tar.gz",
+        "head200": true,
+        "size": 17245425,
+        "platform": "linux",
+        "id": 949371456,
+        "sha256": "83ddc20b2c8ee95035ac97f6782fa524d8171cc67ece564d2b1e862c40fa0ce6"
+      },
+      {
+        "name": "rqlite-v10.11.1-win64.zip",
+        "url": "https://github.com/rqlite/rqlite/releases/download/v10.11.1/rqlite-v10.11.1-win64.zip",
+        "head200": true,
+        "size": 16154594,
+        "platform": "windows",
+        "id": 949326594,
+        "sha256": "9e070c6d563ffd06d7236f58eb7bab4c157247a63acacf8d2f93d9baedf1bcbf"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1403-rqlite-rqlite",
+    "publisher_docs": "https://rqlite.io/docs/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "VictoriaMetrics/VictoriaMetrics",
+    "app_title": "VictoriaMetrics",
+    "source_commit": "dc941f10a3c03c11f20aad378fb9d73b340ee0a9",
+    "root_license_url": "https://raw.githubusercontent.com/VictoriaMetrics/VictoriaMetrics/dc941f10a3c03c11f20aad378fb9d73b340ee0a9/LICENSE",
+    "root_license_sha256": "778f2412aa6e874bf0e2482e17a119ea53ba508ae6ddd924859a1f32f6e2740f",
+    "art_license": "Apache-2.0",
+    "art_notice_url": "https://docs.victoriametrics.com/victoriametrics/#logo-usage-guidelines",
+    "icon_url": "/publisher-icons/victoriametrics-victoriametrics.svg",
+    "icon_source": "https://raw.githubusercontent.com/VictoriaMetrics/VictoriaMetrics/dc941f10a3c03c11f20aad378fb9d73b340ee0a9/app/vmui/packages/vmui/assets/favicon.svg",
+    "icon_sha256": "bdbbeafdcda1feb7eae98ec456174fe00d41b23aad2a6050ed85169e054bddc5",
+    "release_url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0",
+    "files": [
+      {
+        "name": "victoria-metrics-darwin-amd64-v1.159.0.tar.gz",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-darwin-amd64-v1.159.0.tar.gz",
+        "head200": true,
+        "size": 14701445,
+        "platform": "macos",
+        "id": 901219877,
+        "sha256": "076e4fb2b674fa8ced4ea96e37ec15101127042675c868458d77e5d5937d2a29"
+      },
+      {
+        "name": "victoria-metrics-darwin-arm64-v1.159.0.tar.gz",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-darwin-arm64-v1.159.0.tar.gz",
+        "head200": true,
+        "size": 13760409,
+        "platform": "macos",
+        "id": 901220750,
+        "sha256": "28b051ce15d757c5f51777ce8def711f203446ea10d907586ca956ee3057004c"
+      },
+      {
+        "name": "victoria-metrics-linux-amd64-v1.159.0.tar.gz",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-linux-amd64-v1.159.0.tar.gz",
+        "head200": true,
+        "size": 15316821,
+        "platform": "linux",
+        "id": 901222736,
+        "sha256": "0c618112363f0e9e98969f344e3d8f478a523a8e040eb87c386d9d722806127f"
+      },
+      {
+        "name": "victoria-metrics-linux-arm64-v1.159.0.tar.gz",
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-linux-arm64-v1.159.0.tar.gz",
+        "head200": true,
+        "size": 13836092,
+        "platform": "linux",
+        "id": 901224344,
+        "sha256": "84399116f791ab473fb3d9cf0185e8d6cd6f0d2a6cac4f4a251a4613fa04c67d"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1402-victoriametrics-victoriametrics",
+    "publisher_docs": "https://docs.victoriametrics.com/victoriametrics/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "alibaba/nacos",
+    "app_title": "Nacos",
+    "source_commit": "2de7a8423cfce943e9546356f04965a3d03b4bc4",
+    "root_license_url": "https://raw.githubusercontent.com/alibaba/nacos/2de7a8423cfce943e9546356f04965a3d03b4bc4/LICENSE",
+    "root_license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "art_license": "Apache-2.0",
+    "art_notice_url": "https://raw.githubusercontent.com/alibaba/nacos/2de7a8423cfce943e9546356f04965a3d03b4bc4/LICENSE",
+    "icon_url": "/publisher-icons/alibaba-nacos.png",
+    "icon_source": "https://raw.githubusercontent.com/alibaba/nacos/2de7a8423cfce943e9546356f04965a3d03b4bc4/console-ui-next/public/img/nacos-icon.png",
+    "icon_sha256": "b7ba449e4fe280dad41f0a3a8448fe05051ffcc09a8db912bd92a0f89f8be893",
+    "release_url": "https://github.com/alibaba/nacos/releases/tag/3.3.1",
+    "files": [
+      {
+        "name": "nacos-server-3.3.1.tar.gz",
+        "url": "https://github.com/alibaba/nacos/releases/download/3.3.1/nacos-server-3.3.1.tar.gz",
+        "head200": true,
+        "size": 234453576,
+        "platform": "linux",
+        "id": 799460583,
+        "sha256": "e6fb1012f4ccc5822837fbdf3b9ccf295b9a947f092744b8f45158cb40c7762b"
+      },
+      {
+        "name": "nacos-server-3.3.1.zip",
+        "url": "https://github.com/alibaba/nacos/releases/download/3.3.1/nacos-server-3.3.1.zip",
+        "head200": true,
+        "size": 234466789,
+        "platform": "windows",
+        "id": 799438912,
+        "sha256": "fbbc342f4bb78169b273e4dde5731970ec97d39f8b85b12580895b7cef1cc1b1"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0131-alibaba-nacos",
+    "publisher_docs": "https://www.nacos.io/en/docs/latest/quickstart/quick-start/",
+    "status": "PINNED_PUBLISHER_ART_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  }
+]

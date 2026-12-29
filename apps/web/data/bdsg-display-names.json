@@ -68,5 +68,10 @@
   "helix-editor/helix": "Helix",
   "aristocratos/btop": "btop",
   "sunshinestream/sunshine": "Sunshine",
-  "dgraph-io/dgraph": "Dgraph"
+  "dgraph-io/dgraph": "Dgraph",
+  "kovidgoyal/kitty": "kitty",
+  "dolthub/dolt": "Dolt",
+  "rqlite/rqlite": "rqlite",
+  "victoriametrics/victoriametrics": "VictoriaMetrics",
+  "alibaba/nacos": "Nacos"
 }

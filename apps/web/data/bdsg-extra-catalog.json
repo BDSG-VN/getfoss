@@ -4962,5 +4962,186 @@
     },
     "icon": "/publisher-icons/dgraph-io-dgraph.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "kovidgoyal",
+    "name": "kitty",
+    "fullName": "kovidgoyal/kitty",
+    "description": "GPU-accelerated terminal emulator. Official Linux archives and macOS disk image only; consult the publisher installation guide for platform and architecture requirements.",
+    "stars": 36265,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "developer-tools",
+      "terminal"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://sw.kovidgoyal.net/kitty/binary/",
+    "url": "https://github.com/kovidgoyal/kitty",
+    "pushedAt": "",
+    "version": "0.51.1",
+    "downloads": {
+      "macos": {
+        "size": 80945095,
+        "name": "kitty-0.51.1.dmg",
+        "file": true,
+        "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg"
+      },
+      "linux": {
+        "size": 47155928,
+        "name": "kitty-0.51.1-x86_64.txz",
+        "file": true,
+        "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1-x86_64.txz"
+      }
+    },
+    "icon": "/publisher-icons/kovidgoyal-kitty.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "dolthub",
+    "name": "dolt",
+    "fullName": "dolthub/dolt",
+    "description": "Version-controlled SQL database for branching, merging and working with data. Official server/CLI distribution; install for the selected platform and configure before running.",
+    "stars": 25237,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "database",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://www.dolthub.com/docs/",
+    "url": "https://github.com/dolthub/dolt",
+    "pushedAt": "",
+    "version": "2.9.1",
+    "downloads": {
+      "macos": {
+        "size": 44362203,
+        "name": "dolt-darwin-amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-darwin-amd64.tar.gz"
+      },
+      "linux": {
+        "size": 44720407,
+        "name": "dolt-linux-amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-linux-amd64.tar.gz"
+      },
+      "windows": {
+        "size": 46489600,
+        "name": "dolt-windows-amd64.msi",
+        "file": true,
+        "url": "https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-windows-amd64.msi"
+      }
+    },
+    "icon": "/publisher-icons/dolthub-dolt.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "rqlite",
+    "name": "rqlite",
+    "fullName": "rqlite/rqlite",
+    "description": "Distributed relational database built on SQLite. Official Linux and Windows server archives; network/configuration and database administration are required.",
+    "stars": 18046,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "database",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://rqlite.io/docs/",
+    "url": "https://github.com/rqlite/rqlite",
+    "pushedAt": "",
+    "version": "10.11.1",
+    "downloads": {
+      "windows": {
+        "size": 16154594,
+        "name": "rqlite-v10.11.1-win64.zip",
+        "file": true,
+        "url": "https://github.com/rqlite/rqlite/releases/download/v10.11.1/rqlite-v10.11.1-win64.zip"
+      },
+      "linux": {
+        "size": 19159315,
+        "name": "rqlite-v10.11.1-linux-amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/rqlite/rqlite/releases/download/v10.11.1/rqlite-v10.11.1-linux-amd64.tar.gz"
+      }
+    },
+    "icon": "/publisher-icons/rqlite-rqlite.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "VictoriaMetrics",
+    "name": "VictoriaMetrics",
+    "fullName": "VictoriaMetrics/VictoriaMetrics",
+    "description": "Open-source time-series database and monitoring server. Selected downloads are the community single-node Linux and macOS archives, not Enterprise editions; configuration and deployment required.",
+    "stars": 18444,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "monitoring",
+      "database"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://docs.victoriametrics.com/victoriametrics/",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+    "pushedAt": "",
+    "version": "1.159.0",
+    "downloads": {
+      "macos": {
+        "size": 14701445,
+        "name": "victoria-metrics-darwin-amd64-v1.159.0.tar.gz",
+        "file": true,
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-darwin-amd64-v1.159.0.tar.gz"
+      },
+      "linux": {
+        "size": 15316821,
+        "name": "victoria-metrics-linux-amd64-v1.159.0.tar.gz",
+        "file": true,
+        "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/download/v1.159.0/victoria-metrics-linux-amd64-v1.159.0.tar.gz"
+      }
+    },
+    "icon": "/publisher-icons/victoriametrics-victoriametrics.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "alibaba",
+    "name": "nacos",
+    "fullName": "alibaba/nacos",
+    "description": "Self-hosted discovery and configuration platform. Official server distributions for Linux and Windows need a 64-bit JDK 17+ and deployment configuration. Follow upstream documentation, including authentication and production security requirements.",
+    "stars": 33620,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "developer-tools",
+      "cloud"
+    ],
+    "avatar": "",
+    "language": "Java",
+    "homepage": "https://www.nacos.io/en/docs/latest/quickstart/quick-start/",
+    "url": "https://github.com/alibaba/nacos",
+    "pushedAt": "",
+    "version": "3.3.1",
+    "downloads": {
+      "windows": {
+        "size": 234466789,
+        "name": "nacos-server-3.3.1.zip",
+        "file": true,
+        "url": "https://github.com/alibaba/nacos/releases/download/3.3.1/nacos-server-3.3.1.zip"
+      },
+      "linux": {
+        "size": 234453576,
+        "name": "nacos-server-3.3.1.tar.gz",
+        "file": true,
+        "url": "https://github.com/alibaba/nacos/releases/download/3.3.1/nacos-server-3.3.1.tar.gz"
+      }
+    },
+    "icon": "/publisher-icons/alibaba-nacos.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]
