@@ -86,5 +86,21 @@
     "public_verified": true,
     "upstream_commit": "5a2fae8e5a43557a7a341415d455a7cdbe784d58",
     "public_verified_at": "2026-12-29T20:22:57Z"
+  },
+  {
+    "repo_key": "9001/copyparty",
+    "repo_url": "https://developer.bdsg.vn/BDSG/copyparty",
+    "clone_url": "https://developer.bdsg.vn/BDSG/copyparty.git",
+    "public_verified": true,
+    "upstream_commit": "c61965396b3f61c284fc90c49bd22672e2b91a00",
+    "public_verified_at": "2026-12-29T20:41:21Z"
+  },
+  {
+    "repo_key": "cmderdev/cmder",
+    "repo_url": "https://developer.bdsg.vn/BDSG/cmder",
+    "clone_url": "https://developer.bdsg.vn/BDSG/cmder.git",
+    "public_verified": true,
+    "upstream_commit": "5655c5eb90a075b8bcdd8617bd331bd3dd96c5c2",
+    "public_verified_at": "2026-12-29T20:41:22Z"
   }
 ]
