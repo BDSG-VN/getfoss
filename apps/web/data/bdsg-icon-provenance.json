@@ -1015,18 +1015,21 @@
   },
   {
     "license_notice": "/publisher-icon-notices/vscodium-vscodium-LICENSE.txt",
-    "icon_url": "/publisher-icons/vscodium-vscodium.ico",
+    "icon_url": "/publisher-icons/vscodium-vscodium.png",
     "license_source": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/LICENSE",
     "source_path": "src/stable/resources/server/favicon.ico",
     "policy_url": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/LICENSE",
     "repo": "VSCodium/vscodium",
-    "sha256": "1ef526a458ddf66003b0d53b26660d10b81778cea647200abbcfebab48e86a28",
-    "usage": "Unmodified publisher artwork from exact pinned source for factual identification only; source/author and applicable notices retained; no endorsement.",
+    "sha256": "b9971d910cb2502df37d7c65b2e36c9061d030fd41699bf9dafee46551c5505c",
+    "usage": "Exact embedded 256x256 PNG byte range from unmodified pinned publisher ICO, not redrawn or re-encoded; original ICO retained. Factual identity only, no endorsement.",
     "source_url": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/src/stable/resources/server/favicon.ico",
     "commit": "822731d026fbdad499a488542b56c96c08e9e68d",
     "git_blob": "48b7b1c4cf4a54098ec98abe4263fbe21f7636da",
-    "state": "SOURCE_DISTRIBUTED_FACTUAL_IDENTIFICATION",
-    "license": "MIT"
+    "state": "PUBLISHER_EMBEDDED_PNG_EXACT",
+    "license": "MIT",
+    "original_ico_sha256": "1ef526a458ddf66003b0d53b26660d10b81778cea647200abbcfebab48e86a28",
+    "embedded_offset": 150,
+    "embedded_length": 18650
   },
   {
     "license_notice": "/publisher-icon-notices/zen-browser-desktop-LICENSE.txt",

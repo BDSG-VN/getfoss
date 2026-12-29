@@ -33,9 +33,9 @@
     "root_license_sha256": "2fa3f8948a0a17ea30b62845caf1ee8aae8b55b5417273920ca2df2642209e0e",
     "art_license": "MIT",
     "art_notice_url": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/LICENSE",
-    "icon_url": "/publisher-icons/vscodium-vscodium.ico",
+    "icon_url": "/publisher-icons/vscodium-vscodium.png",
     "icon_source": "https://raw.githubusercontent.com/VSCodium/vscodium/822731d026fbdad499a488542b56c96c08e9e68d/src/stable/resources/server/favicon.ico",
-    "icon_sha256": "1ef526a458ddf66003b0d53b26660d10b81778cea647200abbcfebab48e86a28",
+    "icon_sha256": "b9971d910cb2502df37d7c65b2e36c9061d030fd41699bf9dafee46551c5505c",
     "release_url": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17232",
     "files": [
       {
@@ -94,7 +94,10 @@
       }
     ],
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0720-vscodium-vscodium",
-    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED",
+    "original_ico_sha256": "1ef526a458ddf66003b0d53b26660d10b81778cea647200abbcfebab48e86a28",
+    "embedded_offset": 150,
+    "embedded_length": 18650
   },
   {
     "repo": "zen-browser/desktop",
