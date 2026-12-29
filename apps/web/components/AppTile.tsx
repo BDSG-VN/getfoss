@@ -1,3 +1,4 @@
+import {IconPending,SourceBadge} from "./PublisherIconStatus";
 import Link from "@/components/Link";
 import type { App } from "@/lib/github";
 import { appTitle, bytes, compact, isRecent } from "@/lib/format";
@@ -37,7 +38,7 @@ export function AppTile({ app, platform, bare }: { app: App; platform?: Platform
       <span className="v">{app.version ?? (app.stars > 0 ? `★ ${compact(app.stars)}` : "")}</span>
       <span className="c">{app.version && app.stars > 0 ? `★ ${compact(app.stars)} · ` : ""}<span translate="no">{app.language ?? app.license}</span></span>
       {cat !== "other" && <span className="cat-bdg"><Icon n={CATEGORIES[cat].icon} />{CATEGORIES[cat].label}</span>}
-      {bs.length > 0 && <span className="bdg">{bs.map((b) => <i key={b.text} className={b.cls}>{b.text}</i>)}</span>}
+      {(app as App & {catalogSource?:string}).catalogSource && !app.icon && <IconPending />}{(app as App & {catalogSource?:string}).catalogSource && !Object.keys(app.downloads??{}).length && <SourceBadge />}{bs.length > 0 && <span className="bdg">{bs.map((b) => <i key={b.text} className={b.cls}>{b.text}</i>)}</span>}
     </div>
   );
 }

@@ -1,0 +1,3 @@
+import source from "@/data/bdsg-icon-provenance.json";
+export const metadata={title:"BDSG App Store — publisher icon provenance"};
+export default function Page(){return <article className="prose"><h1>Publisher icon provenance</h1><p>These original icons identify their respective projects. They are not BDSG branding and do not indicate partnership or endorsement. Each retains original source and copyright or policy evidence.</p><ol>{source.map(x=><li key={x.repo}><b>{x.repo}</b><p>{x.usage}</p><p><a href={x.source_url}>Pinned upstream asset</a> · <a href={x.license_notice}>License or policy notice</a> · <a href={x.policy_url}>Publisher policy/source</a></p></li>)}</ol></article>}

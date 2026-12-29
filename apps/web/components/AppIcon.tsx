@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import {useIconLabels} from "./PublisherIconStatus";
 import { Icon } from "./Icon";
 
 import { PLATFORM_BG as BG } from "@/lib/icon";
@@ -16,6 +17,7 @@ export function AppIcon({
   platform?: string;
   className?: string;
 }) {
+  const [label]=useIconLabels();
   const [bad, setBad] = useState(false);
   const [wide, setWide] = useState(false);
   if (icon && !bad) {
@@ -26,6 +28,7 @@ export function AppIcon({
         src={icon}
         alt=""
         loading="lazy"
+        referrerPolicy="no-referrer"
         onError={() => setBad(true)}
         // banners/logo strips: fill the square and keep the left side, where the mark usually is
         onLoad={(e) => { const i = e.currentTarget; if (i.naturalWidth / i.naturalHeight > 1.5) setWide(true); }}
@@ -34,7 +37,7 @@ export function AppIcon({
     );
   }
   return (
-    <span className={`${className} ph`} style={{ background: BG[platform ?? ""] ?? "linear-gradient(145deg,#8A93A3,#566174)" }} role="img" aria-label={name}>
+    <span className={`${className} ph`} style={{ background: BG[platform ?? ""] ?? "linear-gradient(145deg,#8A93A3,#566174)" }} role="img" aria-label={name+" — "+label} title={label}>
       {platform && BG[platform] ? <Icon n={platform} /> : <b>{name.charAt(0).toUpperCase()}</b>}
     </span>
   );

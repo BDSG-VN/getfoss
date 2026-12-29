@@ -31,7 +31,8 @@
       }
     },
     "avatar": "",
-    "version": "v2026.12.23"
+    "version": "v2026.12.23",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   },
   {
     "homepage": "https://www.npmjs.com/package/@openuidev/openclaw-os-plugin",
@@ -52,7 +53,8 @@
     "language": null,
     "downloads": {},
     "avatar": "",
-    "version": "0.1.5"
+    "version": "0.1.5",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   },
   {
     "homepage": "https://github.com/iamlukethedev/Claw3D",
@@ -73,7 +75,8 @@
     "language": null,
     "downloads": {},
     "avatar": "",
-    "version": "v0.1.4"
+    "version": "v0.1.4",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   },
   {
     "avatar": "",
@@ -155,7 +158,8 @@
     "name": "ragflow",
     "homepage": "https://ragflow.io",
     "owner": "infiniflow",
-    "version": "v1.1.0"
+    "version": "v1.1.0",
+    "icon": "/publisher-icons/infiniflow-ragflow.png"
   },
   {
     "avatar": "",
@@ -210,7 +214,8 @@
     "name": "anything-llm",
     "homepage": "https://anythingllm.com",
     "owner": "Mintplex-Labs",
-    "version": "v1.21.0"
+    "version": "v1.21.0",
+    "icon": "/publisher-icons/mintplex-labs-anything-llm.png"
   },
   {
     "avatar": "",
@@ -506,7 +511,11 @@
     "name": "open-design",
     "homepage": "https://open-design.ai",
     "owner": "nexu-io",
-    "version": "open-design-v0.27.4"
+    "version": "open-design-v0.27.4",
+    "icon": "/publisher-icons/nexu-io-open-design.png",
+    "screenshots": [
+      "/publisher-screenshots/nexu-io-open-design-screenshot.png"
+    ]
   },
   {
     "avatar": "",
@@ -574,7 +583,8 @@
     "name": "OpenHands",
     "homepage": "https://openhands.dev",
     "owner": "OpenHands",
-    "version": "v1.60.0"
+    "version": "v1.60.0",
+    "icon": "/publisher-icons/openhands-openhands.png"
   },
   {
     "avatar": "",
@@ -630,7 +640,11 @@
     "name": "netron",
     "homepage": "https://netron.app",
     "owner": "lutzroeder",
-    "version": "v9.4.2"
+    "version": "v9.4.2",
+    "icon": "/publisher-icons/lutzroeder-netron.png",
+    "screenshots": [
+      "/publisher-screenshots/lutzroeder-netron-screenshot.png"
+    ]
   },
   {
     "avatar": "",
@@ -1204,7 +1218,11 @@
     "name": "actual",
     "homepage": "https://actualbudget.org",
     "owner": "actualbudget",
-    "version": "v26.12.0"
+    "version": "v26.12.0",
+    "icon": "/publisher-icons/actualbudget-actual.png",
+    "screenshots": [
+      "/publisher-screenshots/actualbudget-actual-screenshot.png"
+    ]
   },
   {
     "avatar": "",
@@ -1280,7 +1298,8 @@
     "language": "Python",
     "name": "erpnext",
     "homepage": "https://frappe.io/erpnext",
-    "owner": "frappe"
+    "owner": "frappe",
+    "icon": "/publisher-icons/frappe-erpnext.svg"
   },
   {
     "avatar": "",
@@ -1515,7 +1534,8 @@
     "name": "graphql-engine",
     "homepage": "https://hasura.io",
     "owner": "hasura",
-    "version": "v2.50.12"
+    "version": "v2.50.12",
+    "icon": "/publisher-icons/hasura-graphql-engine.svg"
   },
   {
     "avatar": "",
@@ -1807,7 +1827,8 @@
     "name": "AppFlowy",
     "homepage": "https://appflowy.com",
     "owner": "AppFlowy-IO",
-    "version": "0.16.0"
+    "version": "0.16.0",
+    "icon": "/publisher-icons/appflowy-io-appflowy.png"
   },
   {
     "avatar": "",
@@ -2346,7 +2367,11 @@
     "name": "MoneyPrinterTurbo",
     "homepage": null,
     "owner": "harry0703",
-    "version": "v1.3.14"
+    "version": "v1.3.14",
+    "icon": "/publisher-icons/harry0703-moneyprinterturbo.png",
+    "screenshots": [
+      "/publisher-screenshots/harry0703-moneyprinterturbo-screenshot.jpg"
+    ]
   },
   {
     "avatar": "",
@@ -2728,7 +2753,8 @@
     "name": "code-server",
     "homepage": "https://coder.com",
     "owner": "coder",
-    "version": "v4.151.0"
+    "version": "v4.151.0",
+    "icon": "/publisher-icons/coder-code-server.png"
   },
   {
     "avatar": "",
@@ -2846,7 +2872,8 @@
     "name": "traefik",
     "homepage": "https://traefik.io",
     "owner": "traefik",
-    "version": "v3.8.3"
+    "version": "v3.8.3",
+    "icon": "/publisher-icons/traefik-traefik.png"
   },
   {
     "avatar": "",
@@ -2882,7 +2909,8 @@
     "name": "copyparty",
     "homepage": "https://copyparty.eu/",
     "owner": "9001",
-    "version": "v1.20.29"
+    "version": "v1.20.29",
+    "icon": "/publisher-icons/9001-copyparty.svg"
   },
   {
     "avatar": "",

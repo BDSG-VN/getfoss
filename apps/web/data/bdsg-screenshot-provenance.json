@@ -1,0 +1,34 @@
+[
+  {
+    "commit": "b2efc4cfe2e6af1e33da39566834f27990ab1b86",
+    "source_url": "https://raw.githubusercontent.com/lutzroeder/netron/b2efc4cfe2e6af1e33da39566834f27990ab1b86/.github/screenshot.png",
+    "state": "PINNED_PUBLISHER_README_UI_DEMO_VISUAL_QA",
+    "sha256": "011638f6eb9de26d37c986270b11fe9f034473ba04f6bcef8e98afaae642e989",
+    "url": "/publisher-screenshots/lutzroeder-netron-screenshot.png",
+    "repo": "lutzroeder/netron"
+  },
+  {
+    "commit": "50f3cd0c43cf728ea6d3902bc0b71db97b7cd237",
+    "source_url": "https://raw.githubusercontent.com/actualbudget/actual/50f3cd0c43cf728ea6d3902bc0b71db97b7cd237/demo.png",
+    "state": "PINNED_PUBLISHER_README_UI_DEMO_VISUAL_QA",
+    "sha256": "4a09f809af472e10934da6921c882d4f5de769cdba1fe2a2c437c039aed675a6",
+    "url": "/publisher-screenshots/actualbudget-actual-screenshot.png",
+    "repo": "actualbudget/actual"
+  },
+  {
+    "commit": "ed27ee546ea8a3a99e8842dbf118c4ecce8073e1",
+    "source_url": "https://raw.githubusercontent.com/nexu-io/open-design/ed27ee546ea8a3a99e8842dbf118c4ecce8073e1/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+    "state": "PINNED_PUBLISHER_README_UI_DEMO_VISUAL_QA",
+    "sha256": "d3f6dab3648492329473b09c1ee02226f58be4d5fa72c86c5862f5f88c4f5df8",
+    "url": "/publisher-screenshots/nexu-io-open-design-screenshot.png",
+    "repo": "nexu-io/open-design"
+  },
+  {
+    "commit": "981eb45ad52f296f5ef04fdd34080eba1f539980",
+    "source_url": "https://raw.githubusercontent.com/harry0703/moneyprinterturbo/981eb45ad52f296f5ef04fdd34080eba1f539980/docs/webui.jpg",
+    "state": "PINNED_PUBLISHER_README_UI_DEMO_VISUAL_QA",
+    "sha256": "45e450834edbda497788abead7c9bffb01afcc57a41600dd0db58fcfe0a1abdb",
+    "url": "/publisher-screenshots/harry0703-moneyprinterturbo-screenshot.jpg",
+    "repo": "harry0703/moneyprinterturbo"
+  }
+]

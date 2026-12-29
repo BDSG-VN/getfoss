@@ -1,3 +1,5 @@
+import shotSources from "@/data/bdsg-screenshot-provenance.json";
+import {PublisherIconNotice, IconPending} from "@/components/PublisherIconStatus";
 import {AcademyLearn} from "@/components/AcademyLearn";
 import {SourceProjectNotice} from "@/components/SourceProjectNotice";
 import { AdSense } from "@/components/AdSense";
@@ -91,7 +93,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
     Promise.resolve(catalogSimilar(app, 4)),
     Promise.resolve(undefined),
     Promise.resolve([] as Awaited<ReturnType<typeof getInstallCommands>>),
-    Promise.resolve((catalogGet(app.fullName)?.screenshots??[]).filter(x=>{try{const u=new URL(x);return u.protocol==="https:"&&u.hostname==="raw.githubusercontent.com"&&(u.pathname.toLowerCase().startsWith(`/${app.fullName.toLowerCase()}/`)||u.pathname.toLowerCase().startsWith(`/wiki/${app.fullName.toLowerCase()}/`));}catch{return false;}})),
+    Promise.resolve((catalogGet(app.fullName)?.screenshots??[]).filter(x=>{if(shotSources.some(a=>a.repo.toLowerCase()===app.fullName.toLowerCase()&&a.url===x))return true;try{const u=new URL(x);return u.protocol==="https:"&&u.hostname==="raw.githubusercontent.com"&&(u.pathname.toLowerCase().startsWith(`/${app.fullName.toLowerCase()}/`)||u.pathname.toLowerCase().startsWith(`/wiki/${app.fullName.toLowerCase()}/`));}catch{return false;}})),
     Promise.resolve(undefined as Awaited<ReturnType<typeof getPlayPackage>>),
   ]);
   const icon = catalogGet(app.fullName)?.icon ?? liveIcon;
@@ -176,7 +178,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
 
             </div>
             <h1><span translate="no">{appTitle(app.name)}</span> <LicenseShield license={app.license} size={24} /></h1>
-            <p className="desc">{app.description || "No description provided."}</p><AcademyLearn repo={app.fullName} />
+            <p className="desc">{app.description || "No description provided."}</p><AcademyLearn repo={app.fullName} /><PublisherIconNotice repo={app.fullName} />{!icon && <IconPending />}
             <div className="tags">{app.topics.slice(0, 10).map((t) => <Link key={t} href={`/search?q=${t}`} rel="nofollow" prefetch={false}>{t}</Link>)}</div>
           </article>
 

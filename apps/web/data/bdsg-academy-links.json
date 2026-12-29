@@ -603,5 +603,20 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0033-microsoft-generative-ai-for-beginners",
     "title": "Generative AI for Beginners: Lộ trình tự học AI tạo sinh",
     "state": "forthcoming"
+  },
+  "coollabsio/coolify": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0377-coollabsio-coolify",
+    "title": "Coolify: Khám phá quản trị ứng dụng tự triển khai",
+    "state": "forthcoming"
+  },
+  "alacritty/alacritty": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0389-alacritty-alacritty",
+    "title": "Alacritty: Khám phá terminal và cấu hình cục bộ",
+    "state": "forthcoming"
+  },
+  "powershell/powershell": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0450-powershell-powershell",
+    "title": "PowerShell: Lập trình dòng lệnh với đối tượng",
+    "state": "forthcoming"
   }
 }

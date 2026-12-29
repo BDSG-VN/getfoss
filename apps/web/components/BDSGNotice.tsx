@@ -11,5 +11,5 @@ return <article className="prose" translate="no"><h1>{title}</h1><p>{content}</p
 {guide&&<section><h2 lang="en">{guide.title}</h2><p lang="en">Check the publisher’s official documentation and release notes before proceeding. Use a compatible package and do not disable system security controls.</p></section>}
 {guides&&<ul>{guides.map(g=><li key={g.slug}><Link href={"/guides/"+g.slug} lang="en">{g.title}</Link></li>)}</ul>}
 <p><a href="https://bdsg.vn/privacy">{d.privacyLink}</a> · <a href="https://bdsg.vn/company/support">{d.support}</a></p>
-{kind==="about"&&<section><h2>{d.notices}</h2><p lang="en">This application incorporates the MIT-licensed GetFoss project by Nitheesh Rajendran / Setups Works. <a href="/open-source-license.txt">Copyright and MIT license</a> · <a href="https://github.com/BDSG-VN/getfoss">BDSG source fork</a> · <a href="https://github.com/nitheeshdr/getfoss">Upstream</a>.</p></section>}
+{kind==="about"&&<section><h2>{d.notices}</h2><p lang="en">This application incorporates the MIT-licensed GetFoss project by Nitheesh Rajendran / Setups Works. <a href="/open-source-license.txt">Copyright and MIT license</a> · <Link href="/publisher-icon-notices">Publisher icon notices</Link> · <a href="https://github.com/BDSG-VN/getfoss">BDSG source fork</a> · <a href="https://github.com/nitheeshdr/getfoss">Upstream</a>.</p></section>}
 </article>}
