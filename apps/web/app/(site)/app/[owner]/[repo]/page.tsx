@@ -216,7 +216,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
         <aside className="col">
           <section className="card pad o2">
             <dl className="spec">
-              <dt>Version</dt><dd>{release?.tag ?? "—"}</dd>
+              <dt>Version</dt><dd>{release?.tag ?? (["apache/zookeeper","apache/shardingsphere","apache/flink","apache/rocketmq","apache/skywalking","apache/doris","apache/spark","apache/apisix"].includes(app.fullName.toLowerCase()) && app.version ? `${app.version} (publisher documentation; no verified installer)` : "—")}</dd>
               <dt>{cats.length > 1 ? "Categories" : "Category"}</dt>
               <dd>{cats.map((c, i) => <span key={c}>{i > 0 && ", "}<Link className="link" href={`/category/${c}`}>{CATEGORIES[c].label}</Link></span>)}</dd>
               <dt>Developer</dt><dd><Link className="link" href={`/developer/${app.owner}`}>{app.owner}</Link></dd>
