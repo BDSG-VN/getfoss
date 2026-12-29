@@ -259,9 +259,9 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
 
           <SecurityCard security={security} />
 
-          {!held && !primary && (
+          {!held && (!primary || developerSource) && (
             <section className="card pad o3">
-              <h2 className="h2" style={{ fontSize: 16, marginBottom: 4 }}>Get the source</h2><SourceProjectNotice />{developerSource && <a className="btn-2" href={developerSource.repo_url} target="_blank" rel="noopener noreferrer"><img src="/bdsg-symbol.svg" alt="" width={18} height={18} />BDSG Developer</a>}
+              <h2 className="h2" style={{ fontSize: 16, marginBottom: 4 }}>Get the source</h2>{!primary && <SourceProjectNotice />}{developerSource && <a className="btn-2" href={developerSource.repo_url} target="_blank" rel="noopener noreferrer"><img src="/bdsg-symbol.svg" alt="" width={18} height={18} />BDSG Developer</a>}
               <CopyCommand manager="git" cmd={`git clone ${developerSource?.clone_url ?? app.url+".git"}`} />
               {developerSource ? <a className="btn-2" href={app.url} target="_blank" rel="noopener noreferrer">Official upstream source</a> : <CopyCommand manager="ssh" cmd={`git clone git@github.com:${app.fullName}.git`} />}
               <a className="dl-row" href={`${app.url}/archive/HEAD.zip`} aria-label="Download source as ZIP">
