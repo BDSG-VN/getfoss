@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <section className="detail"><h1>Không tìm thấy nội dung</h1><p>Ứng dụng chưa phát hành hoặc đường dẫn không tồn tại. Cửa hàng không hiển thị hồ sơ riêng tư.</p><Link className="btn primary" href="/">Về cửa hàng</Link></section>}

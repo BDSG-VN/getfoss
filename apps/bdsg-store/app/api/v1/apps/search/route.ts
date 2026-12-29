@@ -1,0 +1,3 @@
+import {NextRequest,NextResponse} from "next/server";import {searchReleased} from "@/lib/developer";
+export const dynamic="force-dynamic";
+export async function GET(req:NextRequest){const p=req.nextUrl.searchParams;const result=await searchReleased(p.get("q")??"",p.get("platform")??"",Number(p.get("limit")??24)||24,p.get("cursor")??"");return NextResponse.json(result.available?{schema:"bdsg.apps.v1",apps:result.apps,next_cursor:result.next_cursor}:{error:"Developer release API unavailable"},{status:result.available?200:503,headers:{"Cache-Control":"no-store"}});}

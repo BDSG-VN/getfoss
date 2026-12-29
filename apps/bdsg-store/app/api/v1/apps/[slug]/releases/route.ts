@@ -1,0 +1,3 @@
+import {NextResponse} from "next/server";import {releasesFor} from "@/lib/developer";
+export const dynamic="force-dynamic";
+export async function GET(_:Request,{params}:{params:Promise<{slug:string}>}){const {slug}=await params;const data=await releasesFor(slug);return NextResponse.json(data&&data.releases.length?{...data,releases:data.releases.map(x=>({...x,trust:{checksum:"developer-verified",signature:"not-verified",automatic_install:false,policy:"manual-download-only"}}))}:{error:"No released app found"},{status:data&&data.releases.length?200:404,headers:{"Cache-Control":"no-store"}});}

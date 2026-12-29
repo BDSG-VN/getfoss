@@ -1,0 +1,3 @@
+import {NextRequest,NextResponse} from "next/server";
+import {authSettings,SESSION_COOKIE,FLOW_COOKIE,cookieOptions} from "@/lib/auth";
+export async function POST(req:NextRequest){const s=authSettings();if(!s||req.headers.get("origin")!==s.origin)return NextResponse.json({error:"Forbidden"},{status:403});const r=NextResponse.redirect(new URL("/",s.origin),303);for(const k of [SESSION_COOKIE,FLOW_COOKIE])r.cookies.set(k,"",{...cookieOptions,maxAge:0});r.headers.set("Cache-Control","no-store");return r;}

@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {catalog} from "@/lib/catalog";import {developerOrigin} from "@/lib/developer";import {authSettings} from "@/lib/auth";
+export function GET(){return NextResponse.json({status:"ok",service:"BDSG App Store",oss_catalog:catalog.count,developer_configured:!!developerOrigin(),sso_configured:!!authSettings()},{headers:{"Cache-Control":"no-store"}});}

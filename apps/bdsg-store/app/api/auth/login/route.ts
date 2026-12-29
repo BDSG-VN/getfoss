@@ -1,0 +1,4 @@
+import {NextResponse} from "next/server";
+import {authSettings,buildLogin,seal,FLOW_COOKIE,cookieOptions,flowMaxAge} from "@/lib/auth";
+export const runtime="nodejs";
+export async function GET(){if(!authSettings())return NextResponse.json({error:"BDSG ID chưa được cấu hình cho cửa hàng."},{status:503,headers:{"Cache-Control":"no-store"}});try{const {flow,url}=await buildLogin();const r=NextResponse.redirect(url);r.cookies.set(FLOW_COOKIE,seal(flow,"flow"),{...cookieOptions,maxAge:flowMaxAge});r.headers.set("Cache-Control","no-store");return r;}catch{return NextResponse.json({error:"Không thể kết nối BDSG ID."},{status:503,headers:{"Cache-Control":"no-store"}});}}
