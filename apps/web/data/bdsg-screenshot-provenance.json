@@ -30,5 +30,13 @@
     "sha256": "45e450834edbda497788abead7c9bffb01afcc57a41600dd0db58fcfe0a1abdb",
     "url": "/publisher-screenshots/harry0703-moneyprinterturbo-screenshot.jpg",
     "repo": "harry0703/moneyprinterturbo"
+  },
+  {
+    "state": "PINNED_PUBLISHER_BRANDING_UI_DEMO_VISUAL_QA",
+    "source_url": "https://raw.githubusercontent.com/iamlukethedev/Claw3D/51337f7f250459af61a7cf92b7b0015d59faed5c/assets/branding/claw3d-hero.png",
+    "sha256": "926d3c6bf37c7cdba3b1ca4e2b9ca3185e8d7d726067ecf62c933f0287b97d0f",
+    "repo": "iamlukethedev/claw3d",
+    "commit": "51337f7f250459af61a7cf92b7b0015d59faed5c",
+    "url": "/publisher-screenshots/iamlukethedev-claw3d-hero.png"
   }
 ]

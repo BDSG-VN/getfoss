@@ -678,5 +678,45 @@
     "state": "forthcoming",
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0769-dokku-dokku",
     "title": "Dokku: Khám phá vòng đời ứng dụng PaaS tự vận hành"
+  },
+  "barry-ran/qtscrcpy": {
+    "title": "QtScrcpy: Khám phá hiển thị và điều khiển Android",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0746-barry-ran-qtscrcpy",
+    "state": "forthcoming"
+  },
+  "community-scripts/proxmoxve": {
+    "title": "Proxmox VE Helper Scripts: Đọc cấu trúc script hỗ trợ hypervisor",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0809-community-scripts-proxmoxve",
+    "state": "forthcoming"
+  },
+  "devolutions/unigetui": {
+    "title": "UniGetUI: Hiểu giao diện quản lý gói phần mềm",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0854-devolutions-unigetui",
+    "state": "forthcoming"
+  },
+  "mihonapp/mihon": {
+    "title": "Mihon: Khám phá ứng dụng đọc truyện trên Android",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0886-mihonapp-mihon",
+    "state": "forthcoming"
+  },
+  "pqrs-org/karabiner-elements": {
+    "title": "Karabiner Elements: Tìm hiểu ánh xạ bàn phím macOS",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0973-pqrs-org-karabiner-elements",
+    "state": "forthcoming"
+  },
+  "codeeditapp/codeedit": {
+    "title": "CodeEdit: Khám phá trình biên tập mã macOS",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0978-codeeditapp-codeedit",
+    "state": "forthcoming"
+  },
+  "imranr98/obtainium": {
+    "title": "Obtainium: Khám phá quản lý cập nhật Android từ nguồn",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0981-imranr98-obtainium",
+    "state": "forthcoming"
+  },
+  "p0deje/maccy": {
+    "title": "Maccy: Khám phá quản lý lịch sử clipboard macOS",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0992-p0deje-maccy",
+    "state": "forthcoming"
   }
 }

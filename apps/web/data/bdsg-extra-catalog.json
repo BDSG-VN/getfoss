@@ -32,11 +32,12 @@
     },
     "avatar": "",
     "version": "v2026.12.23",
-    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE",
+    "icon": "/publisher-icons/openclaw-openclaw.png"
   },
   {
     "homepage": "https://www.npmjs.com/package/@openuidev/openclaw-os-plugin",
-    "description": "OpenClaw OS is a plugin for OpenClaw, not a standalone operating-system installer. Official package @openuidev/openclaw-os-plugin 0.1.5; BDSG integration under test.",
+    "description": "Official OpenClaw OS workspace plugin @openuidev/openclaw-os-plugin version 0.1.5, for an existing OpenClaw gateway. Not a standalone operating-system installer; no BDSG-signed release. Official installation guide linked separately.",
     "owner": "thesysdev",
     "name": "openclaw-os",
     "license": "MIT",
@@ -53,12 +54,13 @@
     "language": null,
     "downloads": {},
     "avatar": "",
-    "version": "0.1.5",
-    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+    "version": "0.1.5 (plugin)",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE",
+    "icon": "/publisher-icons/thesysdev-openclaw-os.svg"
   },
   {
     "homepage": "https://github.com/iamlukethedev/Claw3D",
-    "description": "3D workspace for OpenClaw agents. Source project; no publisher binary or signed BDSG release verified. BDSG integration under test.",
+    "description": "Claw3D is a 3D workspace for OpenClaw agents. Source package version 0.1.4 at the pinned publisher commit; no official prebuilt binary or signed BDSG release verified. BDSG integration under test.",
     "owner": "iamlukethedev",
     "name": "Claw3D",
     "license": "MIT",
@@ -75,8 +77,12 @@
     "language": null,
     "downloads": {},
     "avatar": "",
-    "version": "v0.1.4",
-    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+    "version": "0.1.4 (source)",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE",
+    "icon": "/publisher-icons/iamlukethedev-claw3d-wordmark.png",
+    "screenshots": [
+      "/publisher-screenshots/iamlukethedev-claw3d-hero.png"
+    ]
   },
   {
     "avatar": "",

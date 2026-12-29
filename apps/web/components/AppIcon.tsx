@@ -32,7 +32,7 @@ export function AppIcon({
         onError={() => setBad(true)}
         // banners/logo strips: fill the square and keep the left side, where the mark usually is
         onLoad={(e) => { const i = e.currentTarget; if (i.naturalWidth / i.naturalHeight > 1.5) setWide(true); }}
-        style={wide ? { objectFit: "cover", objectPosition: "left center" } : undefined}
+        style={icon === "/publisher-icons/iamlukethedev-claw3d-wordmark.png" ? {objectFit:"contain",background:"#000"} : wide ? { objectFit: "cover", objectPosition: "left center" } : undefined}
       />
     );
   }

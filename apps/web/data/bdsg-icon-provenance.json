@@ -371,5 +371,57 @@
     "license_notice": "/publisher-icon-notices/iv-org-invidious-LICENSE.txt",
     "policy_url": "https://invidious.io/",
     "usage": "Unmodified official source-distributed app artwork for factual identification only; exact source and copyright/license notice retained. No trademark permission, affiliation, endorsement, or BDSG approval claim."
+  },
+  {
+    "repo": "openclaw/openclaw",
+    "state": "SOURCE_DISTRIBUTED_FACTUAL_IDENTIFICATION",
+    "icon_url": "/publisher-icons/openclaw-openclaw.png",
+    "source_url": "https://raw.githubusercontent.com/openclaw/openclaw/f21b3e01ff2dac6ced8f08fdf6cff23bbc95c108/ui/public/apple-touch-icon.png",
+    "source_path": "ui/public/apple-touch-icon.png",
+    "commit": "f21b3e01ff2dac6ced8f08fdf6cff23bbc95c108",
+    "git_blob": "71781843f857e274449a0e7a2b151c06d92b5e4f",
+    "sha256": "e8c7ce0a3a6c52bd904cc55e31a5b3a8b6392dcd70ba9e220ecf0ef1d6bd8c16",
+    "license": "MIT",
+    "license_source": "https://raw.githubusercontent.com/openclaw/openclaw/f21b3e01ff2dac6ced8f08fdf6cff23bbc95c108/LICENSE",
+    "license_notice": "/publisher-icon-notices/openclaw-openclaw-LICENSE.txt",
+    "policy_url": "https://openclaw.ai/blog/introducing-openclaw/",
+    "usage": "Official source-distributed publisher artwork for factual origin identification only, exact source and MIT notice retained; no affiliation, endorsement or trademark right asserted."
+  },
+  {
+    "repo": "thesysdev/openclaw-os",
+    "state": "SOURCE_DISTRIBUTED_FACTUAL_IDENTIFICATION",
+    "icon_url": "/publisher-icons/thesysdev-openclaw-os.svg",
+    "source_url": "https://raw.githubusercontent.com/thesysdev/openclaw-os/076ae63478fa2417d38c39b5b6d13f9188b8580b/packages/claw-client/public/favicon.svg",
+    "source_path": "packages/claw-client/public/favicon.svg",
+    "commit": "076ae63478fa2417d38c39b5b6d13f9188b8580b",
+    "git_blob": "e433971144c4db7a0a14ad6a2dbaab991321952f",
+    "sha256": "bb5848ac33443ca85f04e6a1a3b987f0cd652fa9971a2b21bfe7e611c78eb512",
+    "license": "MIT",
+    "license_source": "https://raw.githubusercontent.com/thesysdev/openclaw-os/076ae63478fa2417d38c39b5b6d13f9188b8580b/LICENSE",
+    "license_notice": "/publisher-icon-notices/thesysdev-openclaw-os-LICENSE.txt",
+    "policy_url": "https://openui.com/openclaw-os",
+    "usage": "Official source-distributed publisher artwork for factual origin identification only, exact source and MIT notice retained; no affiliation, endorsement or trademark right asserted."
+  },
+  {
+    "repo": "iamlukethedev/claw3d",
+    "state": "PUBLISHER_WORDMARK_CROP",
+    "icon_url": "/publisher-icons/iamlukethedev-claw3d-wordmark.png",
+    "source_url": "https://raw.githubusercontent.com/iamlukethedev/Claw3D/51337f7f250459af61a7cf92b7b0015d59faed5c/assets/branding/claw3d-hero.png",
+    "source_path": "assets/branding/claw3d-hero.png",
+    "commit": "51337f7f250459af61a7cf92b7b0015d59faed5c",
+    "git_blob": "1ce28eefafb89ce8d30c51f7b2aec95e11e383e7",
+    "sha256": "6feb71b4e0892132ef7868968a11ee4c1434191e79728a0ea80aff853f782e1b",
+    "license": "MIT",
+    "license_source": "https://raw.githubusercontent.com/iamlukethedev/Claw3D/51337f7f250459af61a7cf92b7b0015d59faed5c/LICENSE",
+    "license_notice": "/publisher-icon-notices/iamlukethedev-claw3d-LICENSE.txt",
+    "policy_url": "https://github.com/iamlukethedev/Claw3D",
+    "usage": "Publisher wordmark cropped from the dedicated promotional hero; every crop pixel equals the original, no mark altered. Not an official standalone square app icon. Original full publisher demo retained; MIT source notice and no endorsement.",
+    "source_sha256": "926d3c6bf37c7cdba3b1ca4e2b9ca3185e8d7d726067ecf62c933f0287b97d0f",
+    "crop_px": {
+      "y": 0,
+      "x": 340,
+      "height": 68,
+      "width": 350
+    }
   }
 ]
