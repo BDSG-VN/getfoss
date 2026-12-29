@@ -1,0 +1,852 @@
+[
+  {
+    "checked_at": "2026-12-29T20:12:21.029357+07:00",
+    "source": "https://github.com/langflow-ai/langflow",
+    "key": "langflow-ai/langflow",
+    "software_route": "/software/langflow",
+    "store_url": "https://apps.bdsg.vn/vi/app/langflow-ai/langflow",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/langflow-ai/langflow"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:35.9382383+07:00",
+    "source": "https://github.com/infiniflow/ragflow",
+    "key": "infiniflow/ragflow",
+    "software_route": "/software/ragflow",
+    "store_url": "https://apps.bdsg.vn/vi/app/infiniflow/ragflow",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/infiniflow/ragflow"
+  },
+  {
+    "checked_at": "2026-12-29T20:08:57.9941638+07:00",
+    "source": "https://github.com/Mintplex-Labs/anything-llm",
+    "key": "mintplex-labs/anything-llm",
+    "software_route": "/software/anything-llm",
+    "store_url": "https://apps.bdsg.vn/vi/app/Mintplex-Labs/anything-llm",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/mintplex-labs/anything-llm"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:22.3650695+07:00",
+    "source": "https://github.com/browser-use/browser-use",
+    "key": "browser-use/browser-use",
+    "software_route": "/software/browser-use",
+    "store_url": "https://apps.bdsg.vn/vi/app/browser-use/browser-use",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/browser-use/browser-use"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:21.6542505+07:00",
+    "source": "https://github.com/Comfy-Org/ComfyUI",
+    "key": "comfy-org/comfyui",
+    "software_route": "/software/comfyui",
+    "store_url": "https://apps.bdsg.vn/vi/app/Comfy-Org/ComfyUI",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/comfy-org/comfyui"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:21.7613393+07:00",
+    "source": "https://github.com/earendil-works/pi",
+    "key": "earendil-works/pi",
+    "software_route": "/software/earendil-works-pi",
+    "store_url": "https://apps.bdsg.vn/vi/app/earendil-works/pi",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/earendil-works/pi"
+  },
+  {
+    "checked_at": "2026-12-29T20:08:58.5094859+07:00",
+    "source": "https://github.com/ItzCrazyKns/Vane",
+    "key": "itzcrazykns/vane",
+    "software_route": "/software/vane",
+    "store_url": "https://apps.bdsg.vn/vi/app/ItzCrazyKns/Vane",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/itzcrazykns/vane"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:00.270727+07:00",
+    "source": "https://github.com/leon-ai/leon",
+    "key": "leon-ai/leon",
+    "software_route": "/software/leon",
+    "store_url": "https://apps.bdsg.vn/vi/app/leon-ai/leon",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/leon-ai/leon"
+  },
+  {
+    "checked_at": "2026-12-29T20:08:57.467526+07:00",
+    "source": "https://github.com/mudler/LocalAI",
+    "key": "mudler/localai",
+    "software_route": "/software/localai",
+    "store_url": "https://apps.bdsg.vn/vi/app/mudler/LocalAI",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/mudler/localai"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:23.6098094+07:00",
+    "source": "https://github.com/nexu-io/open-design",
+    "key": "nexu-io/open-design",
+    "software_route": "/software/open-design",
+    "store_url": "https://apps.bdsg.vn/vi/app/nexu-io/open-design",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/nexu-io/open-design"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:23.011999+07:00",
+    "source": "https://github.com/openai/whisper",
+    "key": "openai/whisper",
+    "software_route": "/software/whisper",
+    "store_url": "https://apps.bdsg.vn/vi/app/openai/whisper",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/openai/whisper"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:23.7132727+07:00",
+    "source": "https://github.com/OpenHands/OpenHands",
+    "key": "openhands/openhands",
+    "software_route": "/software/openhands",
+    "store_url": "https://apps.bdsg.vn/vi/app/OpenHands/OpenHands",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/openhands/openhands"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:26.0722019+07:00",
+    "source": "https://github.com/lutzroeder/netron",
+    "key": "lutzroeder/netron",
+    "software_route": "/software/netron",
+    "store_url": "https://apps.bdsg.vn/vi/app/lutzroeder/netron",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/lutzroeder/netron"
+  },
+  {
+    "checked_at": "2026-12-29T21:06:59.3104418+07:00",
+    "source": "https://github.com/openai/openai-agents-python",
+    "key": "openai/openai-agents-python",
+    "software_route": "/software/openai-agents-python",
+    "store_url": "https://apps.bdsg.vn/vi/app/openai/openai-agents-python",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/openai/openai-agents-python"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:22.9123621+07:00",
+    "source": "https://github.com/comet-ml/opik",
+    "key": "comet-ml/opik",
+    "software_route": "/software/opik",
+    "store_url": "https://apps.bdsg.vn/vi/app/comet-ml/opik",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/comet-ml/opik"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:35.0997404+07:00",
+    "source": "https://github.com/odysseus-dev/odysseus",
+    "key": "odysseus-dev/odysseus",
+    "software_route": "/software/odysseus",
+    "store_url": "https://apps.bdsg.vn/vi/app/odysseus-dev/odysseus",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/odysseus-dev/odysseus"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:36.6403235+07:00",
+    "source": "https://github.com/PaddlePaddle/PaddleOCR",
+    "key": "paddlepaddle/paddleocr",
+    "software_route": "/software/paddleocr",
+    "store_url": "https://apps.bdsg.vn/vi/app/PaddlePaddle/PaddleOCR",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/paddlepaddle/paddleocr"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:32.4605693+07:00",
+    "source": "https://github.com/thedotmack/claude-mem",
+    "key": "thedotmack/claude-mem",
+    "software_route": "/software/claude-mem",
+    "store_url": "https://apps.bdsg.vn/vi/app/thedotmack/claude-mem",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/thedotmack/claude-mem"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:39.9089459+07:00",
+    "source": "https://github.com/unclecode/crawl4ai",
+    "key": "unclecode/crawl4ai",
+    "software_route": "/software/crawl4ai",
+    "store_url": "https://apps.bdsg.vn/vi/app/unclecode/crawl4ai",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/unclecode/crawl4ai"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:22.3158983+07:00",
+    "source": "https://github.com/node-red/node-red",
+    "key": "node-red/node-red",
+    "software_route": "/software/node-red",
+    "store_url": "https://apps.bdsg.vn/vi/app/node-red/node-red",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/node-red/node-red"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:01.6757332+07:00",
+    "source": "https://github.com/home-assistant/core",
+    "key": "home-assistant/core",
+    "software_route": "/software/home-assistant-core",
+    "store_url": "https://apps.bdsg.vn/vi/app/home-assistant/core",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/home-assistant/core"
+  },
+  {
+    "checked_at": "2026-12-29T20:08:57.467526+07:00",
+    "source": "https://github.com/huginn/huginn",
+    "key": "huginn/huginn",
+    "software_route": "/software/huginn",
+    "store_url": "https://apps.bdsg.vn/vi/app/huginn/huginn",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/huginn/huginn"
+  },
+  {
+    "checked_at": "2026-12-29T20:08:59.3406215+07:00",
+    "source": "https://github.com/kestra-io/kestra",
+    "key": "kestra-io/kestra",
+    "software_route": "/software/kestra",
+    "store_url": "https://apps.bdsg.vn/vi/app/kestra-io/kestra",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/kestra-io/kestra"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:01.4829058+07:00",
+    "source": "https://github.com/StackStorm/st2",
+    "key": "stackstorm/st2",
+    "software_route": "/software/st2",
+    "store_url": "https://apps.bdsg.vn/vi/app/StackStorm/st2",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/stackstorm/st2"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:18.9071193+07:00",
+    "source": "https://github.com/arendst/Tasmota",
+    "key": "arendst/tasmota",
+    "software_route": "/software/tasmota",
+    "store_url": "https://apps.bdsg.vn/vi/app/arendst/Tasmota",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/arendst/tasmota"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:20.8244523+07:00",
+    "source": "https://github.com/krayin/laravel-crm",
+    "key": "krayin/laravel-crm",
+    "software_route": "/software/krayin-crm",
+    "store_url": "https://apps.bdsg.vn/vi/app/krayin/laravel-crm",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/krayin/laravel-crm"
+  },
+  {
+    "checked_at": "2026-12-29T22:06:36.3031175+07:00",
+    "source": "https://github.com/bagisto/bagisto",
+    "key": "bagisto/bagisto",
+    "software_route": "/software/bagisto",
+    "store_url": "https://apps.bdsg.vn/vi/app/bagisto/bagisto",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/bagisto/bagisto"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:24.1226834+07:00",
+    "source": "https://github.com/saleor/saleor",
+    "key": "saleor/saleor",
+    "software_route": "/software/saleor",
+    "store_url": "https://apps.bdsg.vn/vi/app/saleor/saleor",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/bsd-3-clause",
+    "metadata_evidence": "https://api.github.com/repos/saleor/saleor"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:07.6235649+07:00",
+    "source": "https://github.com/juspay/hyperswitch",
+    "key": "juspay/hyperswitch",
+    "software_route": "/software/hyperswitch",
+    "store_url": "https://apps.bdsg.vn/vi/app/juspay/hyperswitch",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/juspay/hyperswitch"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:28.8109438+07:00",
+    "source": "https://github.com/actualbudget/actual",
+    "key": "actualbudget/actual",
+    "software_route": "/software/actual",
+    "store_url": "https://apps.bdsg.vn/vi/app/actualbudget/actual",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/actualbudget/actual"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:04.4472241+07:00",
+    "source": "https://github.com/makeplane/plane",
+    "key": "makeplane/plane",
+    "software_route": "/software/plane",
+    "store_url": "https://apps.bdsg.vn/vi/app/makeplane/plane",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/makeplane/plane"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:12.3485576+07:00",
+    "source": "https://github.com/frappe/erpnext",
+    "key": "frappe/erpnext",
+    "software_route": "/software/erpnext",
+    "store_url": "https://apps.bdsg.vn/vi/app/frappe/erpnext",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/frappe/erpnext"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:16.7974943+07:00",
+    "source": "https://github.com/firefly-iii/firefly-iii",
+    "key": "firefly-iii/firefly-iii",
+    "software_route": "/software/firefly-iii",
+    "store_url": "https://apps.bdsg.vn/vi/app/firefly-iii/firefly-iii",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/firefly-iii/firefly-iii"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:12.4851526+07:00",
+    "source": "https://github.com/hcengineering/platform",
+    "key": "hcengineering/platform",
+    "software_route": "/software/platform",
+    "store_url": "https://apps.bdsg.vn/vi/app/hcengineering/platform",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/epl-2.0",
+    "metadata_evidence": "https://api.github.com/repos/hcengineering/platform"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:02.9702176+07:00",
+    "source": "https://github.com/apache/superset",
+    "key": "apache/superset",
+    "software_route": "/software/superset",
+    "store_url": "https://apps.bdsg.vn/vi/app/apache/superset",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/apache/superset"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:15.4960682+07:00",
+    "source": "https://github.com/umami-software/umami",
+    "key": "umami-software/umami",
+    "software_route": "/software/umami",
+    "store_url": "https://apps.bdsg.vn/vi/app/umami-software/umami",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/umami-software/umami"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:18.0457828+07:00",
+    "source": "https://github.com/drawdb-io/drawdb",
+    "key": "drawdb-io/drawdb",
+    "software_route": "/software/drawdb",
+    "store_url": "https://apps.bdsg.vn/vi/app/drawdb-io/drawdb",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/drawdb-io/drawdb"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:26.7863257+07:00",
+    "source": "https://github.com/hasura/graphql-engine",
+    "key": "hasura/graphql-engine",
+    "software_route": "/software/graphql-engine",
+    "store_url": "https://apps.bdsg.vn/vi/app/hasura/graphql-engine",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/hasura/graphql-engine"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:24.9040286+07:00",
+    "source": "https://github.com/chartdb/chartdb",
+    "key": "chartdb/chartdb",
+    "software_route": "/software/chartdb",
+    "store_url": "https://apps.bdsg.vn/vi/app/chartdb/chartdb",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/chartdb/chartdb"
+  },
+  {
+    "checked_at": "2026-12-29T22:06:36.1159756+07:00",
+    "source": "https://github.com/getredash/redash",
+    "key": "getredash/redash",
+    "software_route": "/software/redash",
+    "store_url": "https://apps.bdsg.vn/vi/app/getredash/redash",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/bsd-2-clause",
+    "metadata_evidence": "https://api.github.com/repos/getredash/redash"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:29.6636097+07:00",
+    "source": "https://github.com/jitsi/jitsi-meet",
+    "key": "jitsi/jitsi-meet",
+    "software_route": "/software/jitsi-meet",
+    "store_url": "https://apps.bdsg.vn/vi/app/jitsi/jitsi-meet",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/jitsi/jitsi-meet"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:15.2419864+07:00",
+    "source": "https://github.com/zulip/zulip",
+    "key": "zulip/zulip",
+    "software_route": "/software/zulip",
+    "store_url": "https://apps.bdsg.vn/vi/app/zulip/zulip",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/zulip/zulip"
+  },
+  {
+    "checked_at": "2026-12-29T20:08:59.5272041+07:00",
+    "source": "https://github.com/ossrs/srs",
+    "key": "ossrs/srs",
+    "software_route": "/software/srs",
+    "store_url": "https://apps.bdsg.vn/vi/app/ossrs/srs",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/ossrs/srs"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:04.3147078+07:00",
+    "source": "https://github.com/discourse/discourse",
+    "key": "discourse/discourse",
+    "software_route": "/software/discourse",
+    "store_url": "https://apps.bdsg.vn/vi/app/discourse/discourse",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-2.0",
+    "metadata_evidence": "https://api.github.com/repos/discourse/discourse"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:03.058775+07:00",
+    "source": "https://github.com/mastodon/mastodon",
+    "key": "mastodon/mastodon",
+    "software_route": "/software/mastodon",
+    "store_url": "https://apps.bdsg.vn/vi/app/mastodon/mastodon",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/mastodon/mastodon"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:02.9733991+07:00",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy",
+    "key": "appflowy-io/appflowy",
+    "software_route": "/software/appflowy",
+    "store_url": "https://apps.bdsg.vn/vi/app/AppFlowy-IO/AppFlowy",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/appflowy-io/appflowy"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:00.665673+07:00",
+    "source": "https://github.com/gotenberg/gotenberg",
+    "key": "gotenberg/gotenberg",
+    "software_route": "/software/gotenberg",
+    "store_url": "https://apps.bdsg.vn/vi/app/gotenberg/gotenberg",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/gotenberg/gotenberg"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:03.5314546+07:00",
+    "source": "https://github.com/hakimel/reveal.js",
+    "key": "hakimel/reveal.js",
+    "software_route": "/software/reveal-js",
+    "store_url": "https://apps.bdsg.vn/vi/app/hakimel/reveal.js",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/hakimel/reveal.js"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:04.4377717+07:00",
+    "source": "https://github.com/penpot/penpot",
+    "key": "penpot/penpot",
+    "software_route": "/software/penpot",
+    "store_url": "https://apps.bdsg.vn/vi/app/penpot/penpot",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mpl-2.0",
+    "metadata_evidence": "https://api.github.com/repos/penpot/penpot"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:02.1467727+07:00",
+    "source": "https://github.com/syncthing/syncthing",
+    "key": "syncthing/syncthing",
+    "software_route": "/software/syncthing",
+    "store_url": "https://apps.bdsg.vn/vi/app/syncthing/syncthing",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mpl-2.0",
+    "metadata_evidence": "https://api.github.com/repos/syncthing/syncthing"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:21.2567369+07:00",
+    "source": "https://github.com/nextcloud/server",
+    "key": "nextcloud/server",
+    "software_route": "/software/nextcloud-server",
+    "store_url": "https://apps.bdsg.vn/vi/app/nextcloud/server",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/nextcloud/server"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:03.6810803+07:00",
+    "source": "https://github.com/paperless-ngx/paperless-ngx",
+    "key": "paperless-ngx/paperless-ngx",
+    "software_route": "/software/paperless-ngx",
+    "store_url": "https://apps.bdsg.vn/vi/app/paperless-ngx/paperless-ngx",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/paperless-ngx/paperless-ngx"
+  },
+  {
+    "checked_at": "2026-12-29T22:06:35.2360392+07:00",
+    "source": "https://github.com/cloudreve/cloudreve",
+    "key": "cloudreve/cloudreve",
+    "software_route": "/software/cloudreve",
+    "store_url": "https://apps.bdsg.vn/vi/app/cloudreve/cloudreve",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/cloudreve/cloudreve"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:26.5896418+07:00",
+    "source": "https://github.com/docmost/docmost",
+    "key": "docmost/docmost",
+    "software_route": "/software/docmost",
+    "store_url": "https://apps.bdsg.vn/vi/app/docmost/docmost",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/docmost/docmost"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:14.6758473+07:00",
+    "source": "https://github.com/kovidgoyal/calibre",
+    "key": "kovidgoyal/calibre",
+    "software_route": "/software/calibre",
+    "store_url": "https://apps.bdsg.vn/vi/app/kovidgoyal/calibre",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/kovidgoyal/calibre"
+  },
+  {
+    "checked_at": "2026-12-29T22:06:34.0946832+07:00",
+    "source": "https://github.com/requarks/wiki",
+    "key": "requarks/wiki",
+    "software_route": "/software/wiki",
+    "store_url": "https://apps.bdsg.vn/vi/app/requarks/wiki",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/requarks/wiki"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:06.4998735+07:00",
+    "source": "https://github.com/TryGhost/Ghost",
+    "key": "tryghost/ghost",
+    "software_route": "/software/ghost",
+    "store_url": "https://apps.bdsg.vn/vi/app/TryGhost/Ghost",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/tryghost/ghost"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:09.3598206+07:00",
+    "source": "https://github.com/payloadcms/payload",
+    "key": "payloadcms/payload",
+    "software_route": "/software/payload",
+    "store_url": "https://apps.bdsg.vn/vi/app/payloadcms/payload",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/payloadcms/payload"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:04.6289932+07:00",
+    "source": "https://github.com/jellyfin/jellyfin",
+    "key": "jellyfin/jellyfin",
+    "software_route": "/software/jellyfin",
+    "store_url": "https://apps.bdsg.vn/vi/app/jellyfin/jellyfin",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-2.0",
+    "metadata_evidence": "https://api.github.com/repos/jellyfin/jellyfin"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:16.035438+07:00",
+    "source": "https://github.com/halo-dev/halo",
+    "key": "halo-dev/halo",
+    "software_route": "/software/halo",
+    "store_url": "https://apps.bdsg.vn/vi/app/halo-dev/halo",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/halo-dev/halo"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:29.0322708+07:00",
+    "source": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "key": "harry0703/moneyprinterturbo",
+    "software_route": "/software/moneyprinterturbo",
+    "store_url": "https://apps.bdsg.vn/vi/app/harry0703/MoneyPrinterTurbo",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/harry0703/moneyprinterturbo"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:33.1410012+07:00",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "key": "heygen-com/hyperframes",
+    "software_route": "/software/hyperframes",
+    "store_url": "https://apps.bdsg.vn/vi/app/heygen-com/hyperframes",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/heygen-com/hyperframes"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:16.2024409+07:00",
+    "source": "https://github.com/iv-org/invidious",
+    "key": "iv-org/invidious",
+    "software_route": "/software/invidious",
+    "store_url": "https://apps.bdsg.vn/vi/app/iv-org/invidious",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/iv-org/invidious"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:38.0068072+07:00",
+    "source": "https://github.com/OpenMontageInc/OpenMontage",
+    "key": "openmontageinc/openmontage",
+    "software_route": "/software/openmontage",
+    "store_url": "https://apps.bdsg.vn/vi/app/OpenMontageInc/OpenMontage",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/openmontageinc/openmontage"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:22.2443425+07:00",
+    "source": "https://github.com/microsoft/generative-ai-for-beginners",
+    "key": "microsoft/generative-ai-for-beginners",
+    "software_route": "/software/generative-ai-for-beginners",
+    "store_url": "https://apps.bdsg.vn/vi/app/microsoft/generative-ai-for-beginners",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/microsoft/generative-ai-for-beginners"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:38.932226+07:00",
+    "source": "https://github.com/career-ops-hq/career-ops",
+    "key": "career-ops-hq/career-ops",
+    "software_route": "/software/career-ops",
+    "store_url": "https://apps.bdsg.vn/vi/app/career-ops-hq/career-ops",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/career-ops-hq/career-ops"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:10.0839857+07:00",
+    "source": "https://github.com/gitroomhq/postiz-app",
+    "key": "gitroomhq/postiz-app",
+    "software_route": "/software/postiz-app",
+    "store_url": "https://apps.bdsg.vn/vi/app/gitroomhq/postiz-app",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/gitroomhq/postiz-app"
+  },
+  {
+    "checked_at": "2026-12-29T20:12:22.9761556+07:00",
+    "source": "https://github.com/supabase/supabase",
+    "key": "supabase/supabase",
+    "software_route": "/software/supabase",
+    "store_url": "https://apps.bdsg.vn/vi/app/supabase/supabase",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/supabase/supabase"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:00.8718131+07:00",
+    "source": "https://github.com/healthchecks/healthchecks",
+    "key": "healthchecks/healthchecks",
+    "software_route": "/software/healthchecks",
+    "store_url": "https://apps.bdsg.vn/vi/app/healthchecks/healthchecks",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/bsd-3-clause",
+    "metadata_evidence": "https://api.github.com/repos/healthchecks/healthchecks"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:02.3255224+07:00",
+    "source": "https://github.com/caddyserver/caddy",
+    "key": "caddyserver/caddy",
+    "software_route": "/software/caddy",
+    "store_url": "https://apps.bdsg.vn/vi/app/caddyserver/caddy",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/caddyserver/caddy"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:02.8046551+07:00",
+    "source": "https://github.com/coder/code-server",
+    "key": "coder/code-server",
+    "software_route": "/software/code-server",
+    "store_url": "https://apps.bdsg.vn/vi/app/coder/code-server",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/coder/code-server"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:03.5228339+07:00",
+    "source": "https://github.com/dani-garcia/vaultwarden",
+    "key": "dani-garcia/vaultwarden",
+    "software_route": "/software/vaultwarden",
+    "store_url": "https://apps.bdsg.vn/vi/app/dani-garcia/vaultwarden",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/dani-garcia/vaultwarden"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:02.2334705+07:00",
+    "source": "https://github.com/hoppscotch/hoppscotch",
+    "key": "hoppscotch/hoppscotch",
+    "software_route": "/software/hoppscotch",
+    "store_url": "https://apps.bdsg.vn/vi/app/hoppscotch/hoppscotch",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/hoppscotch/hoppscotch"
+  },
+  {
+    "checked_at": "2026-12-29T20:09:03.561587+07:00",
+    "source": "https://github.com/traefik/traefik",
+    "key": "traefik/traefik",
+    "software_route": "/software/traefik",
+    "store_url": "https://apps.bdsg.vn/vi/app/traefik/traefik",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/traefik/traefik"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:06.9055201+07:00",
+    "source": "https://github.com/9001/copyparty",
+    "key": "9001/copyparty",
+    "software_route": "/software/copyparty",
+    "store_url": "https://apps.bdsg.vn/vi/app/9001/copyparty",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/9001/copyparty"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:19.4355166+07:00",
+    "source": "https://github.com/AdguardTeam/AdGuardHome",
+    "key": "adguardteam/adguardhome",
+    "software_route": "/software/adguardhome",
+    "store_url": "https://apps.bdsg.vn/vi/app/AdguardTeam/AdGuardHome",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/adguardteam/adguardhome"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:22.2174744+07:00",
+    "source": "https://github.com/gchq/CyberChef",
+    "key": "gchq/cyberchef",
+    "software_route": "/software/cyberchef",
+    "store_url": "https://apps.bdsg.vn/vi/app/gchq/CyberChef",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/gchq/cyberchef"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:10.9473261+07:00",
+    "source": "https://github.com/Kong/kong",
+    "key": "kong/kong",
+    "software_route": "/software/kong",
+    "store_url": "https://apps.bdsg.vn/vi/app/Kong/kong",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/kong/kong"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:23.9991879+07:00",
+    "source": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+    "key": "nginxproxymanager/nginx-proxy-manager",
+    "software_route": "/software/nginx-proxy-manager",
+    "store_url": "https://apps.bdsg.vn/vi/app/NginxProxyManager/nginx-proxy-manager",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/nginxproxymanager/nginx-proxy-manager"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:16.6417392+07:00",
+    "source": "https://github.com/searxng/searxng",
+    "key": "searxng/searxng",
+    "software_route": "/software/searxng",
+    "store_url": "https://apps.bdsg.vn/vi/app/searxng/searxng",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/agpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/searxng/searxng"
+  },
+  {
+    "checked_at": "2026-12-29T21:07:22.8669866+07:00",
+    "source": "https://github.com/seaweedfs/seaweedfs",
+    "key": "seaweedfs/seaweedfs",
+    "software_route": "/software/seaweedfs",
+    "store_url": "https://apps.bdsg.vn/vi/app/seaweedfs/seaweedfs",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/seaweedfs/seaweedfs"
+  },
+  {
+    "checked_at": "2026-12-29T22:06:32.7421865+07:00",
+    "source": "https://github.com/goharbor/harbor",
+    "key": "goharbor/harbor",
+    "software_route": "/software/harbor",
+    "store_url": "https://apps.bdsg.vn/vi/app/goharbor/harbor",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/goharbor/harbor"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:37.192347+07:00",
+    "source": "https://github.com/rtk-ai/rtk",
+    "key": "rtk-ai/rtk",
+    "software_route": "/software/rtk",
+    "store_url": "https://apps.bdsg.vn/vi/app/rtk-ai/rtk",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/apache-2.0",
+    "metadata_evidence": "https://api.github.com/repos/rtk-ai/rtk"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:18.3729996+07:00",
+    "source": "https://github.com/TecharoHQ/anubis",
+    "key": "techarohq/anubis",
+    "software_route": "/software/anubis",
+    "store_url": "https://apps.bdsg.vn/vi/app/TecharoHQ/anubis",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/mit",
+    "metadata_evidence": "https://api.github.com/repos/techarohq/anubis"
+  },
+  {
+    "checked_at": "2026-12-29T22:07:13.13023+07:00",
+    "source": "https://github.com/typesense/typesense",
+    "key": "typesense/typesense",
+    "software_route": "/software/typesense",
+    "store_url": "https://apps.bdsg.vn/vi/app/typesense/typesense",
+    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "license_metadata": "https://api.github.com/licenses/gpl-3.0",
+    "metadata_evidence": "https://api.github.com/repos/typesense/typesense"
+  }
+]

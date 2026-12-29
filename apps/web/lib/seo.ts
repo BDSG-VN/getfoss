@@ -20,12 +20,12 @@ export const NAV_LINKS: { name: string; path: string; description: string }[] = 
   { name: "Web & self-hosted apps", path: "/platform/web", description: "Self-hosted and web apps, open-source alternatives to SaaS" },
   { name: "Categories", path: "/categories", description: "Browse open-source apps by category and platform" },
   { name: "Guides", path: "/guides", description: "How to install, verify and choose open-source apps" },
-  { name: "Submit your app", path: "/submit", description: "Check and request a listing for your open-source app" },
-  { name: "About GetFoss", path: "/about", description: "How GetFoss finds and lists open-source apps" },
+  { name: "BDSG Software", path: "/source-projects", description: "Browse verified project sources with installer availability on each app page" },
+  { name: "About BDSG App Store", path: "/about", description: "How BDSG App Store lists open-source apps" },
 ];
 
 export function siteSchema(): Json {
-  const GH_ORG = "https://github.com/Setups-Works";
+
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -33,27 +33,18 @@ export function siteSchema(): Json {
         "@type": "Organization",
         "@id": ORG_ID,
         name: SITE.name,
-        alternateName: ["GetFoss", "Get Foss", "GetFoss.space"],
+        alternateName: "BDSG App Store",
         url: SITE.url,
         logo: { "@type": "ImageObject", url: abs("/icon.svg"), width: 512, height: 512 },
         description: SITE.tagline,
-        // the same IDs setups.works uses, so search engines join the two sites into one entity
-        founder: {
-          "@type": "Person", "@id": "https://setups.works/#founder", name: "Nitheesh Rajendran", url: "https://setups.works/about/nitheesh-rajendran",
-          sameAs: ["https://github.com/nitheeshdr", "https://www.linkedin.com/in/nitheeshdr/", "https://www.wikidata.org/wiki/Q140500455"],
-        },
-        parentOrganization: {
-          "@type": "Organization", "@id": "https://setups.works/#organization", name: "Setups Works", url: "https://setups.works",
-          sameAs: [GH_ORG, "https://www.wikidata.org/wiki/Q140500419"],
-        },
-        sameAs: [GH_ORG, "https://setups.works/products/getfoss", ...(SITE.repo ? [SITE.repo] : [])],
+        sameAs: ["https://bdsg.vn", SITE.repo],
       },
       {
         "@type": "WebSite",
         "@id": SITE_ID,
         url: SITE.url,
         name: SITE.name,
-        alternateName: "GetFoss: the open-source app store",
+        alternateName: "BDSG App Store: the open-source app store",
         description: SITE.tagline,
         inLanguage: "en",
         publisher: { "@id": ORG_ID },

@@ -1,3 +1,4 @@
+import supplemental from "@/data/bdsg-extra-catalog.json";
 import { AdSense } from "@/components/AdSense";
 import { ensureRuntime } from "@/lib/admin/runtime";
 import type { Metadata } from "next";
@@ -9,7 +10,7 @@ import { Grid } from "@/components/AppTile";
 import type { App } from "@/lib/github";
 import { Advice } from "@/components/Advice";
 import { GUIDES } from "@/lib/guides";
-import { catalogFeatured, catalogPlatform, catalogSponsored } from "@/lib/catalog";
+import { catalogFeatured, catalogPlatform, catalogSponsored, catalogGet } from "@/lib/catalog";
 import { appsLabel, PLATFORMS, PLATFORM_ORDER, type PlatformId } from "@/lib/platforms";
 
 export const revalidate = 3600; // admin changes show up at once: the admin actions revalidate
@@ -17,9 +18,9 @@ export const revalidate = 3600; // admin changes show up at once: the admin acti
 export const metadata: Metadata = { title: { absolute: "BDSG App Store: open-source apps" }, alternates: { canonical: "/" } };
 
 const slides: Slide[] = [
-  { over: "OpenWidget AI", title: "Build your own widgets: describe one and the AI makes it", cta: "Get OpenWidget AI", href: "/app/nitheeshdr/openwidget-ai", bg: "linear-gradient(135deg,#F3F8FF,#CFE2FF)", light: true, blue: true, img: "https://raw.githubusercontent.com/nitheeshdr/openwidget-ai/HEAD/brand/app-icon.svg", tags: ["Android", "No login", "Free templates", "Open source"] },
+  { over: "OpenClaw", title: "OpenClaw: open-source AI and gateway", cta: "View OpenClaw", href: "/app/openclaw/openclaw", bg: "linear-gradient(135deg,#1453B8,#3F8CFF)", tags:["Linux","macOS","Open source"] },
   { over: "Welcome", title: "BDSG App Store: open-source apps for every device", cta: "Start exploring", href: "/platform/android", bg: "linear-gradient(135deg,#1453B8,#3F8CFF)" },
-  { over: "Featured project · Naazhi", title: "Your personal workspace for notes, tasks and journal", cta: "Get Naazhi", href: "/app/Setups-Works/Naazhi", bg: "linear-gradient(135deg,#FBF4E4,#DDEBDD)", light: true, img: "/naazhi.png", tags: ["Notes", "Tasks", "Journal", "Open source"], connect: { label: "Connects with Google Workspace", items: ["Gmail", "Calendar", "Drive"] } },
+  { over: "Featured project: MarkText", title: "Open-source Markdown editor", cta: "View MarkText", href: "/app/marktext/marktext", bg: "linear-gradient(135deg,#FBF4E4,#DDEBDD)", light: true, tags: ["Windows","macOS","Linux"] },
   { over: "Linux", title: "The best open-source desktop apps for Linux", cta: "Browse Linux", href: "/platform/linux", bg: "linear-gradient(160deg,#3A2430,#8A3A2E 60%,#D9783A)" },
   { over: "Android", title: "Replace your closed-source apps with FOSS alternatives", cta: "Browse Android", href: "/platform/android", bg: "linear-gradient(135deg,#2F7D32,#66B53F)" },
   { over: "Self-hosted", title: "Run your own services: web apps you can host anywhere", cta: "Browse web apps", href: "/platform/web", bg: "linear-gradient(135deg,#5B2A9E,#A45BE0)" },
@@ -32,11 +33,12 @@ export default async function Home() {
   const lists = await Promise.all(PLATFORM_ORDER.map(load));
   const picks = catalogFeatured(8);
   const sponsored = catalogSponsored(4);
+  const sources = supplemental.slice(0,12).map(a=>catalogGet(a.fullName)).filter((a):a is App=>!!a);
   return (
     <>
       <JsonLd data={itemListSchema("Featured open-source apps", lists.flat(), "/")} />
       <AdSense />
-      <Hero slides={slides} />
+      <Hero slides={slides} /><section className="sec"><div className="sec-h"><h2>BDSG Software</h2><Link className="link" href="/source-projects">View projects</Link></div><Grid apps={sources}/></section>
       {sponsored.length > 0 && (
         <section className="sec" id="sponsored">
           <div className="sec-h"><h2>Sponsored</h2><span style={{ fontSize: 13 }}>Paid placements, clearly labelled</span></div>
@@ -70,7 +72,7 @@ export default async function Home() {
           { h: "What BDSG App Store does", p: "BDSG App Store lists free, open-source apps and links to the files their developers publish on GitHub. We host no installers and change no files. This mirror uses a pinned upstream catalog, so versions and dates follow each project’s own releases." },
           { h: "Before you install", p: "Look at three things on an app’s page: when the code last changed, which license it has, and whether the download has a checksum. A project with recent work and a clear license is more likely to be there next year. Many stars show interest, not safety." },
           { h: "Switching from a paid app", p: "Use the new app next to the old one for a week and move a small part of your data first. Check that you can export everything again. If one feature is missing, ask in the community: another project may have it." },
-          { h: "Where our text comes from", p: "App overviews are adapted from upstream documentation. The current BDSG catalogue does not accept public reviews or paid placements. Original upstream content was marked “Team”. Paid placements are always marked “Sponsored”." },
+          { h: "Where our text comes from", p: "App overviews are adapted from upstream documentation. The current BDSG catalogue does not accept public reviews or paid placements. The current BDSG catalogue does not accept paid placements." },
         ]}
         apps={picks}
       />

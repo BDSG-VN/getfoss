@@ -1,3 +1,4 @@
+import {SourceProjectNotice} from "@/components/SourceProjectNotice";
 import { AdSense } from "@/components/AdSense";
 import { isOfficialVerified } from "@/lib/bdsg-releases";
 import { ApkLink } from "@/components/ApkLink";
@@ -56,7 +57,7 @@ export async function generateMetadata({ params }: { params: Promise<{ owner: st
   const plats = platformList(app);
   const where = plats.length ? ` for ${plats.map((p) => PLATFORMS[p].label).join(", ")}` : "";
   const shown = appTitle(app.name);
-  const title = `${shown}${where}: free open-source download`;
+  const title = `${shown}${where}: open-source project`;
   const description = appDescription(app, plats);
   const path = `/app/${app.owner}/${app.name}`;
   return {
@@ -170,7 +171,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
             <div className="meta">
               {app.stars > 0 && <span><Icon n="star" filled />{compact(app.stars)}</span>}
               {app.forks > 0 && <span><Icon n="fork" />{compact(app.forks)}</span>}
-              <span><Icon n="clock" />{ago(app.pushedAt)}</span>
+              {app.pushedAt && <span><Icon n="clock" />{ago(app.pushedAt)}</span>}
 
             </div>
             <h1><span translate="no">{appTitle(app.name)}</span> <LicenseShield license={app.license} size={24} /></h1>
@@ -254,7 +255,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
 
           {!held && !primary && (
             <section className="card pad o3">
-              <h2 className="h2" style={{ fontSize: 16, marginBottom: 4 }}>Get the source</h2>
+              <h2 className="h2" style={{ fontSize: 16, marginBottom: 4 }}>Get the source</h2><SourceProjectNotice />
               <CopyCommand manager="git" cmd={`git clone ${app.url}.git`} />
               <CopyCommand manager="ssh" cmd={`git clone git@github.com:${app.fullName}.git`} />
               <a className="dl-row" href={`${app.url}/archive/HEAD.zip`} aria-label="Download source as ZIP">

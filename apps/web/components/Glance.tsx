@@ -15,6 +15,7 @@ function licenseMeans(id: string): string | undefined {
 
 const DAY = 86_400_000;
 function upkeep(app: App, released?: string): string {
+  if(!app.pushedAt || !Number.isFinite(Date.parse(app.pushedAt))) return "Last code change not verified.";
   const days = (Date.now() - Date.parse(app.pushedAt)) / DAY;
   const last = ago(app.pushedAt).toLowerCase();
   const rel = released ? ` The newest release came out ${ago(released).toLowerCase()}.` : "";
@@ -66,7 +67,7 @@ export function Glance({ app, platforms, version, released, others, steps }: { a
           </table></div>
         </>
       )}
-      <p className="src">Figures come from GitHub and are refreshed regularly.</p>
+      <p className="src">Figures use the recorded publisher metadata; check GitHub for current values.</p>
     </section>
   );
 }
