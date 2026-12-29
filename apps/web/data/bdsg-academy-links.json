@@ -793,5 +793,65 @@
     "state": "forthcoming",
     "title": "v2rayN: Đọc cấu trúc giao diện kết nối proxy đa nền tảng",
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0249-2dust-v2rayn"
+  },
+  "ccch1mneyyy/dsh-go": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0332-ccch1mneyyy-dsh-go",
+    "title": "dsh Go: Khám phá cấu trúc giao diện agent đa thiết bị"
+  },
+  "raphire/win11debloat": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0387-raphire-win11debloat",
+    "title": "Win11Debloat: Đọc cấu trúc lựa chọn tùy chỉnh Windows"
+  },
+  "marktext/marktext": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0399-marktext-marktext",
+    "title": "MarkText: Khám phá giao diện soạn Markdown"
+  },
+  "tw93/pake": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0406-tw93-pake",
+    "title": "Pake: Khám phá cấu trúc wrapper website desktop"
+  },
+  "filosottile/mkcert": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0433-filosottile-mkcert",
+    "title": "mkcert: Tìm hiểu chứng chỉ phát triển local"
+  },
+  "werwolv/imhex": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0453-werwolv-imhex",
+    "title": "ImHex: Khám phá giao diện xem dữ liệu nhị phân"
+  },
+  "skylot/jadx": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0480-skylot-jadx",
+    "title": "JADX: Khám phá cấu trúc DEX và mã Java hiển thị"
+  },
+  "homebrew/brew": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0500-homebrew-brew",
+    "title": "Homebrew: Khám phá cách trình quản lý package macOS"
+  },
+  "knifelemon/filee": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0630-knifelemon-filee",
+    "title": "Filee: Khám phá quy trình chuyển định dạng tệp offline"
+  },
+  "ray-lea/argus": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0643-ray-lea-argus",
+    "title": "Argus: Khám phá trình theo dõi tác vụ Windows bằng Rust"
+  },
+  "trycua/cua": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0676-trycua-cua",
+    "title": "CUA: Khám phá mô hình môi trường thử nghiệm computer use"
+  },
+  "komi-store/komi-store": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0870-komi-store-komi-store",
+    "title": "Komi Store: Khám phá cấu trúc khám phá ứng dụng từ source release"
   }
 }

@@ -1,3 +1,5 @@
+import developerLinks from "@/data/bdsg-developer-links.json";
+import {developerRepoFor} from "@/lib/bdsg-developer-source";
 import shotSources from "@/data/bdsg-screenshot-provenance.json";
 import {PublisherIconNotice, IconPending} from "@/components/PublisherIconStatus";
 import {AcademyLearn} from "@/components/AcademyLearn";
@@ -122,6 +124,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
   const security:Awaited<ReturnType<typeof securityOf>>={state:listed.length?"unscanned":"none",queued:false,files:listed.map(a=>({name:a.name,result:"unscanned",sha256:a.sha256})),advisories:null,scorecard:null};
   const held = isHeld(app.fullName); // flagged by the malware scan: nothing to download until reviewed
 
+  const developerSource = developerRepoFor(app.fullName, developerLinks);
   const platformNames = perPlatform.map((x) => PLATFORMS[x.p].label);
   if (playId && !platformNames.includes(PLATFORMS.android.label)) platformNames.push(PLATFORMS.android.label);
 
@@ -168,7 +171,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
             <AppIcon icon={icon} name={app.name} platform={platform} className="big-ic" />
             <div className="acts">
               <ShareButton title={appDisplayTitle(app)} />
-              <a href={app.url} target="_blank" rel="noreferrer" aria-label="View on GitHub"><Icon n="github" /></a>
+              <a href={developerSource?.repo_url ?? app.url} target="_blank" rel="noopener noreferrer" aria-label={developerSource ? "BDSG Developer" : "Official upstream source"}>{developerSource ? <img src="/bdsg-symbol.svg" width={20} height={20} alt="" /> : <Icon n="github" />}</a>
               {app.homepage && <a href={app.homepage} target="_blank" rel="noreferrer" aria-label="Website"><Icon n="external" /></a>}
             </div>
             <div className="meta">
@@ -238,7 +241,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               </>
             ) : (
               <>
-                <CopyPrimary cmd={`git clone ${app.url}.git`} label="Copy clone command" />
+                <CopyPrimary cmd={`git clone ${developerSource?.clone_url ?? app.url+".git"}`} label="Copy clone command" />
                 {app.homepage && (
                   <a className="btn-2" href={app.homepage} target="_blank" rel="noreferrer">Open website</a>
                 )}
@@ -258,9 +261,9 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
 
           {!held && !primary && (
             <section className="card pad o3">
-              <h2 className="h2" style={{ fontSize: 16, marginBottom: 4 }}>Get the source</h2><SourceProjectNotice />
-              <CopyCommand manager="git" cmd={`git clone ${app.url}.git`} />
-              <CopyCommand manager="ssh" cmd={`git clone git@github.com:${app.fullName}.git`} />
+              <h2 className="h2" style={{ fontSize: 16, marginBottom: 4 }}>Get the source</h2><SourceProjectNotice />{developerSource && <a className="btn-2" href={developerSource.repo_url} target="_blank" rel="noopener noreferrer"><img src="/bdsg-symbol.svg" alt="" width={18} height={18} />BDSG Developer</a>}
+              <CopyCommand manager="git" cmd={`git clone ${developerSource?.clone_url ?? app.url+".git"}`} />
+              {developerSource ? <a className="btn-2" href={app.url} target="_blank" rel="noopener noreferrer">Official upstream source</a> : <CopyCommand manager="ssh" cmd={`git clone git@github.com:${app.fullName}.git`} />}
               <a className="dl-row" href={`${app.url}/archive/HEAD.zip`} aria-label="Download source as ZIP">
                 <Icon n="download" size={22} />
                 <span className="tx"><b>Download ZIP</b><span>Latest source, no git needed</span></span>
