@@ -55,6 +55,17 @@
     "software_url": "https://bdsg.vn/software/toastify-js"
   },
   {
+    "repo_key": "ashishpatel26/500-ai-agents-projects",
+    "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
+    "license": "MIT",
+    "commit": "80884d079b69e5abbf105125b2a2eb28c0dcbc6e",
+    "developer_url": "https://developer.bdsg.vn/BDSG/500-AI-Agents-Projects",
+    "source_url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0109-ashishpatel26-500-ai-agents-projects",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/500-ai-agents-projects"
+  },
+  {
     "repo_key": "askanium/rustplotlib",
     "description": "A pure Rust visualization library inspired by D3.js",
     "license": "MIT",
@@ -86,6 +97,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0384-ayghri-i-have-adhd",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/i-have-adhd"
+  },
+  {
+    "repo_key": "bab2min/tomotopy",
+    "description": "Python package of Tomoto, the Topic Modeling Tool ",
+    "license": "MIT",
+    "commit": "2d65b7ec0817a5b6c6c6d0e5cedd9caca7a7dd4f",
+    "developer_url": "https://developer.bdsg.vn/BDSG/tomotopy",
+    "source_url": "https://github.com/bab2min/tomotopy",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1121-bab2min-tomotopy",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/tomotopy"
   },
   {
     "repo_key": "bersisse/feather",
@@ -132,6 +154,17 @@
     "software_url": "https://bdsg.vn/software/thread-pool"
   },
   {
+    "repo_key": "chartjs/chartjs-chart-financial",
+    "description": "Chart.js module for charting financial securities",
+    "license": "MIT",
+    "commit": "ab0f2392375bf7ed8cf311de361d56ea40c60e5a",
+    "developer_url": "https://developer.bdsg.vn/BDSG/chartjs-chart-financial",
+    "source_url": "https://github.com/chartjs/chartjs-chart-financial",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1280-chartjs-chartjs-chart-financial",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/chartjs-chart-financial"
+  },
+  {
     "repo_key": "chatgptnextweb/nextchat",
     "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
     "license": "MIT",
@@ -152,6 +185,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0375-christitustech-winutil",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/winutil"
+  },
+  {
+    "repo_key": "cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "license": "MIT",
+    "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+    "developer_url": "https://developer.bdsg.vn/BDSG/security-audit-skill",
+    "source_url": "https://github.com/cloudflare/security-audit-skill",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0302-cloudflare-security-audit-skill",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/security-audit-skill"
   },
   {
     "repo_key": "codesandwich/mocktopus",
@@ -176,6 +220,17 @@
     "software_url": "https://bdsg.vn/software/darken"
   },
   {
+    "repo_key": "crossoverjie/jcsprout",
+    "description": "👨‍🎓 Java Core Sprout : basic, concurrent, algorithm ",
+    "license": "MIT",
+    "commit": "fc4c6e5f6d1772c2aec4c0f94cb3c8e7eb04018f",
+    "developer_url": "https://developer.bdsg.vn/BDSG/JCSprout",
+    "source_url": "https://github.com/crossoverJie/JCSprout",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0881-crossoverjie-jcsprout",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/jcsprout"
+  },
+  {
     "repo_key": "devopshq/artifactory",
     "description": "dohq-artifactory: a Python client for Artifactory",
     "license": "MIT",
@@ -185,6 +240,28 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1150-devopshq-artifactory",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/artifactory"
+  },
+  {
+    "repo_key": "drduh/macos-security-and-privacy-guide",
+    "description": "Community guide to improving security and privacy on macOS",
+    "license": "MIT",
+    "commit": "e9e78149b113b36cb9e5f93ae9f95c63441d623c",
+    "developer_url": "https://developer.bdsg.vn/BDSG/macOS-Security-and-Privacy-Guide",
+    "source_url": "https://github.com/drduh/macOS-Security-and-Privacy-Guide",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1000-drduh-macos-security-and-privacy-guide",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/macos-security-and-privacy-guide"
+  },
+  {
+    "repo_key": "durch/rust-s3",
+    "description": "Rust library for interfacing with S3 API compatible services",
+    "license": "MIT",
+    "commit": "0a95ca2875a29ceeeced0ef138386d419baa94e7",
+    "developer_url": "https://developer.bdsg.vn/BDSG/rust-s3",
+    "source_url": "https://github.com/durch/rust-s3",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1173-durch-rust-s3",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/rust-s3"
   },
   {
     "repo_key": "elementary/appcenter-dashboard",
@@ -198,6 +275,28 @@
     "software_url": null
   },
   {
+    "repo_key": "eltonlaw/impyute",
+    "description": "Data imputations library to preprocess datasets with missing data",
+    "license": "MIT",
+    "commit": "b76a6b4bd3da36515d5f1fa87f35d0c3f4209c83",
+    "developer_url": "https://developer.bdsg.vn/BDSG/impyute",
+    "source_url": "https://github.com/eltonlaw/impyute",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1065-eltonlaw-impyute",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/impyute"
+  },
+  {
+    "repo_key": "flamego/flamego",
+    "description": "The modular Go framework for composable systems",
+    "license": "MIT",
+    "commit": "eeb78052b87131f43d2960d7129e124e30e97e45",
+    "developer_url": "https://developer.bdsg.vn/BDSG/flamego",
+    "source_url": "https://github.com/flamego/flamego",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1381-flamego-flamego",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/flamego"
+  },
+  {
     "repo_key": "fmeow/arangors",
     "description": "Easy to use rust driver for arangoDB",
     "license": "MIT",
@@ -207,6 +306,39 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1232-fmeow-arangors",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/arangors"
+  },
+  {
+    "repo_key": "go-aah/aah",
+    "description": "A secure, flexible, rapid Go web framework",
+    "license": "MIT",
+    "commit": "f42ff581c627a997425818a51a96d12078f1e539",
+    "developer_url": "https://developer.bdsg.vn/BDSG/aah",
+    "source_url": "https://github.com/go-aah/aah",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1378-go-aah-aah",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/aah"
+  },
+  {
+    "repo_key": "goodmami/wn",
+    "description": "A modern, interlingual wordnet interface for Python",
+    "license": "MIT",
+    "commit": "692b737457861e0eb5bd3ca82feac822ed806729",
+    "developer_url": "https://developer.bdsg.vn/BDSG/wn",
+    "source_url": "https://github.com/goodmami/wn",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1148-goodmami-wn",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/wn"
+  },
+  {
+    "repo_key": "greyblake/nutype",
+    "description": "Rust newtype with guarantees  🇺🇦 🦀",
+    "license": "MIT",
+    "commit": "d87151f73a1c3c13dce89dd771b6d511b8598e93",
+    "developer_url": "https://developer.bdsg.vn/BDSG/nutype",
+    "source_url": "https://github.com/greyblake/nutype",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1165-greyblake-nutype",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/nutype"
   },
   {
     "repo_key": "greyblake/ta-rs",
@@ -229,6 +361,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1340-halfmoonui-halfmoon",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/halfmoon"
+  },
+  {
+    "repo_key": "icecreamyou/mainloop.js",
+    "description": "Provides a well-constructed main loop useful for JavaScript games and other animated or time-dependent applications.",
+    "license": "MIT",
+    "commit": "9cdb26960f36a1c1c042434105f082c5798c1421",
+    "developer_url": "https://developer.bdsg.vn/BDSG/MainLoop.js",
+    "source_url": "https://github.com/IceCreamYou/MainLoop.js",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1297-icecreamyou-mainloop.js",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/mainloop-js"
   },
   {
     "repo_key": "iddm/thread-priority",
@@ -284,6 +427,28 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1103-jithurjacob-windows-10-toast-notifications",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/windows-10-toast-notifications"
+  },
+  {
+    "repo_key": "karpathy/nanogpt",
+    "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+    "license": "MIT",
+    "commit": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291",
+    "developer_url": "https://developer.bdsg.vn/BDSG/nanoGPT",
+    "source_url": "https://github.com/karpathy/nanoGPT",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0394-karpathy-nanogpt",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/nanogpt"
+  },
+  {
+    "repo_key": "kemalcr/kemal",
+    "description": "Fast, Effective, Simple Web Framework",
+    "license": "MIT",
+    "commit": "e9833bf866d8ec78c42573ddd325233ade017239",
+    "developer_url": "https://developer.bdsg.vn/BDSG/kemal",
+    "source_url": "https://github.com/kemalcr/kemal",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1334-kemalcr-kemal",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/kemal"
   },
   {
     "repo_key": "kenanhanke/rbloom",
@@ -374,6 +539,17 @@
     "software_url": "https://bdsg.vn/software/update-informer"
   },
   {
+    "repo_key": "microsoft/calculator",
+    "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows",
+    "license": "MIT",
+    "commit": "e6b8a4e94b5a3e8c29d82372366b72fbf4bfdb5c",
+    "developer_url": "https://developer.bdsg.vn/BDSG/calculator",
+    "source_url": "https://github.com/microsoft/calculator",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0795-microsoft-calculator",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/calculator"
+  },
+  {
     "repo_key": "microsoft/spartan",
     "description": "Spartan: High-speed zkSNARKs without trusted setup",
     "license": "MIT",
@@ -394,6 +570,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1341-mikestefanello-pagoda",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/pagoda"
+  },
+  {
+    "repo_key": "mwclient/mwclient",
+    "description": "Python client library to interface with the MediaWiki API",
+    "license": "MIT",
+    "commit": "87113730b1f41d8160057621bfd90ad88428f602",
+    "developer_url": "https://developer.bdsg.vn/BDSG/mwclient",
+    "source_url": "https://github.com/mwclient/mwclient",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1143-mwclient-mwclient",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/mwclient"
   },
   {
     "repo_key": "necolas/normalize.css",
@@ -418,6 +605,17 @@
     "software_url": null
   },
   {
+    "repo_key": "nvim-lua/kickstart.nvim",
+    "description": "A launch point for your personal nvim configuration",
+    "license": "MIT",
+    "commit": "33f589f6116566c8d520f34a5528331f51134a4f",
+    "developer_url": "https://developer.bdsg.vn/BDSG/kickstart.nvim",
+    "source_url": "https://github.com/nvim-lua/kickstart.nvim",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0786-nvim-lua-kickstart.nvim",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/kickstart-nvim"
+  },
+  {
     "repo_key": "obsidianmd/obsidian-skills",
     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
     "license": "MIT",
@@ -429,6 +627,17 @@
     "software_url": "https://bdsg.vn/software/obsidian-skills"
   },
   {
+    "repo_key": "ossu/computer-science",
+    "description": "🎓 Path to a free self-taught education in Computer Science!",
+    "license": "MIT",
+    "commit": "17275e47f3279992637d35383e6ac103f153d56e",
+    "developer_url": "https://developer.bdsg.vn/BDSG/computer-science",
+    "source_url": "https://github.com/ossu/computer-science",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0210-ossu-computer-science",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/computer-science"
+  },
+  {
     "repo_key": "palfrey/serial_test",
     "description": "Allows for the creation of serialised Rust tests",
     "license": "MIT",
@@ -438,6 +647,28 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1190-palfrey-serial_test",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/serial-test"
+  },
+  {
+    "repo_key": "pallets/quart",
+    "description": "An async Python micro framework for building web applications. ",
+    "license": "MIT",
+    "commit": "f60ff61dfa6011e2a43e3693256d737ffae6cfba",
+    "developer_url": "https://developer.bdsg.vn/BDSG/quart",
+    "source_url": "https://github.com/pallets/quart",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1337-pallets-quart",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/quart"
+  },
+  {
+    "repo_key": "pavdmyt/yaspin",
+    "description": "A lightweight terminal spinner for Python 🎁",
+    "license": "MIT",
+    "commit": "6a02a8dcb2539d94b5a5765e48e8ca99bb40d608",
+    "developer_url": "https://developer.bdsg.vn/BDSG/yaspin",
+    "source_url": "https://github.com/pavdmyt/yaspin",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1104-pavdmyt-yaspin",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/yaspin"
   },
   {
     "repo_key": "pr0ger/pyapns2",
@@ -484,6 +715,17 @@
     "software_url": "https://bdsg.vn/software/sudoku-js"
   },
   {
+    "repo_key": "rrrodzilla/rusty_paseto",
+    "description": "A type-driven, ergonomic RUST implementation of the PASETO protocol for secure stateless tokens.",
+    "license": "MIT",
+    "commit": "4468b00ede725973ce3877b000a7274960c68a8c",
+    "developer_url": "https://developer.bdsg.vn/BDSG/rusty_paseto",
+    "source_url": "https://github.com/rrrodzilla/rusty_paseto",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1224-rrrodzilla-rusty_paseto",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/rusty-paseto"
+  },
+  {
     "repo_key": "ruabmbua/hidapi-rs",
     "description": "Rust bindings for the hidapi C library",
     "license": "MIT",
@@ -504,6 +746,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0291-ryanmcdermott-clean-code-javascript",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/clean-code-javascript"
+  },
+  {
+    "repo_key": "shisoftresearch/bifrost",
+    "description": "Pure rust building block for distributed systems",
+    "license": "MIT",
+    "commit": "73c327aeb2fed846e2d9eb8e6199f092d0bda587",
+    "developer_url": "https://developer.bdsg.vn/BDSG/bifrost",
+    "source_url": "https://github.com/ShisoftResearch/bifrost",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1214-shisoftresearch-bifrost",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/bifrost"
   },
   {
     "repo_key": "sirfz/tesserocr",
@@ -550,6 +803,17 @@
     "software_url": "https://bdsg.vn/software/atty"
   },
   {
+    "repo_key": "softprops/openapi",
+    "description": "openapi schema serialization for rust",
+    "license": "MIT",
+    "commit": "0a7c95e34e90541e572d762878d4fe762c8d4048",
+    "developer_url": "https://developer.bdsg.vn/BDSG/openapi",
+    "source_url": "https://github.com/softprops/openapi",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1233-softprops-openapi",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/openapi"
+  },
+  {
     "repo_key": "songquanpeng/one-api",
     "description": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.",
     "license": "MIT",
@@ -561,6 +825,17 @@
     "software_url": "https://bdsg.vn/software/one-api"
   },
   {
+    "repo_key": "swiftyjson/swiftyjson",
+    "description": "The better way to deal with JSON data in Swift.",
+    "license": "MIT",
+    "commit": "3d2544101a03f22b2217d464dc7d359eeb86e159",
+    "developer_url": "https://developer.bdsg.vn/BDSG/SwiftyJSON",
+    "source_url": "https://github.com/SwiftyJSON/SwiftyJSON",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0985-swiftyjson-swiftyjson",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/swiftyjson"
+  },
+  {
     "repo_key": "thombashi/pathvalidate",
     "description": "A Python library to sanitize/validate a string such as filenames/file-paths/etc.",
     "license": "MIT",
@@ -570,6 +845,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1151-thombashi-pathvalidate",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/pathvalidate"
+  },
+  {
+    "repo_key": "typicode/lowdb",
+    "description": "Simple and fast JSON database",
+    "license": "MIT",
+    "commit": "6a6a4398d6c9ee72459491d89c81b818fc26e949",
+    "developer_url": "https://developer.bdsg.vn/BDSG/lowdb",
+    "source_url": "https://github.com/typicode/lowdb",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1397-typicode-lowdb",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/lowdb"
   },
   {
     "repo_key": "victorqribeiro/radialmenu",
@@ -636,6 +922,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1253-webkul-micron",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/micron"
+  },
+  {
+    "repo_key": "webkul/vivid",
+    "description": "a JavaScript library which is built to easily customize and use the SVG Icons with a blaze.",
+    "license": "MIT",
+    "commit": "03a53f3a4e999578d2a8f5166bac8493ea00c737",
+    "developer_url": "https://developer.bdsg.vn/BDSG/vivid",
+    "source_url": "https://github.com/webkul/vivid",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1257-webkul-vivid",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/vivid"
   },
   {
     "repo_key": "wouterbulten/kalmanjs",

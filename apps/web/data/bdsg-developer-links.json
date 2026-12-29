@@ -5,7 +5,7 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/huginn.git",
     "public_verified": true,
     "upstream_commit": "9f081676314b1c3d89d536b6901e31a1f711c347",
-    "public_verified_at": "2026-12-30T01:57:01.8574096+07:00"
+    "public_verified_at": "2026-12-30T01:57:13.37797+07:00"
   },
   {
     "repo_key": "openai/whisper",
@@ -13,7 +13,7 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/whisper.git",
     "public_verified": true,
     "upstream_commit": "86098128c0b4f24f0e2aa2994de830614b474227",
-    "public_verified_at": "2026-12-30T01:57:02.2678782+07:00"
+    "public_verified_at": "2026-12-30T01:57:13.37797+07:00"
   },
   {
     "repo_key": "gotenberg/gotenberg",
@@ -21,7 +21,7 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/gotenberg.git",
     "public_verified": true,
     "upstream_commit": "8601708d4071294fdcef5bffe61eca555255cf3f",
-    "public_verified_at": "2026-12-30T01:57:02.6897631+07:00"
+    "public_verified_at": "2026-12-30T01:57:13.37797+07:00"
   },
   {
     "repo_key": "hakimel/reveal.js",
@@ -29,7 +29,7 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/reveal.js.git",
     "public_verified": true,
     "upstream_commit": "e240e175232fa2de660a02bc0d7bf5f655b159bb",
-    "public_verified_at": "2026-12-30T01:57:03.1510664+07:00"
+    "public_verified_at": "2026-12-30T01:57:13.37797+07:00"
   },
   {
     "repo_key": "browser-use/browser-use",
@@ -182,5 +182,29 @@
     "public_verified": true,
     "upstream_commit": "822731d026fbdad499a488542b56c96c08e9e68d",
     "public_verified_at": "2026-12-29T21:08:51Z"
+  },
+  {
+    "repo_key": "nomic-ai/gpt4all",
+    "repo_url": "https://developer.bdsg.vn/BDSG/gpt4all",
+    "clone_url": "https://developer.bdsg.vn/BDSG/gpt4all.git",
+    "public_verified": true,
+    "upstream_commit": "b666d16db5aeab8b91aaf7963adcee9c643734d7",
+    "public_verified_at": "2026-12-29T21:34:42Z"
+  },
+  {
+    "repo_key": "zackriya-solutions/meetily",
+    "repo_url": "https://developer.bdsg.vn/BDSG/meetily",
+    "clone_url": "https://developer.bdsg.vn/BDSG/meetily.git",
+    "public_verified": true,
+    "upstream_commit": "7591fb68ab4fa7c2092f20525d4df7c7efec2d80",
+    "public_verified_at": "2026-12-29T21:34:44Z"
+  },
+  {
+    "repo_key": "icsharpcode/ilspy",
+    "repo_url": "https://developer.bdsg.vn/BDSG/ILSpy",
+    "clone_url": "https://developer.bdsg.vn/BDSG/ILSpy.git",
+    "public_verified": true,
+    "upstream_commit": "ec3ff21e1904fe15b3c7c563a9f7caa619ac2203",
+    "public_verified_at": "2026-12-29T21:34:47Z"
   }
 ]
