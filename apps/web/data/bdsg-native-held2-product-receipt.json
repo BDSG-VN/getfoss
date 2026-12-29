@@ -1,0 +1,130 @@
+[
+  {
+    "repo": "t8y2/dbx",
+    "app_title": "DBX",
+    "source_commit": "6cf620d49cbaf29316ae1f06c1484e210368a180",
+    "root_license_url": "https://raw.githubusercontent.com/t8y2/dbx/6cf620d49cbaf29316ae1f06c1484e210368a180/LICENSE",
+    "root_license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "root_license": "Apache-2.0",
+    "art_license": "Apache-2.0 root source",
+    "art_notice_url": "https://raw.githubusercontent.com/t8y2/dbx/6cf620d49cbaf29316ae1f06c1484e210368a180/LICENSE",
+    "art_notice_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "icon_url": "/publisher-icons/t8y2-dbx.png",
+    "icon_source": "https://raw.githubusercontent.com/t8y2/dbx/6cf620d49cbaf29316ae1f06c1484e210368a180/src-tauri/icons/icon.png",
+    "icon_sha256": "4616b7bbd379b2adfdee1095020e59f7d8e49ebba81ee42335fe0ee2f8b95ae2",
+    "release_url": "https://github.com/t8y2/dbx/releases/tag/v0.6.86",
+    "files": [
+      {
+        "name": "DBX_0.6.86_arm64_en-US.msi",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_arm64_en-US.msi",
+        "head200": true,
+        "size": 46526464,
+        "platform": "windows",
+        "id": 962905905,
+        "sha256": "797446921d17d09ab6bd5bf61bbf7196089722c2203972f2daf307fdafe5c6ef"
+      },
+      {
+        "name": "DBX_0.6.86_arm64.dmg",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_arm64.dmg",
+        "head200": true,
+        "size": 49435752,
+        "platform": "macos",
+        "id": 962902531,
+        "sha256": "a57cfe555b26a650222809eae7a6cc7e121477b862edd1d2333517c50c8d0b2d"
+      },
+      {
+        "name": "DBX_0.6.86_amd64.AppImage",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_amd64.AppImage",
+        "head200": true,
+        "size": 128047608,
+        "platform": "linux",
+        "id": 962907116,
+        "sha256": "b6e43e1b2edb84e14b1c1898cde2a1a2e9c66fb1780d42fabb660406326e98e0"
+      },
+      {
+        "name": "DBX_0.6.86_x64.dmg",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64.dmg",
+        "head200": true,
+        "size": 54932327,
+        "platform": "macos",
+        "id": 962903386,
+        "sha256": "c1ac3db1973024c5db5537480acc583165952b13a7c4004ef1c9a49ef8b4c8ec"
+      },
+      {
+        "name": "DBX_0.6.86_x64_en-US.msi",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64_en-US.msi",
+        "head200": true,
+        "size": 48869376,
+        "platform": "windows",
+        "id": 962905659,
+        "sha256": "305ecb1c5423b0ad667a10ee37bd6ddab27c078da76f5e3918555133a03bc2b5"
+      },
+      {
+        "name": "DBX_0.6.86_arm64.AppImage",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_arm64.AppImage",
+        "head200": true,
+        "size": 124545544,
+        "platform": "linux",
+        "id": 962909750,
+        "sha256": "c865b28e3645834ec5e72dc90532cdbb211869b363d85ad5bf1cdd279b3e83fd"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0123-t8y2-dbx",
+    "status": "PINNED_PUBLISHER_OWN_LICENSES_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "flameshot-org/flameshot",
+    "app_title": "Flameshot",
+    "source_commit": "26f9fc3035328193629b3cd68f3dd899e3d10e0a",
+    "root_license_url": "https://raw.githubusercontent.com/flameshot-org/flameshot/26f9fc3035328193629b3cd68f3dd899e3d10e0a/LICENSE",
+    "root_license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "root_license": "GPL-3.0",
+    "art_license": "Free Art License 1.3",
+    "art_notice_url": "https://raw.githubusercontent.com/flameshot-org/flameshot/26f9fc3035328193629b3cd68f3dd899e3d10e0a/data/img/app/flameshotLogoLicense.txt",
+    "art_notice_sha256": "b6a5b4de7f4358c95838fe2ef956ad528b61810d3d14ac8d77e44e659ea229b8",
+    "icon_url": "/publisher-icons/flameshot-org-flameshot.svg",
+    "icon_source": "https://raw.githubusercontent.com/flameshot-org/flameshot/26f9fc3035328193629b3cd68f3dd899e3d10e0a/data/img/app/org.flameshot.Flameshot.svg",
+    "icon_sha256": "008b480230e0c6e5ab3049313b1164c9de40d27ea96137d153b107a77108a8da",
+    "release_url": "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0",
+    "files": [
+      {
+        "name": "Flameshot-15.0.0.x86_64.AppImage",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0.x86_64.AppImage",
+        "head200": true,
+        "size": 58296824,
+        "platform": "linux",
+        "id": 890304313,
+        "sha256": "d84d44e5394ca3949d067b11bb2d94fafb6df51120e020598418ca1cc3ec3de2"
+      },
+      {
+        "name": "Flameshot-15.0.0-win64.msi",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
+        "head200": true,
+        "size": 19062784,
+        "platform": "windows",
+        "id": 721269749,
+        "sha256": "69b8245ab4cb060e70716f493a7b2319e0421649d3e1b194a1b81503f3199a2d"
+      },
+      {
+        "name": "Flameshot-15.0.0-macos-arm64.dmg",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg",
+        "head200": true,
+        "size": 38997972,
+        "platform": "macos",
+        "id": 721215469,
+        "sha256": "ff2f63fb630992385a8738f45fb819051dd6a30ff87909a8e98bfbf21170df3d"
+      },
+      {
+        "name": "Flameshot-15.0.0-macos-intel.dmg",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-intel.dmg",
+        "head200": true,
+        "size": 43497495,
+        "platform": "macos",
+        "id": 721215702,
+        "sha256": "bb3ba6c0f556c32051795d7007409e4d5ec2d810adb6c4e6e58498eeb1b51204"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0778-flameshot-org-flameshot",
+    "status": "PINNED_PUBLISHER_OWN_LICENSES_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  }
+]

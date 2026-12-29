@@ -5,7 +5,7 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/huginn.git",
     "public_verified": true,
     "upstream_commit": "9f081676314b1c3d89d536b6901e31a1f711c347",
-    "public_verified_at": "2026-12-29T18:57:01.8574096+00:00"
+    "public_verified_at": "2026-12-30T01:57:01.8574096+07:00"
   },
   {
     "repo_key": "openai/whisper",
@@ -13,7 +13,7 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/whisper.git",
     "public_verified": true,
     "upstream_commit": "86098128c0b4f24f0e2aa2994de830614b474227",
-    "public_verified_at": "2026-12-29T18:57:02.2678782+00:00"
+    "public_verified_at": "2026-12-30T01:57:02.2678782+07:00"
   },
   {
     "repo_key": "gotenberg/gotenberg",
@@ -21,7 +21,7 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/gotenberg.git",
     "public_verified": true,
     "upstream_commit": "8601708d4071294fdcef5bffe61eca555255cf3f",
-    "public_verified_at": "2026-12-29T18:57:02.6897631+00:00"
+    "public_verified_at": "2026-12-30T01:57:02.6897631+07:00"
   },
   {
     "repo_key": "hakimel/reveal.js",
@@ -29,6 +29,30 @@
     "clone_url": "https://developer.bdsg.vn/BDSG/reveal.js.git",
     "public_verified": true,
     "upstream_commit": "e240e175232fa2de660a02bc0d7bf5f655b159bb",
-    "public_verified_at": "2026-12-29T18:57:03.1510664+00:00"
+    "public_verified_at": "2026-12-30T01:57:03.1510664+07:00"
+  },
+  {
+    "repo_key": "browser-use/browser-use",
+    "repo_url": "https://developer.bdsg.vn/BDSG/browser-use",
+    "clone_url": "https://developer.bdsg.vn/BDSG/browser-use.git",
+    "public_verified": true,
+    "upstream_commit": "fb2d8d0d31b2ad1203c291c9f304a53e833d360f",
+    "public_verified_at": "2026-12-29T19:25:13Z"
+  },
+  {
+    "repo_key": "usememos/memos",
+    "repo_url": "https://developer.bdsg.vn/BDSG/memos",
+    "clone_url": "https://developer.bdsg.vn/BDSG/memos.git",
+    "public_verified": true,
+    "upstream_commit": "953676f08144512d293696ce1828a09d568a6a61",
+    "public_verified_at": "2026-12-29T19:25:15Z"
+  },
+  {
+    "repo_key": "krayin/laravel-crm",
+    "repo_url": "https://developer.bdsg.vn/BDSG/laravel-crm",
+    "clone_url": "https://developer.bdsg.vn/BDSG/laravel-crm.git",
+    "public_verified": true,
+    "upstream_commit": "3d6dfd5d470b255be1f9369638a5f8f2346f8b6a",
+    "public_verified_at": "2026-12-29T19:25:16Z"
   }
 ]

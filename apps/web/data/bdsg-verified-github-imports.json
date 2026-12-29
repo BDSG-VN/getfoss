@@ -2788,5 +2788,546 @@
     ],
     "repo": "DevToys-app/DevToys",
     "source": "https://github.com/DevToys-app/DevToys/releases/tag/v1.0.13.0"
+  },
+  {
+    "name": "DBX v0.6.86",
+    "date": "2026-12-29T04:07:46Z",
+    "tag": "v0.6.86",
+    "api": "https://api.github.com/repos/t8y2/dbx/releases/latest",
+    "assets": [
+      {
+        "name": "DBX_0.6.86_arm64_en-US.msi",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_arm64_en-US.msi",
+        "head200": true,
+        "size": 46526464,
+        "platform": "windows",
+        "id": 962905905,
+        "sha256": "797446921d17d09ab6bd5bf61bbf7196089722c2203972f2daf307fdafe5c6ef"
+      },
+      {
+        "name": "DBX_0.6.86_arm64.dmg",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_arm64.dmg",
+        "head200": true,
+        "size": 49435752,
+        "platform": "macos",
+        "id": 962902531,
+        "sha256": "a57cfe555b26a650222809eae7a6cc7e121477b862edd1d2333517c50c8d0b2d"
+      },
+      {
+        "name": "DBX_0.6.86_amd64.AppImage",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_amd64.AppImage",
+        "head200": true,
+        "size": 128047608,
+        "platform": "linux",
+        "id": 962907116,
+        "sha256": "b6e43e1b2edb84e14b1c1898cde2a1a2e9c66fb1780d42fabb660406326e98e0"
+      },
+      {
+        "name": "DBX_0.6.86_x64.dmg",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64.dmg",
+        "head200": true,
+        "size": 54932327,
+        "platform": "macos",
+        "id": 962903386,
+        "sha256": "c1ac3db1973024c5db5537480acc583165952b13a7c4004ef1c9a49ef8b4c8ec"
+      },
+      {
+        "name": "DBX_0.6.86_x64_en-US.msi",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64_en-US.msi",
+        "head200": true,
+        "size": 48869376,
+        "platform": "windows",
+        "id": 962905659,
+        "sha256": "305ecb1c5423b0ad667a10ee37bd6ddab27c078da76f5e3918555133a03bc2b5"
+      },
+      {
+        "name": "DBX_0.6.86_arm64.AppImage",
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_arm64.AppImage",
+        "head200": true,
+        "size": 124545544,
+        "platform": "linux",
+        "id": 962909750,
+        "sha256": "c865b28e3645834ec5e72dc90532cdbb211869b363d85ad5bf1cdd279b3e83fd"
+      }
+    ],
+    "repo": "t8y2/dbx",
+    "source": "https://github.com/t8y2/dbx/releases/tag/v0.6.86"
+  },
+  {
+    "name": "v15.0.0",
+    "date": "2026-11-07T16:42:38Z",
+    "tag": "v15.0.0",
+    "api": "https://api.github.com/repos/flameshot-org/flameshot/releases/latest",
+    "assets": [
+      {
+        "name": "Flameshot-15.0.0.x86_64.AppImage",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0.x86_64.AppImage",
+        "head200": true,
+        "size": 58296824,
+        "platform": "linux",
+        "id": 890304313,
+        "sha256": "d84d44e5394ca3949d067b11bb2d94fafb6df51120e020598418ca1cc3ec3de2"
+      },
+      {
+        "name": "Flameshot-15.0.0-win64.msi",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
+        "head200": true,
+        "size": 19062784,
+        "platform": "windows",
+        "id": 721269749,
+        "sha256": "69b8245ab4cb060e70716f493a7b2319e0421649d3e1b194a1b81503f3199a2d"
+      },
+      {
+        "name": "Flameshot-15.0.0-macos-arm64.dmg",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg",
+        "head200": true,
+        "size": 38997972,
+        "platform": "macos",
+        "id": 721215469,
+        "sha256": "ff2f63fb630992385a8738f45fb819051dd6a30ff87909a8e98bfbf21170df3d"
+      },
+      {
+        "name": "Flameshot-15.0.0-macos-intel.dmg",
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-intel.dmg",
+        "head200": true,
+        "size": 43497495,
+        "platform": "macos",
+        "id": 721215702,
+        "sha256": "bb3ba6c0f556c32051795d7007409e4d5ec2d810adb6c4e6e58498eeb1b51204"
+      }
+    ],
+    "repo": "flameshot-org/flameshot",
+    "source": "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0"
+  },
+  {
+    "name": "v1.14.0",
+    "date": "2026-03-19T07:40:40Z",
+    "tag": "v1.14.0",
+    "api": "https://api.github.com/repos/Anxcye/anx-reader/releases/latest",
+    "assets": [
+      {
+        "name": "Anx-Reader-windows-1.14.0.exe",
+        "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-windows-1.14.0.exe",
+        "head200": true,
+        "size": 25440912,
+        "platform": "windows",
+        "id": 377008381,
+        "sha256": "886579acf3e8acb56fee60cbc634c700b9fc4080b28f8f1f7c1182c746975a62"
+      },
+      {
+        "name": "Anx-Reader-macos-1.14.0.dmg",
+        "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-macos-1.14.0.dmg",
+        "head200": true,
+        "size": 164653955,
+        "platform": "macos",
+        "id": 377008385,
+        "sha256": "3fc92956b2a51cb1b12c677abb01e0464a8599b76f50aa2ca850e49116fa888a"
+      },
+      {
+        "name": "Anx-Reader-android-1.14.0-arm64-v8a.apk",
+        "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-android-1.14.0-arm64-v8a.apk",
+        "head200": true,
+        "size": 27520363,
+        "platform": "android",
+        "id": 377008387,
+        "sha256": "ac17738ddd11c2b1834494b1a31d494384fcabefa8501c9587ab63fef20b1eb4"
+      },
+      {
+        "name": "Anx-Reader-android-1.14.0-universal.apk",
+        "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-android-1.14.0-universal.apk",
+        "head200": true,
+        "size": 54364453,
+        "platform": "android",
+        "id": 377008383,
+        "sha256": "43ae699477f7805b17bab4dd0c3c115cae590a44e8a6d696c6d548fb6a23e2cf"
+      }
+    ],
+    "repo": "Anxcye/anx-reader",
+    "source": "https://github.com/Anxcye/anx-reader/releases/tag/v1.14.0"
+  },
+  {
+    "name": "v1.3.11",
+    "date": "2026-12-28T10:04:39Z",
+    "tag": "v1.3.11",
+    "api": "https://api.github.com/repos/Chevey339/kelivo/releases/latest",
+    "assets": [
+      {
+        "name": "Kelivo_android_1.3.11+96_arm64-v8a.apk",
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_android_1.3.11%2B96_arm64-v8a.apk",
+        "head200": true,
+        "size": 50339108,
+        "platform": "android",
+        "id": 957681753,
+        "sha256": "297102ad44ac1d37d2170dd785742bee67fa434186fd92ef11bd467e91970c52"
+      },
+      {
+        "name": "Kelivo-1.3.11+96-x86_64.AppImage",
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo-1.3.11%2B96-x86_64.AppImage",
+        "head200": true,
+        "size": 128748024,
+        "platform": "linux",
+        "id": 957680377,
+        "sha256": "e8b7c8c4768a6099cb2d087ba2848703707b0f343c00447a013a6ce6e427da48"
+      },
+      {
+        "name": "Kelivo_windows_1.3.11+96_setup.exe",
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_windows_1.3.11%2B96_setup.exe",
+        "head200": true,
+        "size": 35586384,
+        "platform": "windows",
+        "id": 957706506,
+        "sha256": "f7f2f00ed372c5257ede9f4c4ee839cd4e07a29a3084ff7482bc7f96df126382"
+      },
+      {
+        "name": "Kelivo_macos_1.3.11+96.dmg",
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_macos_1.3.11%2B96.dmg",
+        "head200": true,
+        "size": 91335163,
+        "platform": "macos",
+        "id": 957688221,
+        "sha256": "5dd922ee27785d48ce2df748aa9479f9c57cbfa96743cb99da8a7872f706259f"
+      }
+    ],
+    "repo": "Chevey339/kelivo",
+    "source": "https://github.com/Chevey339/kelivo/releases/tag/v1.3.11"
+  },
+  {
+    "name": "v2.7.0",
+    "date": "2026-12-29T08:51:22Z",
+    "tag": "v2.7.0",
+    "api": "https://api.github.com/repos/anomalyco/opencode/releases/latest",
+    "assets": [
+      {
+        "name": "opencode-desktop-mac-arm64.dmg",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-mac-arm64.dmg",
+        "head200": true,
+        "size": 181792398,
+        "platform": "macos",
+        "id": 963935614,
+        "sha256": "13206f01848cc72b965d19f7ff93077053b34da128ca3336637c99cdcbf37ab1"
+      },
+      {
+        "name": "opencode-desktop-linux-arm64.AppImage",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-arm64.AppImage",
+        "head200": true,
+        "size": 194619912,
+        "platform": "linux",
+        "id": 963934635,
+        "sha256": "8aeec39061d7457595aff2811f65bc537109748bf6b3c2e570646430a5f8e278"
+      },
+      {
+        "name": "opencode-desktop-win-arm64.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-win-arm64.exe",
+        "head200": true,
+        "size": 160432520,
+        "platform": "windows",
+        "id": 963936030,
+        "sha256": "d092d34987e84147f1fa92f7776210152a9a08a94281460d776398314937d422"
+      },
+      {
+        "name": "opencode-desktop-mac-x64.dmg",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-mac-x64.dmg",
+        "head200": true,
+        "size": 189055947,
+        "platform": "macos",
+        "id": 963935705,
+        "sha256": "9918b1e59f8ecbe65948eeff0ae137476213b443b716a531baa19f88e6008126"
+      },
+      {
+        "name": "opencode-desktop-linux-x86_64.AppImage",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-x86_64.AppImage",
+        "head200": true,
+        "size": 201902584,
+        "platform": "linux",
+        "id": 963935255,
+        "sha256": "bf80fa62dc8aef90b86a9a189191d04966c336b876e3bb938e2b1df5b335f96f"
+      },
+      {
+        "name": "opencode-desktop-win-x64.exe",
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-win-x64.exe",
+        "head200": true,
+        "size": 170144136,
+        "platform": "windows",
+        "id": 963936426,
+        "sha256": "ba880e36b44b92181ad9f9fcc6a0d6e0899c2f28fe4d5dcaad211f692cee22a6"
+      }
+    ],
+    "repo": "anomalyco/opencode",
+    "source": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0"
+  },
+  {
+    "name": "CC Switch v4.0.65",
+    "date": "2026-12-29T00:47:15Z",
+    "tag": "v4.0.65",
+    "api": "https://api.github.com/repos/farion1231/cc-switch/releases/latest",
+    "assets": [
+      {
+        "name": "CC-Switch-v4.0.65-Linux-x86_64.AppImage",
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.AppImage",
+        "head200": true,
+        "size": 104458744,
+        "platform": "linux",
+        "id": 961840378,
+        "sha256": "8cefd5abb3753d4c8b8b16ed620ab7448b28161ee2478cecda6489fa87b7d388"
+      },
+      {
+        "name": "CC-Switch-v4.0.65-macOS.dmg",
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.dmg",
+        "head200": true,
+        "size": 52801039,
+        "platform": "macos",
+        "id": 961840554,
+        "sha256": "417b9eb6db991388e34518d0eb56e8ddc05d3319aab8b964c6c870e3fa1eafa5"
+      },
+      {
+        "name": "CC-Switch-v4.0.65-Windows-arm64.msi",
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows-arm64.msi",
+        "head200": true,
+        "size": 20774912,
+        "platform": "windows",
+        "id": 961840548,
+        "sha256": "438d4e9fd9a8cf75a510f39088fe86355e35aad372e22347d4d009365fdb089b"
+      },
+      {
+        "name": "CC-Switch-v4.0.65-Windows.msi",
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows.msi",
+        "head200": true,
+        "size": 21446656,
+        "platform": "windows",
+        "id": 961840552,
+        "sha256": "0e80539a356f379b5d41bb377df19e04b440a5497c3936594fbece031dff3efa"
+      },
+      {
+        "name": "CC-Switch-v4.0.65-Linux-arm64.AppImage",
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.AppImage",
+        "head200": true,
+        "size": 104688136,
+        "platform": "linux",
+        "id": 961840381,
+        "sha256": "e7e4ac562d536d11317531d7f507d43b57439d991d0d787d372dd14e155a5dee"
+      }
+    ],
+    "repo": "farion1231/cc-switch",
+    "source": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.65"
+  },
+  {
+    "name": "v1.0.238",
+    "date": "2026-10-07T06:43:54Z",
+    "tag": "v1.0.238",
+    "api": "https://api.github.com/repos/Eugeny/tabby/releases/latest",
+    "assets": [
+      {
+        "name": "tabby-1.0.238-macos-arm64.dmg",
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-arm64.dmg",
+        "head200": true,
+        "size": 162632008,
+        "platform": "macos",
+        "id": 616907422,
+        "sha256": "d61a7d1071b69ebb8296f7e62d5a224aac2b65ad8b1572c3c038dec877a35382"
+      },
+      {
+        "name": "tabby-1.0.238-linux-x64.AppImage",
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-x64.AppImage",
+        "head200": true,
+        "size": 168153321,
+        "platform": "linux",
+        "id": 616767898,
+        "sha256": "79efb773fef45f97cd3be200a70cb9dc690fcef8d6faa2dbc29679aa8f687d85"
+      },
+      {
+        "name": "tabby-1.0.238-setup-arm64.exe",
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-arm64.exe",
+        "head200": true,
+        "size": 150590024,
+        "platform": "windows",
+        "id": 616618111,
+        "sha256": "12da48a8b7dca68ff7910f6d12d986e80d06f642f43693854da18e04e764f09f"
+      },
+      {
+        "name": "tabby-1.0.238-setup-x64.exe",
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-x64.exe",
+        "head200": true,
+        "size": 169744184,
+        "platform": "windows",
+        "id": 616627125,
+        "sha256": "55d15ddd2ed4307d13359a5f9f79ea0728cead4c5c723d4a5029715ccfb7886b"
+      },
+      {
+        "name": "tabby-1.0.238-linux-arm64.AppImage",
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-arm64.AppImage",
+        "head200": true,
+        "size": 169287060,
+        "platform": "linux",
+        "id": 616767066,
+        "sha256": "3d8ead2292efef68514432493817f11be0aa1efeb68d81134ba6d2e7e4bc80ef"
+      },
+      {
+        "name": "tabby-1.0.238-macos-x86_64.dmg",
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-x86_64.dmg",
+        "head200": true,
+        "size": 168689034,
+        "platform": "macos",
+        "id": 616906157,
+        "sha256": "ca0cd2e7e57cf76b6b534279ee30c98bd95aab1191f6bcd85b8b9e6f83f1b7df"
+      }
+    ],
+    "repo": "Eugeny/tabby",
+    "source": "https://github.com/Eugeny/tabby/releases/tag/v1.0.238"
+  },
+  {
+    "name": "v0.17.2",
+    "date": "2026-12-29T13:34:09Z",
+    "tag": "v0.17.2",
+    "api": "https://api.github.com/repos/moeru-ai/airi/releases/latest",
+    "assets": [
+      {
+        "name": "AIRI-0.17.2-darwin-arm64.dmg",
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-darwin-arm64.dmg",
+        "head200": true,
+        "size": 591708122,
+        "platform": "macos",
+        "id": 965389939,
+        "sha256": "7140740bdfca243a1001bb1529ad2cf263b62ea25276bf1e50f6eab5550511d4"
+      },
+      {
+        "name": "AIRI-0.17.2-android.apk",
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-android.apk",
+        "head200": true,
+        "size": 221051931,
+        "platform": "android",
+        "id": 965330701,
+        "sha256": "ddddec9e3dc2b33239dac75c3fc0537540f162d7db9cfeeb83b6c29755f7d6eb"
+      },
+      {
+        "name": "AIRI-0.17.2-linux-arm64.AppImage",
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-linux-arm64.AppImage",
+        "head200": true,
+        "size": 591120970,
+        "platform": "linux",
+        "id": 965487582,
+        "sha256": "07b65d855e8a33400bd9869a65f712d7df6200bb78550395e43478450fa80cda"
+      },
+      {
+        "name": "AIRI-0.17.2-linux-x86_64.AppImage",
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-linux-x86_64.AppImage",
+        "head200": true,
+        "size": 594146981,
+        "platform": "linux",
+        "id": 965492346,
+        "sha256": "f0904866aa8834ba15077e5a1424b876ad5599a2c87a833f255de54ec4794a63"
+      },
+      {
+        "name": "AIRI-0.17.2-darwin-x64.dmg",
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-darwin-x64.dmg",
+        "head200": true,
+        "size": 620434686,
+        "platform": "macos",
+        "id": 965456119,
+        "sha256": "ddd8b7873d261094fb81e9f8c75c81fee0d99ebcc3349dc3188dde9d81de3271"
+      },
+      {
+        "name": "AIRI-0.17.2-windows-x64-setup.exe",
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-windows-x64-setup.exe",
+        "head200": true,
+        "size": 504280090,
+        "platform": "windows",
+        "id": 965359138,
+        "sha256": "9d3a37930c5cc3fe9f63d6e1eb64936f3c96a4baa2ed4cd869c1d6e7b6295148"
+      }
+    ],
+    "repo": "moeru-ai/airi",
+    "source": "https://github.com/moeru-ai/airi/releases/tag/v0.17.2"
+  },
+  {
+    "name": "å…¨é¢å‡çº§ï¼ŒV2.0 å‘å¸ƒå•¦ï¼",
+    "date": "2025-02-20T15:16:37Z",
+    "tag": "2.0.0",
+    "api": "https://api.github.com/repos/mylxsw/aidea/releases/latest",
+    "assets": [
+      {
+        "name": "aidea-2.0.0-1-win.zip",
+        "url": "https://github.com/mylxsw/aidea/releases/download/2.0.0/aidea-2.0.0-1-win.zip",
+        "head200": true,
+        "size": 46208960,
+        "platform": "windows",
+        "id": 231330951,
+        "sha256": ""
+      },
+      {
+        "name": "aidea-2.0.0-1-android.apk",
+        "url": "https://github.com/mylxsw/aidea/releases/download/2.0.0/aidea-2.0.0-1-android.apk",
+        "head200": true,
+        "size": 171460992,
+        "platform": "android",
+        "id": 231326609,
+        "sha256": ""
+      },
+      {
+        "name": "aidea-2.0.0-1-macos.dmg",
+        "url": "https://github.com/mylxsw/aidea/releases/download/2.0.0/aidea-2.0.0-1-macos.dmg",
+        "head200": true,
+        "size": 191773232,
+        "platform": "macos",
+        "id": 231328332,
+        "sha256": ""
+      }
+    ],
+    "repo": "mylxsw/aidea",
+    "source": "https://github.com/mylxsw/aidea/releases/tag/2.0.0"
+  },
+  {
+    "name": "OpenHuman v0.64.15",
+    "date": "2026-10-09T05:08:30Z",
+    "tag": "v0.64.15",
+    "api": "https://api.github.com/repos/tinyhumansai/openhuman/releases/latest",
+    "assets": [
+      {
+        "name": "OpenHuman_0.64.15_aarch64.dmg",
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_aarch64.dmg",
+        "head200": true,
+        "size": 95435642,
+        "platform": "macos",
+        "id": 623938881,
+        "sha256": "00b175f6280046ed04fea925bd2d7454db4eebcc9fbe79553d81eb0ac46110b9"
+      },
+      {
+        "name": "OpenHuman_0.64.15_x64.dmg",
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x64.dmg",
+        "head200": true,
+        "size": 104235224,
+        "platform": "macos",
+        "id": 623937225,
+        "sha256": "5454dc58e610f73a8cc62f2c5e3c91a63cf2bd648fa2f473e6671ea29822e2d0"
+      },
+      {
+        "name": "OpenHuman_0.64.15_x64_en-US.msi",
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x64_en-US.msi",
+        "head200": true,
+        "size": 162436058,
+        "platform": "windows",
+        "id": 623948944,
+        "sha256": "d3add5f3ca48b62b7ca93bb53b7990d35e3d40673e42c9a951915f459993fdd9"
+      },
+      {
+        "name": "OpenHuman_0.64.15_aarch64.AppImage",
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_aarch64.AppImage",
+        "head200": true,
+        "size": 196246024,
+        "platform": "linux",
+        "id": 623904247,
+        "sha256": "14564459534f24397d513525b81af93eb8fdbbab9e8f280d882738745fb88fa1"
+      },
+      {
+        "name": "OpenHuman_0.64.15_amd64.AppImage",
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_amd64.AppImage",
+        "head200": true,
+        "size": 205257208,
+        "platform": "linux",
+        "id": 623917797,
+        "sha256": "2ca83b32e6bf15961dc44fafcb2cf8f9cdd6abeb8b27b6539dd028219becfe62"
+      }
+    ],
+    "repo": "tinyhumansai/openhuman",
+    "source": "https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15"
   }
 ]

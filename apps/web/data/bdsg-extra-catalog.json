@@ -4131,5 +4131,427 @@
     },
     "icon": "/publisher-icons/devtoys-app-devtoys.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "t8y2",
+    "name": "dbx",
+    "fullName": "t8y2/dbx",
+    "description": "Cross-platform database management client with optional web deployment. Official stable desktop packages (not beta, plugin or server variants).",
+    "stars": 34664,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "database",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/t8y2/dbx",
+    "url": "https://github.com/t8y2/dbx",
+    "pushedAt": "",
+    "version": "0.6.86",
+    "downloads": {
+      "macos": {
+        "size": 54932327,
+        "name": "DBX_0.6.86_x64.dmg",
+        "file": true,
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64.dmg"
+      },
+      "linux": {
+        "size": 128047608,
+        "name": "DBX_0.6.86_amd64.AppImage",
+        "file": true,
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_amd64.AppImage"
+      },
+      "windows": {
+        "size": 48869376,
+        "name": "DBX_0.6.86_x64_en-US.msi",
+        "file": true,
+        "url": "https://github.com/t8y2/dbx/releases/download/v0.6.86/DBX_0.6.86_x64_en-US.msi"
+      }
+    },
+    "icon": "/publisher-icons/t8y2-dbx.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "flameshot-org",
+    "name": "flameshot",
+    "fullName": "flameshot-org/flameshot",
+    "description": "Desktop screenshot capture and annotation application. Publisher files for Windows, macOS and Linux.",
+    "stars": 32027,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "screen-capture",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://github.com/flameshot-org/flameshot",
+    "url": "https://github.com/flameshot-org/flameshot",
+    "pushedAt": "",
+    "version": "15.0.0",
+    "downloads": {
+      "macos": {
+        "size": 43497495,
+        "name": "Flameshot-15.0.0-macos-intel.dmg",
+        "file": true,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-intel.dmg"
+      },
+      "linux": {
+        "size": 58296824,
+        "name": "Flameshot-15.0.0.x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0.x86_64.AppImage"
+      },
+      "windows": {
+        "size": 19062784,
+        "name": "Flameshot-15.0.0-win64.msi",
+        "file": true,
+        "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi"
+      }
+    },
+    "icon": "/publisher-icons/flameshot-org-flameshot.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "Anxcye",
+    "name": "anx-reader",
+    "fullName": "Anxcye/anx-reader",
+    "description": "Cross-platform reading and e-book library app. Official Android, Windows and macOS packages; unsigned iOS archive excluded.",
+    "stars": 9554,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "reader",
+      "books"
+    ],
+    "avatar": "",
+    "language": "Dart",
+    "homepage": "https://github.com/Anxcye/anx-reader",
+    "url": "https://github.com/Anxcye/anx-reader",
+    "pushedAt": "",
+    "version": "1.14.0",
+    "downloads": {
+      "android": {
+        "size": 54364453,
+        "name": "Anx-Reader-android-1.14.0-universal.apk",
+        "file": true,
+        "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-android-1.14.0-universal.apk"
+      },
+      "macos": {
+        "size": 164653955,
+        "name": "Anx-Reader-macos-1.14.0.dmg",
+        "file": true,
+        "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-macos-1.14.0.dmg"
+      },
+      "windows": {
+        "size": 25440912,
+        "name": "Anx-Reader-windows-1.14.0.exe",
+        "file": true,
+        "url": "https://github.com/Anxcye/anx-reader/releases/download/v1.14.0/Anx-Reader-windows-1.14.0.exe"
+      }
+    },
+    "icon": "/publisher-icons/anxcye-anx-reader.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "Chevey339",
+    "name": "kelivo",
+    "fullName": "Chevey339/kelivo",
+    "description": "Flutter chat client for LLM providers on mobile and desktop. Official Android, macOS, Linux and Windows packages; model setup may be required.",
+    "stars": 5236,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "ai",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "Dart",
+    "homepage": "https://github.com/Chevey339/kelivo",
+    "url": "https://github.com/Chevey339/kelivo",
+    "pushedAt": "",
+    "version": "1.3.11",
+    "downloads": {
+      "android": {
+        "size": 50339108,
+        "name": "Kelivo_android_1.3.11+96_arm64-v8a.apk",
+        "file": true,
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_android_1.3.11%2B96_arm64-v8a.apk"
+      },
+      "macos": {
+        "size": 91335163,
+        "name": "Kelivo_macos_1.3.11+96.dmg",
+        "file": true,
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_macos_1.3.11%2B96.dmg"
+      },
+      "linux": {
+        "size": 128748024,
+        "name": "Kelivo-1.3.11+96-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo-1.3.11%2B96-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 35586384,
+        "name": "Kelivo_windows_1.3.11+96_setup.exe",
+        "file": true,
+        "url": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_windows_1.3.11%2B96_setup.exe"
+      }
+    },
+    "icon": "/publisher-icons/chevey339-kelivo.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "anomalyco",
+    "name": "opencode",
+    "fullName": "anomalyco/opencode",
+    "description": "Desktop application for an open-source coding agent. Official desktop builds for Windows, Linux and macOS; model credentials and permissions are configured by the user.",
+    "stars": 237509,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "ai",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "pushedAt": "",
+    "version": "2.7.0",
+    "downloads": {
+      "macos": {
+        "size": 189055947,
+        "name": "opencode-desktop-mac-x64.dmg",
+        "file": true,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-mac-x64.dmg"
+      },
+      "linux": {
+        "size": 201902584,
+        "name": "opencode-desktop-linux-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 170144136,
+        "name": "opencode-desktop-win-x64.exe",
+        "file": true,
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-win-x64.exe"
+      }
+    },
+    "icon": "/publisher-icons/anomalyco-opencode.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "farion1231",
+    "name": "cc-switch",
+    "fullName": "farion1231/cc-switch",
+    "description": "Desktop configuration assistant for coding agents and model providers. Official Windows, macOS and Linux packages.",
+    "stars": 164993,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "developer-tools",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/farion1231/cc-switch",
+    "url": "https://github.com/farion1231/cc-switch",
+    "pushedAt": "",
+    "version": "4.0.65",
+    "downloads": {
+      "macos": {
+        "size": 52801039,
+        "name": "CC-Switch-v4.0.65-macOS.dmg",
+        "file": true,
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.dmg"
+      },
+      "linux": {
+        "size": 104458744,
+        "name": "CC-Switch-v4.0.65-Linux-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 20774912,
+        "name": "CC-Switch-v4.0.65-Windows-arm64.msi",
+        "file": true,
+        "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows-arm64.msi"
+      }
+    },
+    "icon": "/publisher-icons/farion1231-cc-switch.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "Eugeny",
+    "name": "tabby",
+    "fullName": "Eugeny/tabby",
+    "description": "Desktop terminal application and connection manager. Official Linux, Windows and macOS builds; configure only authorized connections.",
+    "stars": 76010,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "terminal",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "TypeScript",
+    "homepage": "https://github.com/Eugeny/tabby",
+    "url": "https://github.com/Eugeny/tabby",
+    "pushedAt": "",
+    "version": "1.0.238",
+    "downloads": {
+      "macos": {
+        "size": 168689034,
+        "name": "tabby-1.0.238-macos-x86_64.dmg",
+        "file": true,
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-x86_64.dmg"
+      },
+      "linux": {
+        "size": 168153321,
+        "name": "tabby-1.0.238-linux-x64.AppImage",
+        "file": true,
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-x64.AppImage"
+      },
+      "windows": {
+        "size": 169744184,
+        "name": "tabby-1.0.238-setup-x64.exe",
+        "file": true,
+        "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-x64.exe"
+      }
+    },
+    "icon": "/publisher-icons/eugeny-tabby.ico",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "moeru-ai",
+    "name": "airi",
+    "fullName": "moeru-ai/airi",
+    "description": "Self-hostable interactive AI companion application. Official desktop and Android packages; model configuration may be necessary.",
+    "stars": 52700,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "ai",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "TypeScript",
+    "homepage": "https://github.com/moeru-ai/airi",
+    "url": "https://github.com/moeru-ai/airi",
+    "pushedAt": "",
+    "version": "0.17.2",
+    "downloads": {
+      "android": {
+        "size": 221051931,
+        "name": "AIRI-0.17.2-android.apk",
+        "file": true,
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-android.apk"
+      },
+      "macos": {
+        "size": 620434686,
+        "name": "AIRI-0.17.2-darwin-x64.dmg",
+        "file": true,
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-darwin-x64.dmg"
+      },
+      "linux": {
+        "size": 594146981,
+        "name": "AIRI-0.17.2-linux-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-linux-x86_64.AppImage"
+      },
+      "windows": {
+        "size": 504280090,
+        "name": "AIRI-0.17.2-windows-x64-setup.exe",
+        "file": true,
+        "url": "https://github.com/moeru-ai/airi/releases/download/v0.17.2/AIRI-0.17.2-windows-x64-setup.exe"
+      }
+    },
+    "icon": "/publisher-icons/moeru-ai-airi.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "mylxsw",
+    "name": "aidea",
+    "fullName": "mylxsw/aidea",
+    "description": "Flutter application for interacting with multiple AI models. Official Android, macOS and Windows packages; provider requirements vary.",
+    "stars": 6927,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "ai",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "Dart",
+    "homepage": "https://github.com/mylxsw/aidea",
+    "url": "https://github.com/mylxsw/aidea",
+    "pushedAt": "",
+    "version": "2.0.0",
+    "downloads": {
+      "android": {
+        "size": 171460992,
+        "name": "aidea-2.0.0-1-android.apk",
+        "file": true,
+        "url": "https://github.com/mylxsw/aidea/releases/download/2.0.0/aidea-2.0.0-1-android.apk"
+      },
+      "macos": {
+        "size": 191773232,
+        "name": "aidea-2.0.0-1-macos.dmg",
+        "file": true,
+        "url": "https://github.com/mylxsw/aidea/releases/download/2.0.0/aidea-2.0.0-1-macos.dmg"
+      },
+      "windows": {
+        "size": 46208960,
+        "name": "aidea-2.0.0-1-win.zip",
+        "file": true,
+        "url": "https://github.com/mylxsw/aidea/releases/download/2.0.0/aidea-2.0.0-1-win.zip"
+      }
+    },
+    "icon": "/publisher-icons/mylxsw-aidea.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "tinyhumansai",
+    "name": "openhuman",
+    "fullName": "tinyhumansai/openhuman",
+    "description": "Native AI agent workspace and harness. Official desktop packages offer Windows, Linux and macOS builds; no claims of verified performance or external model availability.",
+    "stars": 43381,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "ai",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/tinyhumansai/openhuman",
+    "url": "https://github.com/tinyhumansai/openhuman",
+    "pushedAt": "",
+    "version": "0.64.15",
+    "downloads": {
+      "macos": {
+        "size": 104235224,
+        "name": "OpenHuman_0.64.15_x64.dmg",
+        "file": true,
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x64.dmg"
+      },
+      "linux": {
+        "size": 205257208,
+        "name": "OpenHuman_0.64.15_amd64.AppImage",
+        "file": true,
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_amd64.AppImage"
+      },
+      "windows": {
+        "size": 162436058,
+        "name": "OpenHuman_0.64.15_x64_en-US.msi",
+        "file": true,
+        "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x64_en-US.msi"
+      }
+    },
+    "icon": "/publisher-icons/tinyhumansai-openhuman.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

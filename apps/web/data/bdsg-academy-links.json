@@ -928,5 +928,60 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0766-devtoys-app-devtoys",
     "title": "DevToys: Khám phá công cụ biến đổi dữ liệu dành cho developer",
     "state": "forthcoming"
+  },
+  "t8y2/dbx": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0123-t8y2-dbx",
+    "title": "DBX: Khám phá giao diện client cơ sở dữ liệu",
+    "state": "forthcoming"
+  },
+  "flameshot-org/flameshot": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0778-flameshot-org-flameshot",
+    "title": "Flameshot: Khám phá chụp màn hình và ghi chú hình ảnh",
+    "state": "forthcoming"
+  },
+  "clickhouse/clickhouse": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1385-clickhouse-clickhouse",
+    "title": "ClickHouse: Cơ sở dữ liệu phân tích thời gian thực",
+    "state": "forthcoming"
+  },
+  "anxcye/anx-reader": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0189-anxcye-anx-reader",
+    "title": "Anx Reader: Khám phá giao diện đọc sách điện tử đa định dạng",
+    "state": "forthcoming"
+  },
+  "chevey339/kelivo": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0198-chevey339-kelivo",
+    "title": "Kelivo: Khám phá client hội thoại Flutter",
+    "state": "forthcoming"
+  },
+  "anomalyco/opencode": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0207-anomalyco-opencode",
+    "title": "OpenCode: Khám phá tác tử lập trình nguồn mở",
+    "state": "forthcoming"
+  },
+  "farion1231/cc-switch": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0225-farion1231-cc-switch",
+    "title": "CC Switch: Khám phá giao diện cấu hình công cụ coding AI",
+    "state": "forthcoming"
+  },
+  "eugeny/tabby": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0351-eugeny-tabby",
+    "title": "Tabby: Tổ chức terminal hiện đại",
+    "state": "forthcoming"
+  },
+  "moeru-ai/airi": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0477-moeru-ai-airi",
+    "title": "AIRI: Khám phá mô hình trợ lý hội thoại tự lưu trữ",
+    "state": "forthcoming"
+  },
+  "mylxsw/aidea": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0194-mylxsw-aidea",
+    "title": "Aidea: Khám phá giao diện Flutter tích hợp AI",
+    "state": "forthcoming"
+  },
+  "tinyhumansai/openhuman": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0578-tinyhumansai-openhuman",
+    "title": "OpenHuman: Khám phá kiến trúc harness agent",
+    "state": "forthcoming"
   }
 }
