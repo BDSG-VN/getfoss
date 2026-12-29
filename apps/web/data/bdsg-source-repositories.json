@@ -601,7 +601,7 @@
     "description": "The ultimate Vim configuration (vimrc)",
     "license": "MIT",
     "commit": "46294d589d15d2e7308cf76c58f2df49bbec31e8",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/vimrc",
     "source_url": "https://github.com/amix/vimrc",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0785-amix-vimrc",
     "academy_upcoming": true,
@@ -609,7 +609,7 @@
     "source_commit": "46294d589d15d2e7308cf76c58f2df49bbec31e8",
     "source_license_url": "https://github.com/amix/vimrc/blob/46294d589d15d2e7308cf76c58f2df49bbec31e8/LICENSE",
     "source_readme_url": "https://github.com/amix/vimrc/blob/46294d589d15d2e7308cf76c58f2df49bbec31e8/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "andeya/faygo",
@@ -1132,7 +1132,7 @@
     "description": "Promise based HTTP client for the browser and node.js",
     "license": "MIT",
     "commit": "e9c14fc86c19d0ae803f6b4f0cb318e6c94b1787",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/axios",
     "source_url": "https://github.com/axios/axios",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0262-axios-axios",
     "academy_upcoming": true,
@@ -1140,7 +1140,7 @@
     "source_commit": "e9c14fc86c19d0ae803f6b4f0cb318e6c94b1787",
     "source_license_url": "https://github.com/axios/axios/blob/e9c14fc86c19d0ae803f6b4f0cb318e6c94b1787/LICENSE",
     "source_readme_url": "https://github.com/axios/axios/blob/e9c14fc86c19d0ae803f6b4f0cb318e6c94b1787/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "ayghri/i-have-adhd",
@@ -1708,7 +1708,7 @@
     "description": "A simple yet powerful tree component for Angular (>=2)",
     "license": "MIT",
     "commit": "19b58abe33dcbddbcba80c80ed26babfb7d43a16",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/angular-tree-component",
     "source_url": "https://github.com/CirclonGroup/angular-tree-component",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1270-circlongroup-angular-tree-component",
     "academy_upcoming": true,
@@ -1716,7 +1716,7 @@
     "source_commit": "19b58abe33dcbddbcba80c80ed26babfb7d43a16",
     "source_license_url": "https://github.com/CirclonGroup/angular-tree-component/blob/19b58abe33dcbddbcba80c80ed26babfb7d43a16/LICENSE",
     "source_readme_url": "https://github.com/CirclonGroup/angular-tree-component/blob/19b58abe33dcbddbcba80c80ed26babfb7d43a16/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "citusdata/citus",
@@ -1891,7 +1891,7 @@
     "description": "Free Bootstrap Admin & Dashboard Template Built for AI-Assisted Development",
     "license": "MIT",
     "commit": "2896b74f6ce9546c506ae168847b807a17783f73",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/coreui-free-bootstrap-admin-template",
     "source_url": "https://github.com/coreui/coreui-free-bootstrap-admin-template",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0182-coreui-coreui-free-bootstrap-admin-template",
     "academy_upcoming": true,
@@ -1899,7 +1899,7 @@
     "source_commit": "2896b74f6ce9546c506ae168847b807a17783f73",
     "source_license_url": "https://github.com/coreui/coreui-free-bootstrap-admin-template/blob/2896b74f6ce9546c506ae168847b807a17783f73/LICENSE",
     "source_readme_url": "https://github.com/coreui/coreui-free-bootstrap-admin-template/blob/2896b74f6ce9546c506ae168847b807a17783f73/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "coreyhaines31/marketingskills",
@@ -2221,7 +2221,7 @@
     "description": "VexCL is a C++ vector expression template library for OpenCL/CUDA/OpenMP",
     "license": "MIT",
     "commit": "db0bc97567e1be98517ba4b988131e5e4971ac56",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/vexcl",
     "source_url": "https://github.com/ddemidov/vexcl",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1037-ddemidov-vexcl",
     "academy_upcoming": true,
@@ -2229,7 +2229,7 @@
     "source_commit": "db0bc97567e1be98517ba4b988131e5e4971ac56",
     "source_license_url": "https://github.com/ddemidov/vexcl/blob/db0bc97567e1be98517ba4b988131e5e4971ac56/LICENSE.md",
     "source_readme_url": "https://github.com/ddemidov/vexcl/blob/db0bc97567e1be98517ba4b988131e5e4971ac56/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "de-vri-es/assert2-rs",
@@ -2728,7 +2728,7 @@
     "description": "A JavaScript library like PyTorch, with GPU acceleration.",
     "license": "MIT",
     "commit": "99c113958d2a63629173c69b99de5637f4de5ad0",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/js-pytorch",
     "source_url": "https://github.com/eduardoleao052/js-pytorch",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1266-eduardoleao052-js-pytorch",
     "academy_upcoming": true,
@@ -2736,7 +2736,7 @@
     "source_commit": "99c113958d2a63629173c69b99de5637f4de5ad0",
     "source_license_url": "https://github.com/eduardoleao052/js-pytorch/blob/99c113958d2a63629173c69b99de5637f4de5ad0/LICENSE",
     "source_readme_url": "https://github.com/eduardoleao052/js-pytorch/blob/99c113958d2a63629173c69b99de5637f4de5ad0/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "electric-sql/pglite",
@@ -3610,7 +3610,7 @@
     "description": "💫 Toolkit to help you get started with SDD or any other process!",
     "license": "MIT",
     "commit": "571736d35db0f0611f2faf90bc0703f2eb632670",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/spec-kit",
     "source_url": "https://github.com/github/spec-kit",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0227-github-spec-kit",
     "academy_upcoming": true,
@@ -3618,7 +3618,7 @@
     "source_commit": "571736d35db0f0611f2faf90bc0703f2eb632670",
     "source_license_url": "https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/LICENSE",
     "source_readme_url": "https://github.com/github/spec-kit/blob/571736d35db0f0611f2faf90bc0703f2eb632670/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "gitleaks/gitleaks",
@@ -4510,7 +4510,7 @@
     "description": "A cross-platform GUI library for Rust, inspired by Elm",
     "license": "MIT",
     "commit": "1778a675d3183f40c2e7cc2ab3234fe03cdba734",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/iced",
     "source_url": "https://github.com/iced-rs/iced",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0767-iced-rs-iced",
     "academy_upcoming": true,
@@ -4518,7 +4518,7 @@
     "source_commit": "1778a675d3183f40c2e7cc2ab3234fe03cdba734",
     "source_license_url": "https://github.com/iced-rs/iced/blob/1778a675d3183f40c2e7cc2ab3234fe03cdba734/LICENSE",
     "source_readme_url": "https://github.com/iced-rs/iced/blob/1778a675d3183f40c2e7cc2ab3234fe03cdba734/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "iddm/thread-priority",
@@ -4885,7 +4885,7 @@
     "description": "The lazier way to manage everything docker",
     "license": "MIT",
     "commit": "596fd59df6b088bb1e38c5bb08cd4fbf28b3ebfb",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/lazydocker",
     "source_url": "https://github.com/jesseduffield/lazydocker",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0469-jesseduffield-lazydocker",
     "academy_upcoming": true,
@@ -4893,7 +4893,7 @@
     "source_commit": "596fd59df6b088bb1e38c5bb08cd4fbf28b3ebfb",
     "source_license_url": "https://github.com/jesseduffield/lazydocker/blob/596fd59df6b088bb1e38c5bb08cd4fbf28b3ebfb/LICENSE",
     "source_readme_url": "https://github.com/jesseduffield/lazydocker/blob/596fd59df6b088bb1e38c5bb08cd4fbf28b3ebfb/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "jesseduffield/lazygit",
@@ -5029,7 +5029,7 @@
     "description": "The 3D renderer for PixiJS. Seamless integration with 2D applications.",
     "license": "MIT",
     "commit": "8e74488061e13b8487db3d38374b9acc9e3d5634",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/pixi3d",
     "source_url": "https://github.com/jnsmalm/pixi3d",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1279-jnsmalm-pixi3d",
     "academy_upcoming": true,
@@ -5037,7 +5037,7 @@
     "source_commit": "8e74488061e13b8487db3d38374b9acc9e3d5634",
     "source_license_url": "https://github.com/jnsmalm/pixi3d/blob/8e74488061e13b8487db3d38374b9acc9e3d5634/LICENSE",
     "source_readme_url": "https://github.com/jnsmalm/pixi3d/blob/8e74488061e13b8487db3d38374b9acc9e3d5634/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "joblib/joblib",
@@ -5329,7 +5329,7 @@
     "description": "Everything you need to know to get the job.",
     "license": "MIT",
     "commit": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/interviews",
     "source_url": "https://github.com/kdn251/interviews",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0397-kdn251-interviews",
     "academy_upcoming": true,
@@ -5337,7 +5337,7 @@
     "source_commit": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
     "source_license_url": "https://github.com/kdn251/interviews/blob/03fdcb2703ce72dc0606748733d0c13f09d41d21/LICENSE",
     "source_readme_url": "https://github.com/kdn251/interviews/blob/03fdcb2703ce72dc0606748733d0c13f09d41d21/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "keats/tera",
@@ -6835,7 +6835,7 @@
     "description": "🌈  React Rainbow Components. Build your web application in a snap.",
     "license": "MIT",
     "commit": "5f28bc7197dc91ce67c66a215be9f964d4c4359a",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/react-rainbow",
     "source_url": "https://github.com/nexxtway/react-rainbow",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1258-nexxtway-react-rainbow",
     "academy_upcoming": true,
@@ -6843,7 +6843,7 @@
     "source_commit": "5f28bc7197dc91ce67c66a215be9f964d4c4359a",
     "source_license_url": "https://github.com/nexxtway/react-rainbow/blob/5f28bc7197dc91ce67c66a215be9f964d4c4359a/LICENSE",
     "source_readme_url": "https://github.com/nexxtway/react-rainbow/blob/5f28bc7197dc91ce67c66a215be9f964d4c4359a/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "niko1221/strata",
@@ -7468,7 +7468,7 @@
     "description": "Owl - OCaml Scientific Computing @ https://ocaml.xyz",
     "license": "MIT",
     "commit": "436f964b7b9f92af5135a229857fa63c77501132",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/owl",
     "source_url": "https://github.com/owlbarn/owl",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1024-owlbarn-owl",
     "academy_upcoming": true,
@@ -7476,7 +7476,7 @@
     "source_commit": "436f964b7b9f92af5135a229857fa63c77501132",
     "source_license_url": "https://github.com/owlbarn/owl/blob/436f964b7b9f92af5135a229857fa63c77501132/LICENSE.md",
     "source_readme_url": "https://github.com/owlbarn/owl/blob/436f964b7b9f92af5135a229857fa63c77501132/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "palfrey/serial_test",
@@ -8944,7 +8944,7 @@
     "description": "Asynchronous image downloader with cache support as a UIImageView category",
     "license": "MIT",
     "commit": "c3ad5e1a9bf55c9b76d4c362430b5fcded96c502",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/SDWebImage",
     "source_url": "https://github.com/SDWebImage/SDWebImage",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0908-sdwebimage-sdwebimage",
     "academy_upcoming": true,
@@ -8952,7 +8952,7 @@
     "source_commit": "c3ad5e1a9bf55c9b76d4c362430b5fcded96c502",
     "source_license_url": "https://github.com/SDWebImage/SDWebImage/blob/c3ad5e1a9bf55c9b76d4c362430b5fcded96c502/LICENSE",
     "source_readme_url": "https://github.com/SDWebImage/SDWebImage/blob/c3ad5e1a9bf55c9b76d4c362430b5fcded96c502/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "seed-rs/seed",
@@ -10447,7 +10447,7 @@
     "description": "Pymunk is a easy-to-use pythonic 2d physics library that can be used whenever  you need 2d rigid body physics from Python",
     "license": "MIT",
     "commit": "7523bca2ac469cb5659add449220fd1373cbf0a8",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/pymunk",
     "source_url": "https://github.com/viblo/pymunk",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1099-viblo-pymunk",
     "academy_upcoming": true,
@@ -10455,7 +10455,7 @@
     "source_commit": "7523bca2ac469cb5659add449220fd1373cbf0a8",
     "source_license_url": "https://github.com/viblo/pymunk/blob/7523bca2ac469cb5659add449220fd1373cbf0a8/LICENSE.txt",
     "source_readme_url": "https://github.com/viblo/pymunk/blob/7523bca2ac469cb5659add449220fd1373cbf0a8/README.rst",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "victorqribeiro/radialmenu",
@@ -10909,7 +10909,7 @@
     "description": "A cloud-native Go microservices framework with cli tool for productivity.",
     "license": "MIT",
     "commit": "18d1af950011cd9305d101e056dd8ddbd32b0fa7",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/go-zero",
     "source_url": "https://github.com/zeromicro/go-zero",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0742-zeromicro-go-zero",
     "academy_upcoming": true,
@@ -10917,7 +10917,7 @@
     "source_commit": "18d1af950011cd9305d101e056dd8ddbd32b0fa7",
     "source_license_url": "https://github.com/zeromicro/go-zero/blob/18d1af950011cd9305d101e056dd8ddbd32b0fa7/LICENSE",
     "source_readme_url": "https://github.com/zeromicro/go-zero/blob/18d1af950011cd9305d101e056dd8ddbd32b0fa7/readme.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "zerosteiner/rule-engine",
