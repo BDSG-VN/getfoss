@@ -6,6 +6,8 @@ export const SITE = {
   tagline: "Free and open-source apps for Android, iOS, Windows, macOS, Linux and the web",
   /** e.g. "https://github.com/your-org/getfoss": enables the "open an issue" links */
   repo: "https://github.com/BDSG-VN/getfoss",
+  /** Verified maintained public BDSG source branch; GitHub repo remains for its existing APIs. */
+  developerSourceRepo: "https://developer.bdsg.vn/BDSG/getfoss/src/branch/codex/bdsg-getfoss-native-20locales-20261230",
   /** public contact address */
   email: "",
   updated: "27 December 2026",

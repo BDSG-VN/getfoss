@@ -2342,7 +2342,7 @@
     "source_url": "https://github.com/deskflow/deskflow",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0752-deskflow-deskflow",
     "academy_upcoming": true,
-    "software_url": null,
+    "software_url": "https://bdsg.vn/software/deskflow",
     "source_commit": "df2e604e7853a2d43d125d0e0d0216435cbb54a2",
     "source_license_url": "https://github.com/deskflow/deskflow/blob/df2e604e7853a2d43d125d0e0d0216435cbb54a2/LICENSE",
     "source_readme_url": "https://github.com/deskflow/deskflow/blob/df2e604e7853a2d43d125d0e0d0216435cbb54a2/.github/README.md",
@@ -2914,7 +2914,7 @@
     "description": "An extremely fast bundler for the web",
     "license": "MIT",
     "commit": "f6058f8364fe7ab91ca57a83e02577ed74c9cae4",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/esbuild",
     "source_url": "https://github.com/evanw/esbuild",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0622-evanw-esbuild",
     "academy_upcoming": true,
@@ -2922,7 +2922,7 @@
     "source_commit": "f6058f8364fe7ab91ca57a83e02577ed74c9cae4",
     "source_license_url": "https://github.com/evanw/esbuild/blob/f6058f8364fe7ab91ca57a83e02577ed74c9cae4/LICENSE.md",
     "source_readme_url": "https://github.com/evanw/esbuild/blob/f6058f8364fe7ab91ca57a83e02577ed74c9cae4/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "excalidraw/excalidraw",
@@ -3439,7 +3439,7 @@
     "description": "The fastest open-source data table for web.",
     "license": "MIT",
     "commit": "28ae0aae380ae576d056912af95645ac97a003ea",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/cheetah-grid",
     "source_url": "https://github.com/future-architect/cheetah-grid",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1262-future-architect-cheetah-grid",
     "academy_upcoming": true,
@@ -3447,7 +3447,7 @@
     "source_commit": "28ae0aae380ae576d056912af95645ac97a003ea",
     "source_license_url": "https://github.com/future-architect/cheetah-grid/blob/28ae0aae380ae576d056912af95645ac97a003ea/LICENSE",
     "source_readme_url": "https://github.com/future-architect/cheetah-grid/blob/28ae0aae380ae576d056912af95645ac97a003ea/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "garrytan/gstack",
@@ -4198,7 +4198,7 @@
     "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites.",
     "license": "MIT",
     "commit": "fa6a2f83a4f56b2469869762c14e1a748ce1f041",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/html5-boilerplate",
     "source_url": "https://github.com/h5bp/html5-boilerplate",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0445-h5bp-html5-boilerplate",
     "academy_upcoming": true,
@@ -4206,7 +4206,7 @@
     "source_commit": "fa6a2f83a4f56b2469869762c14e1a748ce1f041",
     "source_license_url": "https://github.com/h5bp/html5-boilerplate/blob/fa6a2f83a4f56b2469869762c14e1a748ce1f041/LICENSE.txt",
     "source_readme_url": "https://github.com/h5bp/html5-boilerplate/blob/fa6a2f83a4f56b2469869762c14e1a748ce1f041/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "halfmoonui/halfmoon",
@@ -5143,7 +5143,7 @@
     "description": "Faster requests on Python 3",
     "license": "MIT",
     "commit": "940323ef8958577d34205080451b4866b9d0923b",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/faster-than-requests",
     "source_url": "https://github.com/juancarlospaco/faster-than-requests",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1098-juancarlospaco-faster-than-requests",
     "academy_upcoming": true,
@@ -5151,7 +5151,7 @@
     "source_commit": "940323ef8958577d34205080451b4866b9d0923b",
     "source_license_url": "https://github.com/juancarlospaco/faster-than-requests/blob/940323ef8958577d34205080451b4866b9d0923b/LICENSE",
     "source_readme_url": "https://github.com/juancarlospaco/faster-than-requests/blob/940323ef8958577d34205080451b4866b9d0923b/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "julialang/julia",
@@ -5356,7 +5356,7 @@
     "description": "CLI tool and python library that converts the output of popular command-line tools, file-types, and common strings to JSON, YAML, or Dictionaries. This allows piping of output to tools like jq and simplifying automation scripts.",
     "license": "MIT",
     "commit": "036c8be0f7eb29d37add5db3963bda4c51c2d3cd",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/jc",
     "source_url": "https://github.com/kellyjonbrazil/jc",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1068-kellyjonbrazil-jc",
     "academy_upcoming": true,
@@ -5364,7 +5364,7 @@
     "source_commit": "036c8be0f7eb29d37add5db3963bda4c51c2d3cd",
     "source_license_url": "https://github.com/kellyjonbrazil/jc/blob/036c8be0f7eb29d37add5db3963bda4c51c2d3cd/LICENSE.md",
     "source_readme_url": "https://github.com/kellyjonbrazil/jc/blob/036c8be0f7eb29d37add5db3963bda4c51c2d3cd/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "kemalcr/kemal",
@@ -5972,7 +5972,7 @@
     "source_url": "https://github.com/matplotlib/matplotlib",
     "academy_url": "https://bdsgacademy.bdsg.vn/home/course/matplotlib-th%E1%BB%B1c-h%C3%A0nh-tr%E1%BB%B1c-quan-h%C3%B3a-v%C3%A0-b%C3%A1o-c%C3%A1o-d%E1%BB%AF-li%E1%BB%87u/108",
     "academy_upcoming": false,
-    "software_url": null,
+    "software_url": "https://bdsg.vn/software/matplotlib",
     "source_commit": "3560e12d924edcb77370d660f51a469c682ec29b",
     "source_license_url": "https://github.com/matplotlib/matplotlib/blob/3560e12d924edcb77370d660f51a469c682ec29b/LICENSE/LICENSE",
     "source_readme_url": "https://github.com/matplotlib/matplotlib/blob/3560e12d924edcb77370d660f51a469c682ec29b/README.md",
@@ -6424,7 +6424,7 @@
     "description": "Parse, validate, manipulate, and display dates in javascript.",
     "license": "MIT",
     "commit": "c2a703a4d84aa57ee2722ff8fb4a8016279fb3c4",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/moment",
     "source_url": "https://github.com/moment/moment",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0521-moment-moment",
     "academy_upcoming": true,
@@ -6432,7 +6432,7 @@
     "source_commit": "c2a703a4d84aa57ee2722ff8fb4a8016279fb3c4",
     "source_license_url": "https://github.com/moment/moment/blob/c2a703a4d84aa57ee2722ff8fb4a8016279fb3c4/LICENSE",
     "source_readme_url": "https://github.com/moment/moment/blob/c2a703a4d84aa57ee2722ff8fb4a8016279fb3c4/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "mongodb/mongo-python-driver",
@@ -7223,7 +7223,7 @@
     "source_url": "https://github.com/open-webui/open-webui",
     "academy_url": "https://bdsgacademy.bdsg.vn/home/course/open-webui-th%E1%BB%B1c-h%C3%A0nh-tr%E1%BB%A3-l%C3%BD-ai-c%E1%BB%A5c-b%E1%BB%99-h%E1%BB%8Fi-%C4%91%C3%A1p-t%C3%A0i-li%E1%BB%87u-v%C3%A0-ki%E1%BB%83m-th%E1%BB%AD-an-to%C3%A0n/84",
     "academy_upcoming": false,
-    "software_url": null,
+    "software_url": "https://bdsg.vn/software/open-webui",
     "source_commit": "8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4",
     "source_license_url": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/LICENSE",
     "source_readme_url": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md",
@@ -7609,7 +7609,7 @@
     "description": "A Python native dynamical system simulation framework in the block diagram paradigm.",
     "license": "MIT",
     "commit": "f04e33b905f716ab4d4d9d8009d82f72ed8f1173",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/pathsim",
     "source_url": "https://github.com/pathsim/pathsim",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1051-pathsim-pathsim",
     "academy_upcoming": true,
@@ -7617,7 +7617,7 @@
     "source_commit": "f04e33b905f716ab4d4d9d8009d82f72ed8f1173",
     "source_license_url": "https://github.com/pathsim/pathsim/blob/f04e33b905f716ab4d4d9d8009d82f72ed8f1173/LICENSE.txt",
     "source_readme_url": "https://github.com/pathsim/pathsim/blob/f04e33b905f716ab4d4d9d8009d82f72ed8f1173/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "pavdmyt/yaspin",
@@ -8146,7 +8146,7 @@
     "description": "OpenAPI Spec Validator is a CLI, pre-commit hook and python package that validates OpenAPI Specs against the OpenAPI 2.0 (aka Swagger), OpenAPI 3.0 and OpenAPI 3.1 specification.",
     "license": "Apache-2.0",
     "commit": "eda7b04d31cf5942d4bdb82fc1e818973d0967ff",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/openapi-spec-validator",
     "source_url": "https://github.com/python-openapi/openapi-spec-validator",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1135-python-openapi-openapi-spec-validator",
     "academy_upcoming": true,
@@ -8154,7 +8154,7 @@
     "source_commit": "eda7b04d31cf5942d4bdb82fc1e818973d0967ff",
     "source_license_url": "https://github.com/python-openapi/openapi-spec-validator/blob/eda7b04d31cf5942d4bdb82fc1e818973d0967ff/LICENSE",
     "source_readme_url": "https://github.com/python-openapi/openapi-spec-validator/blob/eda7b04d31cf5942d4bdb82fc1e818973d0967ff/README.rst",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "python-pillow/pillow",
@@ -8195,7 +8195,7 @@
     "source_url": "https://github.com/pytorch/pytorch",
     "academy_url": "https://bdsgacademy.bdsg.vn/home/course/pytorch-th%E1%BB%B1c-h%C3%A0nh-tensor-hu%E1%BA%A5n-luy%E1%BB%87n-v%C3%A0-ki%E1%BB%83m-th%E1%BB%AD-m%C3%B4-h%C3%ACnh-nh%E1%BB%8F/68",
     "academy_upcoming": false,
-    "software_url": null,
+    "software_url": "https://bdsg.vn/software/pytorch",
     "source_commit": "676ce37b43b870616f429fa51961dc1957d452b0",
     "source_license_url": "https://github.com/pytorch/pytorch/blob/676ce37b43b870616f429fa51961dc1957d452b0/LICENSE",
     "source_readme_url": "https://github.com/pytorch/pytorch/blob/676ce37b43b870616f429fa51961dc1957d452b0/README.md",
@@ -8512,7 +8512,7 @@
     "description": "A small, highly performant JavaScript component for parsing and drawing SMILES strings. Released under the MIT license.",
     "license": "MIT",
     "commit": "bfda73a96b94e39a7aa8fe3308175786e4550015",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/smilesDrawer",
     "source_url": "https://github.com/reymond-group/smilesDrawer",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1293-reymond-group-smilesdrawer",
     "academy_upcoming": true,
@@ -8520,7 +8520,7 @@
     "source_commit": "bfda73a96b94e39a7aa8fe3308175786e4550015",
     "source_license_url": "https://github.com/reymond-group/smilesDrawer/blob/bfda73a96b94e39a7aa8fe3308175786e4550015/LICENSE.md",
     "source_readme_url": "https://github.com/reymond-group/smilesDrawer/blob/bfda73a96b94e39a7aa8fe3308175786e4550015/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "robatron/sudoku.js",
@@ -8846,7 +8846,7 @@
     "source_url": "https://github.com/scikit-image/scikit-image",
     "academy_url": "https://bdsgacademy.bdsg.vn/home/course/scikit-image-th%E1%BB%B1c-h%C3%A0nh-ph%C3%A2n-%C4%91o%E1%BA%A1n-%E1%BA%A3nh-v%C3%A0-ki%E1%BB%83m-th%E1%BB%AD-th%E1%BB%8B-gi%C3%A1c-m%C3%A1y/101",
     "academy_upcoming": false,
-    "software_url": null,
+    "software_url": "https://bdsg.vn/software/scikit-image",
     "source_commit": "52119f7c079d200725812d32f4c8cfe7be1d2d74",
     "source_license_url": "https://github.com/scikit-image/scikit-image/blob/52119f7c079d200725812d32f4c8cfe7be1d2d74/LICENSE.txt",
     "source_readme_url": "https://github.com/scikit-image/scikit-image/blob/52119f7c079d200725812d32f4c8cfe7be1d2d74/README.md",
@@ -9265,7 +9265,7 @@
     "description": "A comprehensive library for machine learning and numerical computing. Apply Machine Learning with Rust leveraging first principles.",
     "license": "Apache-2.0",
     "commit": "b96b1571fe004d19b94c8d0e703ec1f8a013715f",
-    "developer_url": null,
+    "developer_url": "https://developer.bdsg.vn/BDSG/smartcore",
     "source_url": "https://github.com/smartcorelib/smartcore",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1029-smartcorelib-smartcore",
     "academy_upcoming": true,
@@ -9273,7 +9273,7 @@
     "source_commit": "b96b1571fe004d19b94c8d0e703ec1f8a013715f",
     "source_license_url": "https://github.com/smartcorelib/smartcore/blob/b96b1571fe004d19b94c8d0e703ec1f8a013715f/LICENSE",
     "source_readme_url": "https://github.com/smartcorelib/smartcore/blob/b96b1571fe004d19b94c8d0e703ec1f8a013715f/README.md",
-    "developer_sync": "NOT_MIRRORED"
+    "developer_sync": "PUBLIC_VERIFIED"
   },
   {
     "repo_key": "socialpoint-labs/sheetfu",
@@ -10007,7 +10007,7 @@
     "source_url": "https://github.com/torvalds/linux",
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0205-torvalds-linux",
     "academy_upcoming": true,
-    "software_url": null,
+    "software_url": "https://bdsg.vn/software/linux",
     "source_commit": "ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7",
     "source_license_url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/COPYING",
     "source_readme_url": "https://github.com/torvalds/linux/blob/ec4bfec84a86f7dc056c3d44d7bf27e394e2c2d7/README",

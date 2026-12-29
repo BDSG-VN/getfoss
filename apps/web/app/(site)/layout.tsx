@@ -18,7 +18,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <Sidebar />
       <main className="wrap">
 
-        <Header repo={SITE.repo || undefined} />
+        <Header repo={SITE.developerSourceRepo} />
         {children}
         <footer className="site-foot">
           <Link href="/categories">Categories</Link><a href="https://developer.bdsg.vn/">BDSG Developer</a><a href="https://github.com/BDSG-VN/getfoss">Source fork (MIT)</a><Link href="/about">About</Link><Link href="/privacy">Privacy policy</Link><Link href="/terms">Terms</Link>

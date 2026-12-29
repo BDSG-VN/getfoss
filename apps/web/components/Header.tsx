@@ -14,8 +14,6 @@ import { withLocale } from "@/lib/i18n";
 interface Hit { owner: string; name: string; icon: string | null; platform: string | null; stars: number; desc: string; version: string | null }
 
 export function Header({ repo }: { repo?: string }) {
-  const [stars, setStars] = useState<number | null>(null);
-  useEffect(() => { fetch("/api/stars").then((r) => r.json()).then((j) => typeof j.stars === "number" && setStars(j.stars)).catch(() => {}); }, []);
   const router = useRouter();
   const path = useBarePath();
   const locale = useLocale();
@@ -148,10 +146,10 @@ export function Header({ repo }: { repo?: string }) {
       </label>
 
       {repo && (
-        <a className="gh-star" href={repo} target="_blank" rel="noreferrer" aria-label={`Source fork (MIT)${stars != null ? ` (${stars} stars)` : ""}`}>
-          <Icon n="github" size={20} />
-          <span className="t">Source</span>
-          {stars != null && <b><Icon n="star" size={14} />{compact(stars)}</b>}
+        <a className="gh-star" href={repo} target="_blank" rel="noopener noreferrer" aria-label="BDSG Developer" data-bdsg-developer-source-header="true">
+          <img src="/bdsg-symbol.svg" width={20} height={20} alt="" />
+          <span className="t">BDSG Developer</span>
+
         </a>
       )}
     </header>
