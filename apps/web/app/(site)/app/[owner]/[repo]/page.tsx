@@ -1,6 +1,7 @@
+import {AcademyLearn} from "@/components/AcademyLearn";
 import {SourceProjectNotice} from "@/components/SourceProjectNotice";
 import { AdSense } from "@/components/AdSense";
-import { isOfficialVerified } from "@/lib/bdsg-releases";
+import { isOfficialVerified, publisherDistribution, publisherInstallPage } from "@/lib/bdsg-releases";
 import { ApkLink } from "@/components/ApkLink";
 import { GetFossButton } from "@/components/GetFossButton";
 import { SidebarAd } from "@/components/SidebarAd";
@@ -175,7 +176,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
 
             </div>
             <h1><span translate="no">{appTitle(app.name)}</span> <LicenseShield license={app.license} size={24} /></h1>
-            <p className="desc">{app.description || "No description provided."}</p>
+            <p className="desc">{app.description || "No description provided."}</p><AcademyLearn repo={app.fullName} />
             <div className="tags">{app.topics.slice(0, 10).map((t) => <Link key={t} href={`/search?q=${t}`} rel="nofollow" prefetch={false}>{t}</Link>)}</div>
           </article>
 
@@ -241,13 +242,13 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                 )}
               </>
             )}
-            {release && <p style={{fontSize:13,marginTop:12}}>{isOfficialVerified(app.fullName)?"Official GitHub release metadata checked by BDSG, including publisher SHA-256 where provided. Files are not BDSG-signed or malware-scanned.":"Official GitHub file link from the pinned GetFoss catalog, independently unverified by BDSG. Check the publisher and file checksum before installing."}</p>}<a className="btn-2" href={`${app.url}/releases`} target="_blank" rel="noreferrer">Official releases on GitHub</a>
+            {release && <p style={{fontSize:13,marginTop:12}}>{publisherDistribution(app.fullName)?"Official publisher direct files. URLs and sizes checked using HTTP HEAD; checksum and publisher signature not independently verified. Not BDSG-signed or scanned.":isOfficialVerified(app.fullName)?"Official GitHub release metadata checked by BDSG, including publisher SHA-256 where provided. Files are not BDSG-signed or malware-scanned.":"Official GitHub file link from the pinned GetFoss catalog, independently unverified by BDSG. Check the publisher and file checksum before installing."}</p>}<a className="btn-2" href={`${app.url}/releases`} target="_blank" rel="noreferrer">Official releases on GitHub</a>
             {!held && playId && (
               <a className="btn-2" href={playUrl(playId)} target="_blank" rel="noreferrer">
                 <Icon n="android" size={18} />Get it on Google Play
               </a>
             )}
-            {!held && release && <ReleasesModal repo={app.fullName} repoUrl={app.url} />}
+            {publisherInstallPage(app.fullName)&&<a className="btn-2" href={publisherInstallPage(app.fullName)} target="_blank" rel="noopener noreferrer">Official publisher installation page</a>}{publisherDistribution(app.fullName)&&<a className="btn-2" href={publisherDistribution(app.fullName)} target="_blank" rel="noopener noreferrer">Official publisher downloads</a>}{!held && release && <ReleasesModal repo={app.fullName} repoUrl={app.url} />}
             <div className="safe"><Icon n="shield" size={22} /><span>{app.license ? `Open source · license ${app.license}` : "The code is public, but we found no license file. Without one you may not have the right to reuse or share it. Ask the developer first."}</span></div>
           </section>
 

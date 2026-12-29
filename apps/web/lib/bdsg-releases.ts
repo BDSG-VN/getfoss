@@ -1,12 +1,19 @@
+import dist from "@/data/bdsg-publisher-distributions.json";
 import raw from "@/data/bdsg-verified-releases.json";
 import type { App, Asset, Release } from "./github";
 import { platformsFromAssets } from "./platforms";
+const publisher = new Map(dist.map(x=>[x.repo.toLowerCase(),x]));
+const officialPages:Record<string,string>={"mintplex-labs/anything-llm":"https://anythingllm.com/download","appflowy-io/appflowy":"https://appflowy.com/download","nextcloud/server":"https://nextcloud.com/install/","jellyfin/jellyfin":"https://jellyfin.org/downloads/server/"};
+export const publisherDistribution=(repo:string)=>publisher.get(repo.toLowerCase())?.source;
+export const publisherInstallPage=(repo:string)=>officialPages[repo.toLowerCase()];
 const official = new Map(raw.apps.map(x=>[x.repo.toLowerCase(),x]));
 export const isOfficialVerified = (repo:string)=>official.has(repo.toLowerCase());
 function direct(repo:string,tag:string,url:string,name:string,size:number){try{const u=new URL(url);const a=u.pathname.split("/");return u.protocol==="https:"&&u.hostname==="github.com"&&!u.port&&!u.username&&!u.password&&!u.search&&!u.hash&&a.length===7&&`${a[1]}/${a[2]}`.toLowerCase()===repo.toLowerCase()&&a[3]==="releases"&&a[4]==="download"&&decodeURIComponent(a[5])===tag&&decodeURIComponent(a[6])===name&&Number.isSafeInteger(size)&&size>0;}catch{return false;}}
 /** Verified GitHub API response first; otherwise the exact official-host release file in the pinned GetFoss catalog. */
 export function sourceRelease(app:App):Release|null{
  if(!app.license)return null;
+ const pub=publisher.get(app.fullName.toLowerCase());
+ if(pub){const allowed=pub.repo==="kovidgoyal/calibre"?"https://download.calibre-ebook.com/9.21.0/":pub.repo==="syncthing/syncthing"?"https://release.syncthingcdn.net/v2.2.0/":null;const assets:Asset[]=pub.assets.filter(a=>!!allowed&&a.url===allowed+a.name&&/^[a-zA-Z0-9._-]+$/.test(a.name)&&a.head200&&Number.isSafeInteger(a.size)&&a.size>0&&["linux","windows","macos"].includes(a.platform)).map(a=>({name:a.name,url:a.url,size:a.size,downloads:0,platforms:[a.platform as "linux"|"windows"|"macos"]}));return assets.length?{tag:pub.tag,name:pub.tag,body:"",publishedAt:"",assets}:null;}
  const v=official.get(app.fullName.toLowerCase());
  if(v){const assets:Asset[]=v.assets.filter(a=>direct(app.fullName,v.tag,a.url,a.name,a.size)&&/^[a-f0-9]{64}$/.test(a.sha256)).map(a=>({name:a.name,size:a.size,url:a.url,sha256:a.sha256,downloads:0,platforms:platformsFromAssets([a.name])}));return assets.length?{tag:v.tag,name:v.name||v.tag,body:"",publishedAt:v.date,assets}:null;}
  if(!app.version)return null;

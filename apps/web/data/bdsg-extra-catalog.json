@@ -1707,13 +1707,27 @@
       "synchronization"
     ],
     "stars": 92205,
-    "downloads": {},
+    "downloads": {
+      "windows": {
+        "size": 14614412,
+        "file": true,
+        "url": "https://release.syncthingcdn.net/v2.2.0/syncthing-windows-amd64-v2.2.0.zip",
+        "name": "syncthing-windows-amd64-v2.2.0.zip"
+      },
+      "linux": {
+        "size": 14369964,
+        "file": true,
+        "url": "https://release.syncthingcdn.net/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz",
+        "name": "syncthing-linux-amd64-v2.2.0.tar.gz"
+      }
+    },
     "url": "https://github.com/syncthing/syncthing",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Go",
     "name": "syncthing",
     "homepage": "https://syncthing.net/",
-    "owner": "syncthing"
+    "owner": "syncthing",
+    "version": "v2.2.0"
   },
   {
     "avatar": "",
@@ -1879,13 +1893,33 @@
       "python"
     ],
     "stars": 26874,
-    "downloads": {},
+    "downloads": {
+      "macos": {
+        "size": 419078666,
+        "file": true,
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-9.21.0.dmg",
+        "name": "calibre-9.21.0.dmg"
+      },
+      "windows": {
+        "size": 296878080,
+        "file": true,
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-64bit-9.21.0.msi",
+        "name": "calibre-64bit-9.21.0.msi"
+      },
+      "linux": {
+        "size": 249736356,
+        "file": true,
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-9.21.0-x86_64.txz",
+        "name": "calibre-9.21.0-x86_64.txz"
+      }
+    },
     "url": "https://github.com/kovidgoyal/calibre",
-    "sourceOnly": true,
+    "sourceOnly": false,
     "language": "Python",
     "name": "calibre",
     "homepage": "https://calibre-ebook.com",
-    "owner": "kovidgoyal"
+    "owner": "kovidgoyal",
+    "version": "9.21.0"
   },
   {
     "avatar": "",

@@ -1,0 +1,607 @@
+{
+  "dani-garcia/vaultwarden": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0360-dani-garcia-vaultwarden",
+    "title": "Vaultwarden: Nghiên cứu máy chủ tương thích Bitwarden viết bằng Rust",
+    "state": "forthcoming"
+  },
+  "odysseus-dev/odysseus": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0044-odysseus-dev-odysseus",
+    "title": "Odysseus: Không gian làm việc AI tự lưu trữ",
+    "state": "forthcoming"
+  },
+  "traefik/traefik": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0391-traefik-traefik",
+    "title": "Traefik: Khám phá proxy cho ứng dụng cloud-native",
+    "state": "forthcoming"
+  },
+  "openai/whisper": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0038-openai-whisper",
+    "title": "Whisper: Tìm hiểu nhận dạng tiếng nói bằng AI",
+    "state": "forthcoming"
+  },
+  "nextcloud/server": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0660-nextcloud-server",
+    "title": "Nextcloud Server: đồng bộ và chia sẻ tệp",
+    "state": "forthcoming"
+  },
+  "leon-ai/leon": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0160-leon-ai-leon",
+    "title": "Leon: Khám phá trợ lý số cá nhân mã nguồn mở",
+    "state": "forthcoming"
+  },
+  "triliumnext/trilium": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0633-triliumnext-trilium",
+    "title": "Trilium Notes: kiến trúc ghi chú phân cấp",
+    "state": "forthcoming"
+  },
+  "siyuan-note/siyuan": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0520-siyuan-note-siyuan",
+    "title": "SiYuan: xây dựng hệ thống ghi chú cá nhân",
+    "state": "forthcoming"
+  },
+  "mintplex-labs/anything-llm": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0077-mintplex-labs-anything-llm",
+    "title": "AnythingLLM: Tổ chức trợ lý AI ưu tiên chạy cục bộ",
+    "state": "forthcoming"
+  },
+  "makeplane/plane": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0407-makeplane-plane",
+    "title": "Plane: Quản lý dự án, sprint và tài liệu",
+    "state": "forthcoming"
+  },
+  "discourse/discourse": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0515-discourse-discourse",
+    "title": "Discourse: xây dựng diễn đàn cộng đồng",
+    "state": "forthcoming"
+  },
+  "khoj-ai/khoj": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0117-khoj-ai-khoj",
+    "title": "Khoj: Xây dựng không gian tri thức cá nhân với AI",
+    "state": "forthcoming"
+  },
+  "chartdb/chartdb": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0975-chartdb-chartdb",
+    "title": "ChartDB: Trực quan hóa sơ đồ cơ sở dữ liệu",
+    "state": "forthcoming"
+  },
+  "penpot/penpot": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0412-penpot-penpot",
+    "title": "Penpot: Khám phá công cụ thiết kế sản phẩm cộng tác",
+    "state": "forthcoming"
+  },
+  "requarks/wiki": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0828-requarks-wiki",
+    "title": "Wiki.js: Xây dựng kho tri thức dạng wiki",
+    "state": "forthcoming"
+  },
+  "umami-software/umami": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0614-umami-software-umami",
+    "title": "Umami: đo lường web và sản phẩm",
+    "state": "forthcoming"
+  },
+  "louislam/uptime-kuma": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0289-louislam-uptime-kuma",
+    "title": "Uptime Kuma: Giám sát trạng thái dịch vụ tự quản lý",
+    "state": "forthcoming"
+  },
+  "saleor/saleor": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0965-saleor-saleor",
+    "title": "Saleor: API thương mại điện tử headless",
+    "state": "forthcoming"
+  },
+  "usememos/memos": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0400-usememos-memos",
+    "title": "Memos: Tổ chức ghi chú cá nhân tự lưu trữ",
+    "state": "forthcoming"
+  },
+  "tryghost/ghost": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0455-tryghost-ghost",
+    "title": "Ghost: Tổ chức nội dung xuất bản và bản tin số",
+    "state": "forthcoming"
+  },
+  "unslothai/unsloth": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0310-unslothai-unsloth",
+    "title": "Unsloth: Khám phá quy trình chạy và huấn luyện mô hình AI",
+    "state": "forthcoming"
+  },
+  "learningcircuit/local-deep-research": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0187-learningcircuit-local-deep-research",
+    "title": "Local Deep Research: Tìm hiểu quy trình nghiên cứu bằng AI",
+    "state": "forthcoming"
+  },
+  "unclecode/crawl4ai": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0052-unclecode-crawl4ai",
+    "title": "Crawl4AI: Trích xuất nội dung web được phép",
+    "state": "forthcoming"
+  },
+  "zulip/zulip": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0885-zulip-zulip",
+    "title": "Zulip: Trao đổi nhóm theo chủ đề",
+    "state": "forthcoming"
+  },
+  "hcengineering/platform": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0847-hcengineering-platform",
+    "title": "Huly: Tổ chức dự án và công việc nhóm",
+    "state": "forthcoming"
+  },
+  "comfy-org/comfyui": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0025-comfy-org-comfyui",
+    "title": "ComfyUI: Khám phá giao diện đồ thị cho mô hình khuếch tán",
+    "state": "forthcoming"
+  },
+  "kestra-io/kestra": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0138-kestra-io-kestra",
+    "title": "Kestra: Điều phối quy trình dữ liệu và công việc",
+    "state": "forthcoming"
+  },
+  "browser-use/browser-use": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0035-browser-use-browser-use",
+    "title": "browser-use: Tìm hiểu tự động hóa trình duyệt cho tác nhân AI",
+    "state": "forthcoming"
+  },
+  "langflow-ai/langflow": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0024-langflow-ai-langflow",
+    "title": "Langflow: Tổ chức tác nhân và quy trình AI",
+    "state": "forthcoming"
+  },
+  "jitsi/jitsi-meet": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0808-jitsi-jitsi-meet",
+    "title": "Jitsi Meet: kiến trúc họp trực tuyến",
+    "state": "forthcoming"
+  },
+  "home-assistant/core": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0293-home-assistant-core",
+    "title": "Home Assistant: Tìm hiểu tự động hóa nhà thông minh",
+    "state": "forthcoming"
+  },
+  "openhands/openhands": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0045-openhands-openhands",
+    "title": "OpenHands: Tìm hiểu trợ lý phát triển phần mềm bằng AI",
+    "state": "forthcoming"
+  },
+  "reactive-resume/reactive-resume": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0536-reactive-resume-reactive-resume",
+    "title": "Reactive Resume: thiết kế hồ sơ nghề nghiệp",
+    "state": "forthcoming"
+  },
+  "jellyfin/jellyfin": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0427-jellyfin-jellyfin",
+    "title": "Jellyfin: Tìm hiểu máy chủ thư viện đa phương tiện",
+    "state": "forthcoming"
+  },
+  "librechat-ai/librechat": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0104-librechat-ai-librechat",
+    "title": "LibreChat: Không gian hội thoại AI đa mô hình",
+    "state": "forthcoming"
+  },
+  "payloadcms/payload": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0544-payloadcms-payload",
+    "title": "Payload: xây dựng CMS và API TypeScript",
+    "state": "forthcoming"
+  },
+  "gogs/gogs": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0519-gogs-gogs",
+    "title": "Gogs: vận hành máy chủ Git nhẹ",
+    "state": "forthcoming"
+  },
+  "krayin/laravel-crm": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0942-krayin-laravel-crm",
+    "title": "Krayin CRM: Theo dõi khách hàng và cơ hội",
+    "state": "forthcoming"
+  },
+  "plausible/analytics": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0814-plausible-analytics",
+    "title": "Plausible: Phân tích lượt truy cập website",
+    "state": "forthcoming"
+  },
+  "typesense/typesense": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0866-typesense-typesense",
+    "title": "Typesense: Tìm kiếm dữ liệu chịu lỗi gõ",
+    "state": "forthcoming"
+  },
+  "bagisto/bagisto": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0843-bagisto-bagisto",
+    "title": "Bagisto: Kiến trúc cửa hàng Laravel",
+    "state": "forthcoming"
+  },
+  "appwrite/appwrite": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0437-appwrite-appwrite",
+    "title": "Appwrite: Khám phá backend cho ứng dụng và tác nhân",
+    "state": "forthcoming"
+  },
+  "m1k1o/neko": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0989-m1k1o-neko",
+    "title": "n.eko: Kiến trúc trình duyệt ảo tự lưu trữ",
+    "state": "forthcoming"
+  },
+  "adguardteam/adguardhome": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0635-adguardteam-adguardhome",
+    "title": "AdGuard Home: quản lý lọc DNS cho mạng",
+    "state": "forthcoming"
+  },
+  "nexu-io/open-design": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0040-nexu-io-open-design",
+    "title": "Open Design: Khám phá không gian thiết kế cộng tác bằng AI",
+    "state": "forthcoming"
+  },
+  "kovidgoyal/calibre": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0876-kovidgoyal-calibre",
+    "title": "Calibre: Tổ chức thư viện sách điện tử",
+    "state": "forthcoming"
+  },
+  "genymobile/scrcpy": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0226-genymobile-scrcpy",
+    "title": "scrcpy: Hiển thị màn hình Android có kiểm soát",
+    "state": "forthcoming"
+  },
+  "heygen-com/hyperframes": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0039-heygen-com-hyperframes",
+    "title": "HyperFrames: Dựng video từ bố cục HTML",
+    "state": "forthcoming"
+  },
+  "itzcrazykns/vane": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0116-itzcrazykns-vane",
+    "title": "Vane: Tìm hiểu công cụ trả lời bằng AI",
+    "state": "forthcoming"
+  },
+  "rustdesk/rustdesk": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0238-rustdesk-rustdesk",
+    "title": "RustDesk: Kết nối máy tính từ xa có sự đồng ý",
+    "state": "forthcoming"
+  },
+  "caddyserver/caddy": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/caddy-th%E1%BB%B1c-h%C3%A0nh-website-v%C3%A0-reverse-proxy-an-to%C3%A0n/127",
+    "title": "Caddy thực hành: website và reverse proxy an toàn",
+    "state": "learnable"
+  },
+  "hasura/graphql-engine": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0773-hasura-graphql-engine",
+    "title": "Hasura GraphQL Engine: API dữ liệu",
+    "state": "forthcoming"
+  },
+  "apache/superset": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0350-apache-superset",
+    "title": "Apache Superset: Khám phá dữ liệu và trực quan hóa",
+    "state": "forthcoming"
+  },
+  "frappe/erpnext": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0586-frappe-erpnext",
+    "title": "ERPNext: quản trị nguồn lực doanh nghiệp",
+    "state": "forthcoming"
+  },
+  "hoppscotch/hoppscotch": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0329-hoppscotch-hoppscotch",
+    "title": "Hoppscotch: Làm quen với hệ sinh thái phát triển API",
+    "state": "forthcoming"
+  },
+  "docmost/docmost": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0996-docmost-docmost",
+    "title": "Docmost: Không gian tài liệu cộng tác",
+    "state": "forthcoming"
+  },
+  "halo-dev/halo": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0616-halo-dev-halo",
+    "title": "Halo: xây dựng website và quản lý nội dung",
+    "state": "forthcoming"
+  },
+  "go-gitea/gitea": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0435-go-gitea-gitea",
+    "title": "Gitea: Xây dựng không gian phát triển phần mềm tự lưu trữ",
+    "state": "forthcoming"
+  },
+  "mastodon/mastodon": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0497-mastodon-mastodon",
+    "title": "Mastodon: xây dựng mạng xã hội liên hợp",
+    "state": "forthcoming"
+  },
+  "super-productivity/super-productivity": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0926-super-productivity-super-productivity",
+    "title": "Super Productivity: Lập kế hoạch và theo dõi thời gian",
+    "state": "forthcoming"
+  },
+  "goharbor/harbor": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0811-goharbor-harbor",
+    "title": "Harbor: Quản lý kho ảnh container OCI",
+    "state": "forthcoming"
+  },
+  "actualbudget/actual": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0796-actualbudget-actual",
+    "title": "Actual Budget: lập và theo dõi ngân sách",
+    "state": "forthcoming"
+  },
+  "rtk-ai/rtk": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0049-rtk-ai-rtk",
+    "title": "RTK: Rút gọn đầu ra công cụ dòng lệnh",
+    "state": "forthcoming"
+  },
+  "infiniflow/ragflow": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0046-infiniflow-ragflow",
+    "title": "RAGFlow: Hỏi đáp theo kho tài liệu",
+    "state": "forthcoming"
+  },
+  "ossrs/srs": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0139-ossrs-srs",
+    "title": "SRS: Tìm hiểu máy chủ truyền phát nội dung trực tiếp",
+    "state": "forthcoming"
+  },
+  "thedotmack/claude-mem": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0036-thedotmack-claude-mem",
+    "title": "Claude-Mem: Quản lý ngữ cảnh phiên làm việc của agent",
+    "state": "forthcoming"
+  },
+  "nginxproxymanager/nginx-proxy-manager": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0706-nginxproxymanager-nginx-proxy-manager",
+    "title": "Nginx Proxy Manager: quản lý reverse proxy",
+    "state": "forthcoming"
+  },
+  "navidrome/navidrome": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0911-navidrome-navidrome",
+    "title": "Navidrome: Quản lý thư viện nhạc cá nhân",
+    "state": "forthcoming"
+  },
+  "syncthing/syncthing": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/syncthing-th%E1%BB%B1c-h%C3%A0nh-%C4%91%E1%BB%93ng-b%E1%BB%99-c%C3%B3-ki%E1%BB%83m-so%C3%A1t-v%C3%A0-ph%E1%BB%A5c-h%E1%BB%93i/129",
+    "title": "Syncthing thực hành: đồng bộ có kiểm soát và phục hồi",
+    "state": "learnable"
+  },
+  "glanceapp/glance": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0645-glanceapp-glance",
+    "title": "Glance: dashboard tổng hợp thông tin tự vận hành",
+    "state": "forthcoming"
+  },
+  "mudler/localai": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0099-mudler-localai",
+    "title": "LocalAI: Khám phá nền tảng suy luận AI cục bộ",
+    "state": "forthcoming"
+  },
+  "techarohq/anubis": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0922-techarohq-anubis",
+    "title": "Anubis: Bảo vệ tài nguyên web trước truy cập tự động",
+    "state": "forthcoming"
+  },
+  "ente/ente": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0793-ente-ente",
+    "title": "Ente: tổ chức và sao lưu tài nguyên hình ảnh",
+    "state": "forthcoming"
+  },
+  "node-red/node-red": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0952-node-red-node-red",
+    "title": "Node-RED: Mô hình hóa luồng sự kiện",
+    "state": "forthcoming"
+  },
+  "gotenberg/gotenberg": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0174-gotenberg-gotenberg",
+    "title": "Gotenberg: Tự động hóa chuyển đổi tài liệu sang PDF",
+    "state": "forthcoming"
+  },
+  "knadh/listmonk": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0930-knadh-listmonk",
+    "title": "Listmonk: Quản lý danh sách nhận bản tin",
+    "state": "forthcoming"
+  },
+  "arendst/tasmota": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0923-arendst-tasmota",
+    "title": "Tasmota: Firmware IoT và giao tiếp MQTT",
+    "state": "forthcoming"
+  },
+  "searxng/searxng": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0617-searxng-searxng",
+    "title": "SearXNG: tìm kiếm tổng hợp và tự vận hành",
+    "state": "forthcoming"
+  },
+  "react/react-native": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0244-react-react-native",
+    "title": "React Native: Giao diện ứng dụng di động bằng React",
+    "state": "forthcoming"
+  },
+  "healthchecks/healthchecks": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0185-healthchecks-healthchecks",
+    "title": "Healthchecks: Giám sát cron và công việc nền",
+    "state": "forthcoming"
+  },
+  "microsoft/terminal": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0265-microsoft-terminal",
+    "title": "Windows Terminal: Không gian terminal nhiều hồ sơ",
+    "state": "forthcoming"
+  },
+  "paperless-ngx/paperless-ngx": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0505-paperless-ngx-paperless-ngx",
+    "title": "Paperless-ngx: số hóa và quản lý tài liệu",
+    "state": "forthcoming"
+  },
+  "lutzroeder/netron": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0735-lutzroeder-netron",
+    "title": "Netron: trực quan hóa cấu trúc mô hình AI",
+    "state": "forthcoming"
+  },
+  "coder/code-server": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0334-coder-code-server",
+    "title": "code-server: Làm việc với trình soạn thảo trong trình duyệt",
+    "state": "forthcoming"
+  },
+  "gchq/cyberchef": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0679-gchq-cyberchef",
+    "title": "CyberChef: biến đổi và phân tích dữ liệu thử",
+    "state": "forthcoming"
+  },
+  "harry0703/moneyprinterturbo": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0026-harry0703-moneyprinterturbo",
+    "title": "MoneyPrinterTurbo: Quy trình tạo video tự động",
+    "state": "forthcoming"
+  },
+  "cloudreve/cloudreve": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0835-cloudreve-cloudreve",
+    "title": "Cloudreve: Quản lý tệp trên hạ tầng riêng",
+    "state": "forthcoming"
+  },
+  "gethomepage/homepage": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0725-gethomepage-homepage",
+    "title": "Homepage: dashboard dịch vụ tự vận hành",
+    "state": "forthcoming"
+  },
+  "archivebox/archivebox": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0832-archivebox-archivebox",
+    "title": "ArchiveBox: Lưu trữ bản chụp trang web",
+    "state": "forthcoming"
+  },
+  "drawdb-io/drawdb": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0621-drawdb-io-drawdb",
+    "title": "drawDB: thiết kế sơ đồ cơ sở dữ liệu",
+    "state": "forthcoming"
+  },
+  "dgtlmoon/changedetection.io": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0120-dgtlmoon-changedetection-io",
+    "title": "changedetection.io: Theo dõi thay đổi nội dung website",
+    "state": "forthcoming"
+  },
+  "mlflow/mlflow": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/mlflow-th%E1%BB%B1c-h%C3%A0nh-theo-d%C3%B5i-th%C3%AD-nghi%E1%BB%87m-so-s%C3%A1nh-v%C3%A0-qu%E1%BA%A3n-l%C3%BD-m%C3%B4-h%C3%ACnh-ai/88",
+    "title": "MLflow thực hành: theo dõi thí nghiệm, so sánh và quản lý mô hình AI",
+    "state": "learnable"
+  },
+  "openclaw/openclaw": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/openclaw-th%E1%BB%B1c-h%C3%A0nh-thi%E1%BA%BFt-k%E1%BA%BF-tr%E1%BB%A3-l%C3%BD-ai-an-to%C3%A0n-v%C3%A0-ki%E1%BB%83m-so%C3%A1t-quy%E1%BB%81n/62",
+    "title": "OpenClaw thực hành: Thiết kế trợ lý AI an toàn và kiểm soát quyền",
+    "state": "learnable"
+  },
+  "kong/kong": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0561-kong-kong",
+    "title": "Kong Gateway: định tuyến và quản lý API",
+    "state": "forthcoming"
+  },
+  "career-ops-hq/career-ops": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0051-career-ops-hq-career-ops",
+    "title": "Career Ops: Tổ chức quy trình tìm việc có AI hỗ trợ",
+    "state": "forthcoming"
+  },
+  "huginn/huginn": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0101-huginn-huginn",
+    "title": "Huginn: Thiết kế tác nhân giám sát và tự động hóa",
+    "state": "forthcoming"
+  },
+  "getredash/redash": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0838-getredash-redash",
+    "title": "Redash: Truy vấn và trực quan hóa dữ liệu",
+    "state": "forthcoming"
+  },
+  "paddlepaddle/paddleocr": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0047-paddlepaddle-paddleocr",
+    "title": "PaddleOCR: Nhận dạng văn bản từ ảnh tài liệu",
+    "state": "forthcoming"
+  },
+  "microsoft/powertoys": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0234-microsoft-powertoys",
+    "title": "PowerToys: Khám phá công cụ tiện ích Windows",
+    "state": "forthcoming"
+  },
+  "juspay/hyperswitch": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0533-juspay-hyperswitch",
+    "title": "Hyperswitch: kiến trúc điều phối thanh toán",
+    "state": "forthcoming"
+  },
+  "seaweedfs/seaweedfs": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0683-seaweedfs-seaweedfs",
+    "title": "SeaweedFS: lưu trữ phân tán",
+    "state": "forthcoming"
+  },
+  "earendil-works/pi": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0030-earendil-works-pi",
+    "title": "pi: Tìm hiểu bộ công cụ tác nhân AI dành cho lập trình",
+    "state": "forthcoming"
+  },
+  "karakeep-app/karakeep": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0790-karakeep-app-karakeep",
+    "title": "Karakeep: lưu và tổ chức tài nguyên đọc",
+    "state": "forthcoming"
+  },
+  "hakimel/reveal.js": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/reveal-js-th%E1%BB%B1c-h%C3%A0nh-tr%C3%ACnh-chi%E1%BA%BFu-html-d%E1%BB%85-%C4%91%E1%BB%8Dc/128",
+    "title": "reveal.js thực hành: trình chiếu HTML dễ đọc",
+    "state": "learnable"
+  },
+  "appflowy-io/appflowy": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0330-appflowy-io-appflowy",
+    "title": "AppFlowy: Tổ chức dự án và tri thức cộng tác",
+    "state": "forthcoming"
+  },
+  "openai/openai-agents-python": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0010-openai-openai-agents-python",
+    "title": "OpenAI Agents SDK Python: xây dựng và kiểm thử tác nhân",
+    "state": "forthcoming"
+  },
+  "appsmithorg/appsmith": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0604-appsmithorg-appsmith",
+    "title": "Appsmith: phát triển công cụ nội bộ",
+    "state": "forthcoming"
+  },
+  "ventoy/ventoy": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0320-ventoy-ventoy",
+    "title": "Ventoy: Khám phá cơ chế USB khởi động đa ảnh hệ điều hành",
+    "state": "forthcoming"
+  },
+  "netdata/netdata": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0062-netdata-netdata",
+    "title": "Netdata: Quan sát máy chủ và cảnh báo tài nguyên",
+    "state": "forthcoming"
+  },
+  "lissy93/dashy": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0867-lissy93-dashy",
+    "title": "Dashy: Dashboard cho ứng dụng tự lưu trữ",
+    "state": "forthcoming"
+  },
+  "immich-app/immich": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0248-immich-app-immich",
+    "title": "Immich: Quản lý ảnh và video tự lưu trữ",
+    "state": "forthcoming"
+  },
+  "supabase/supabase": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0037-supabase-supabase",
+    "title": "Supabase: Khám phá nền tảng phát triển dựa trên PostgreSQL",
+    "state": "forthcoming"
+  },
+  "9001/copyparty": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0524-9001-copyparty",
+    "title": "copyparty: máy chủ chia sẻ tệp di động",
+    "state": "forthcoming"
+  },
+  "chaitin/safeline": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0963-chaitin-safeline",
+    "title": "SafeLine: Tổng quan tường lửa ứng dụng web",
+    "state": "forthcoming"
+  },
+  "openmontageinc/openmontage": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0050-openmontageinc-openmontage",
+    "title": "OpenMontage: Điều phối các bước sản xuất video",
+    "state": "forthcoming"
+  },
+  "iv-org/invidious": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0891-iv-org-invidious",
+    "title": "Invidious: Tìm hiểu kiến trúc giao diện video thay thế",
+    "state": "forthcoming"
+  },
+  "firefly-iii/firefly-iii": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0909-firefly-iii-firefly-iii",
+    "title": "Firefly III: Theo dõi thu chi cá nhân",
+    "state": "forthcoming"
+  },
+  "stackstorm/st2": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0195-stackstorm-st2",
+    "title": "StackStorm: Tự động hóa vận hành theo sự kiện",
+    "state": "forthcoming"
+  },
+  "gitroomhq/postiz-app": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0560-gitroomhq-postiz-app",
+    "title": "Postiz: quản lý lịch nội dung đa kênh",
+    "state": "forthcoming"
+  },
+  "comet-ml/opik": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0962-comet-ml-opik",
+    "title": "Opik: Quan sát và đánh giá ứng dụng LLM",
+    "state": "forthcoming"
+  },
+  "microsoft/generative-ai-for-beginners": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0033-microsoft-generative-ai-for-beginners",
+    "title": "Generative AI for Beginners: Lộ trình tự học AI tạo sinh",
+    "state": "forthcoming"
+  }
+}

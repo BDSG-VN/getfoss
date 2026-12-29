@@ -495,9 +495,40 @@
     "key": "syncthing/syncthing",
     "software_route": "/software/syncthing",
     "store_url": "https://apps.bdsg.vn/vi/app/syncthing/syncthing",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_PUBLISHER_FILE_HEAD_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/mpl-2.0",
-    "metadata_evidence": "https://api.github.com/repos/syncthing/syncthing"
+    "metadata_evidence": "https://api.github.com/repos/syncthing/syncthing",
+    "distribution_source": "https://syncthing.net/downloads/",
+    "assets": [
+      {
+        "platform": "linux",
+        "head200": true,
+        "size": 14369964,
+        "name": "syncthing-linux-amd64-v2.2.0.tar.gz",
+        "url": "https://release.syncthingcdn.net/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz"
+      },
+      {
+        "platform": "linux",
+        "head200": true,
+        "size": 13157792,
+        "name": "syncthing-linux-arm64-v2.2.0.tar.gz",
+        "url": "https://release.syncthingcdn.net/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz"
+      },
+      {
+        "platform": "windows",
+        "head200": true,
+        "size": 14614412,
+        "name": "syncthing-windows-amd64-v2.2.0.zip",
+        "url": "https://release.syncthingcdn.net/v2.2.0/syncthing-windows-amd64-v2.2.0.zip"
+      },
+      {
+        "platform": "windows",
+        "head200": true,
+        "size": 13219005,
+        "name": "syncthing-windows-arm64-v2.2.0.zip",
+        "url": "https://release.syncthingcdn.net/v2.2.0/syncthing-windows-arm64-v2.2.0.zip"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T21:07:21.2567369+07:00",
@@ -545,9 +576,47 @@
     "key": "kovidgoyal/calibre",
     "software_route": "/software/calibre",
     "store_url": "https://apps.bdsg.vn/vi/app/kovidgoyal/calibre",
-    "status": "SOURCE_ONLY_NO_INSTALLER_VERIFIED",
+    "status": "OFFICIAL_PUBLISHER_FILE_HEAD_VERIFIED",
     "license_metadata": "https://api.github.com/licenses/gpl-3.0",
-    "metadata_evidence": "https://api.github.com/repos/kovidgoyal/calibre"
+    "metadata_evidence": "https://api.github.com/repos/kovidgoyal/calibre",
+    "distribution_source": "https://download.calibre-ebook.com/9.21.0/",
+    "assets": [
+      {
+        "platform": "windows",
+        "head200": true,
+        "size": 296878080,
+        "name": "calibre-64bit-9.21.0.msi",
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-64bit-9.21.0.msi"
+      },
+      {
+        "platform": "windows",
+        "head200": true,
+        "size": 269778944,
+        "name": "calibre-arm64-9.21.0.msi",
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-arm64-9.21.0.msi"
+      },
+      {
+        "platform": "macos",
+        "head200": true,
+        "size": 419078666,
+        "name": "calibre-9.21.0.dmg",
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-9.21.0.dmg"
+      },
+      {
+        "platform": "linux",
+        "head200": true,
+        "size": 249736356,
+        "name": "calibre-9.21.0-x86_64.txz",
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-9.21.0-x86_64.txz"
+      },
+      {
+        "platform": "linux",
+        "head200": true,
+        "size": 234381644,
+        "name": "calibre-9.21.0-arm64.txz",
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-9.21.0-arm64.txz"
+      }
+    ]
   },
   {
     "checked_at": "2026-12-29T22:06:34.0946832+07:00",
