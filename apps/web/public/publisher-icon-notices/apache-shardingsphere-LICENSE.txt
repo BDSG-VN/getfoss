@@ -1,0 +1,10 @@
+Apache ShardingSphere™
+Official project artwork: https://shardingsphere.apache.org/images/base/sharding_logo.png
+SHA256 of original logo: 7445a08aefc205a4b4eccf08fed5e276584cee903840ab67d7378b001b6f9afb
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://shardingsphere.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/shardingsphere/blob/d4d659545b98c9b12be4f42e8e80cdec174775d2/LICENSE
+Root source license SHA256: eab657549ca38deef2c26116700a74ee700d29cf22640439d1154f79a046375e
+Publisher release documentation: https://shardingsphere.apache.org/document/5.5.3/en/downloads/
+Publisher release label: 5.5.3. Source commit independent of release label: d4d659545b98c9b12be4f42e8e80cdec174775d2.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.

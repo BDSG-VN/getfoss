@@ -84,5 +84,13 @@
   "istio/istio": "Istio® service mesh",
   "envoyproxy/envoy": "Envoy® proxy",
   "ladybirdbrowser/ladybird": "Ladybird (ALPHA)",
-  "gem/oq-engine": "OpenQuake Engine"
+  "gem/oq-engine": "OpenQuake Engine",
+  "apache/zookeeper": "Apache ZooKeeper™",
+  "apache/shardingsphere": "Apache ShardingSphere™",
+  "apache/flink": "Apache Flink®",
+  "apache/rocketmq": "Apache RocketMQ™",
+  "apache/skywalking": "Apache SkyWalking™",
+  "apache/doris": "Apache Doris™",
+  "apache/spark": "Apache Spark™",
+  "apache/apisix": "Apache APISIX™"
 }

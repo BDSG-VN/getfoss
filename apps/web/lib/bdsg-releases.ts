@@ -4,7 +4,7 @@ import raw from "@/data/bdsg-verified-releases.json";
 import type { App, Asset, Release } from "./github";
 import { platformsFromAssets } from "./platforms";
 const publisher = new Map(dist.map(x=>[x.repo.toLowerCase(),x]));
-const officialPages:Record<string,string>={"thesysdev/openclaw-os":"https://openui.com/openclaw-os","mintplex-labs/anything-llm":"https://anythingllm.com/download","appflowy-io/appflowy":"https://appflowy.com/download","nextcloud/server":"https://nextcloud.com/install/","jellyfin/jellyfin":"https://jellyfin.org/downloads/server/"};
+const officialPages:Record<string,string>={"thesysdev/openclaw-os":"https://openui.com/openclaw-os","mintplex-labs/anything-llm":"https://anythingllm.com/download","appflowy-io/appflowy":"https://appflowy.com/download","nextcloud/server":"https://nextcloud.com/install/","jellyfin/jellyfin":"https://jellyfin.org/downloads/server/","apache/zookeeper":"https://zookeeper.apache.org/releases/","apache/shardingsphere":"https://shardingsphere.apache.org/document/5.5.3/en/downloads/","apache/flink":"https://flink.apache.org/downloads/","apache/rocketmq":"https://rocketmq.apache.org/release-notes/2026/08/20/5.5.1/","apache/skywalking":"https://skywalking.apache.org/downloads/","apache/doris":"https://doris.apache.org/download/","apache/spark":"https://spark.apache.org/downloads.html","apache/apisix":"https://apisix.apache.org/downloads/"};
 export const publisherDistribution=(repo:string)=>publisher.get(repo.toLowerCase())?.source;
 export const publisherInstallPage=(repo:string)=>officialPages[repo.toLowerCase()];
 const official = new Map(raw.apps.map(x=>[x.repo.toLowerCase(),x]));

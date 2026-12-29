@@ -1,0 +1,10 @@
+Apache APISIX™
+Official project artwork: https://apisix.apache.org/img/logo2.svg
+SHA256 of original logo: 398dbfb6a113cd5633405dff22b88dadce29164ea8225563b8cd9341a70ddfc0
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://apisix.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/apisix/blob/a3a68a93c560ad0b9fbb4e075e849870047ee534/LICENSE
+Root source license SHA256: f314c26b97520df58cc9f29f30dc1f65f3e0235365b6dce0e3b6adc388958aeb
+Publisher release documentation: https://apisix.apache.org/downloads/
+Publisher release label: 3.21.0. Source commit independent of release label: a3a68a93c560ad0b9fbb4e075e849870047ee534.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.

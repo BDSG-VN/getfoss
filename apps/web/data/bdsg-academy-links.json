@@ -1118,5 +1118,45 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1055-gem-oq-engine",
     "title": "OpenQuake Engine: Khám phá cách tổ chức mô hình nguy cơ động đất",
     "state": "forthcoming"
+  },
+  "apache/zookeeper": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1425-apache-zookeeper",
+    "title": "Apache ZooKeeper: Điều phối hệ thống phân tán",
+    "state": "forthcoming"
+  },
+  "apache/shardingsphere": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1400-apache-shardingsphere",
+    "title": "Apache ShardingSphere: Kiến trúc SQL phân tán",
+    "state": "forthcoming"
+  },
+  "apache/flink": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0887-apache-flink",
+    "title": "Apache Flink: Khám phá xử lý luồng dữ liệu sự kiện",
+    "state": "forthcoming"
+  },
+  "apache/rocketmq": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0998-apache-rocketmq",
+    "title": "Apache RocketMQ: Hiểu kiến trúc nhắn tin phân tán",
+    "state": "forthcoming"
+  },
+  "apache/skywalking": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0925-apache-skywalking",
+    "title": "Apache SkyWalking: Tìm hiểu quan sát hiệu năng ứng dụng",
+    "state": "forthcoming"
+  },
+  "apache/doris": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1412-apache-doris",
+    "title": "Apache Doris: Cơ sở dữ liệu phân tích thời gian thực",
+    "state": "forthcoming"
+  },
+  "apache/spark": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0557-apache-spark",
+    "title": "Apache Spark: Khám phá xử lý dữ liệu phân tán",
+    "state": "forthcoming"
+  },
+  "apache/apisix": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0162-apache-apisix",
+    "title": "Apache APISIX: Cổng API và định tuyến dịch vụ",
+    "state": "forthcoming"
   }
 }

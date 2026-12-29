@@ -4,3 +4,11 @@
 /apps/web/public/publisher-icons/envoyproxy-envoy.png -text -diff
 /apps/web/public/publisher-icons/ladybirdbrowser-ladybird.webp -text -diff
 /apps/web/public/publisher-icons/gem-oq-engine.png -text -diff
+/apps/web/public/publisher-icons/apache-zookeeper.svg -text -diff
+/apps/web/public/publisher-icons/apache-shardingsphere.png -text -diff
+/apps/web/public/publisher-icons/apache-flink.png -text -diff
+/apps/web/public/publisher-icons/apache-rocketmq.png -text -diff
+/apps/web/public/publisher-icons/apache-skywalking.svg -text -diff
+/apps/web/public/publisher-icons/apache-doris.svg -text -diff
+/apps/web/public/publisher-icons/apache-spark.svg -text -diff
+/apps/web/public/publisher-icons/apache-apisix.svg -text -diff

@@ -1,0 +1,10 @@
+Apache Doris™
+Official project artwork: https://doris.apache.org/images/brand-assets/doris-logo-horizontal-mark.svg
+SHA256 of original logo: e4369ea9babb3ddc33de3e9638e3676a6aad7f3aaa443999e3c35f8304e2282f
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://doris.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/doris/blob/3e3edc034bc903b1ec21bf139b9d8db3deebf380/LICENSE.txt
+Root source license SHA256: 5e2c528758708ba341495b7d3156033d62b6f00f8331b62dd2a0ef58012b557c
+Publisher release documentation: https://doris.apache.org/download/
+Publisher release label: 4.2.0. Source commit independent of release label: 3e3edc034bc903b1ec21bf139b9d8db3deebf380.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.

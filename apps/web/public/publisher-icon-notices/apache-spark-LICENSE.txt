@@ -1,0 +1,10 @@
+Apache Spark™
+Official project artwork: https://spark.apache.org/images/spark-logo-rev.svg
+SHA256 of original logo: 19f38764a2d20e3cc24e7b57acf1fb16bc8a3711437232ab20f452d5bca7fdac
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://spark.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/spark/blob/babefceb077c29f056bf6728008055089e5844dd/LICENSE
+Root source license SHA256: cc84449419d4feec9058352d4e3258844fdbddca11e6c88622a8001a3601bf92
+Publisher release documentation: https://spark.apache.org/downloads.html
+Publisher release label: 4.1.4. Source commit independent of release label: babefceb077c29f056bf6728008055089e5844dd.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.

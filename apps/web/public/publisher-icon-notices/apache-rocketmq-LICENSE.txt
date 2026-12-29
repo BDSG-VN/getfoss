@@ -1,0 +1,10 @@
+Apache RocketMQ™
+Official project artwork: https://rocketmq.apache.org/img/Apache_RocketMQ_logo.svg.png
+SHA256 of original logo: 6bb583a173bcb781451019237938cce2b99c590baa83f50448cb87541b17598f
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://rocketmq.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/rocketmq/blob/d8cd820487930c00bef1f6601bf112c7e5f35db1/LICENSE
+Root source license SHA256: 43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1
+Publisher release documentation: https://rocketmq.apache.org/release-notes/2026/08/20/5.5.1/
+Publisher release label: 5.5.1. Source commit independent of release label: d8cd820487930c00bef1f6601bf112c7e5f35db1.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.

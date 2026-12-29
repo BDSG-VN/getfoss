@@ -1,0 +1,10 @@
+Apache ZooKeeper™
+Official project artwork: https://zookeeper.apache.org/images/logo.svg
+SHA256 of original logo: e4940a9fb3829d152d2a455d9d4e01642e84741e5855ebb31d07b1f1fa8a15cc
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://zookeeper.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/zookeeper/blob/2af572864349715886bac92d494926ca53c71335/LICENSE.txt
+Root source license SHA256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Publisher release documentation: https://zookeeper.apache.org/releases/
+Publisher release label: 3.10.0. Source commit independent of release label: 2af572864349715886bac92d494926ca53c71335.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.

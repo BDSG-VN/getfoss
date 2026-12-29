@@ -1,0 +1,10 @@
+Apache Flink®
+Official project artwork: https://flink.apache.org/img/logo/png/100/flink_squirrel_100_color.png
+SHA256 of original logo: 2af8fc83e2dda37511a0360c3f74d6c9b4acefbfb72804f5e4e1b14868b64ee7
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://flink.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/flink/blob/73016c44d024cff4bed0016aa67827cbf1df8da9/LICENSE
+Root source license SHA256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+Publisher release documentation: https://flink.apache.org/downloads/
+Publisher release label: 2.4.0. Source commit independent of release label: 73016c44d024cff4bed0016aa67827cbf1df8da9.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.

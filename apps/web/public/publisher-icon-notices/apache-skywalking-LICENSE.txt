@@ -1,0 +1,10 @@
+Apache SkyWalking™
+Official project artwork: https://skywalking.apache.org/images/logo.svg
+SHA256 of original logo: a3c84b03ab2a00a141d20ef127887eb7993acb01f5c3eea5b67db43310c40f07
+Apache Software Foundation trademark policy: https://www.apache.org/foundation/marks/
+Unchanged logo displayed solely as direct external link to applicable ASF project: https://skywalking.apache.org/. No BDSG affiliation or endorsement.
+Source root Apache-2.0: https://github.com/apache/skywalking/blob/f7889f23949b445c88a1ac40825afe61c329134b/LICENSE
+Root source license SHA256: 65502332e13374ba80fef53501e2f19f2b4119b82ce2ebe1c5cdf21d7d23e021
+Publisher release documentation: https://skywalking.apache.org/downloads/
+Publisher release label: 11.1.0. Source commit independent of release label: f7889f23949b445c88a1ac40825afe61c329134b.
+No verified direct download, installer, checksum or runtime; follow publisher deployment documentation.
