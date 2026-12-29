@@ -6,7 +6,7 @@ import { Post, ThreadRow } from "@/components/community/Post";
 import { ensureRuntime } from "@/lib/admin/runtime";
 import { INDEX_COMMUNITY_AT, latestReviews, listThreads, worthIndexing, type Sort } from "@/lib/community";
 import { isTopic, threadPath, TOPIC_ORDER, TOPICS } from "@/lib/community-shared";
-import { appTitle } from "@/lib/format";
+import { appDisplayTitle } from "@/lib/format";
 import { appPlatform } from "@/lib/icon";
 import { abs, breadcrumbSchema } from "@/lib/seo";
 import { trendingApps } from "@/lib/trending";
@@ -66,7 +66,7 @@ export default async function Community({ searchParams }: { searchParams: Query 
           <div className="cm-hot">
             {hot.map((a) => (
               <Link key={a.fullName} href={`/app/${a.owner}/${a.name}#community`}>
-                <AppIcon icon={a.icon} name={a.name} platform={appPlatform(a)} className="sim-ic" /><span translate="no">{appTitle(a.name)}</span>
+                <AppIcon icon={a.icon} name={a.name} platform={appPlatform(a)} className="sim-ic" /><span translate="no">{appDisplayTitle(a)}</span>
               </Link>
             ))}
           </div>

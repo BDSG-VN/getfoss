@@ -1,7 +1,7 @@
 import Link from "@/components/Link";
 import { GUIDES } from "@/lib/guides";
 import type { App } from "@/lib/github";
-import { appTitle } from "@/lib/format";
+import { appDisplayTitle } from "@/lib/format";
 import { writeupOf } from "@/lib/writeups";
 
 /** Our own advice under a list of apps, with links to the overviews and guides we wrote about them. */
@@ -16,7 +16,7 @@ export function Advice({ title, points, apps = [], guides = [], children }: { ti
       {known.length > 0 && (
         <>
           <h2>Overviews we have written</h2>
-          <ul>{known.map((a) => <li key={a.fullName}><Link href={`/app/${a.owner}/${a.name}`} translate="no">{appTitle(a.name)}</Link>: {writeupOf(a.fullName)!.who}</li>)}</ul>
+          <ul>{known.map((a) => <li key={a.fullName}><Link href={`/app/${a.owner}/${a.name}`} translate="no">{appDisplayTitle(a)}</Link>: {writeupOf(a.fullName)!.who}</li>)}</ul>
         </>
       )}
       {read.length > 0 && (

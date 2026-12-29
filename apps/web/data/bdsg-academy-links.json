@@ -618,5 +618,65 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0450-powershell-powershell",
     "title": "PowerShell: Lập trình dòng lệnh với đối tượng",
     "state": "forthcoming"
+  },
+  "iina/iina": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0525-iina-iina",
+    "title": "IINA: Khám phá trình phát media trên macOS"
+  },
+  "sxyazi/yazi": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0566-sxyazi-yazi",
+    "title": "Yazi: Khám phá trình quản lý tệp terminal Rust"
+  },
+  "gyulyvgc/sniffnet": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0567-gyulyvgc-sniffnet",
+    "title": "Sniffnet: Quan sát lưu lượng mạng trong lab"
+  },
+  "exelban/stats": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0568-exelban-stats",
+    "title": "Stats: Quan sát chỉ số hệ thống macOS"
+  },
+  "dioxuslabs/dioxus": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0623-dioxuslabs-dioxus",
+    "title": "Dioxus: Khám phá ứng dụng đa nền tảng bằng Rust"
+  },
+  "pbatard/rufus": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0644-pbatard-rufus",
+    "title": "Rufus: Khám phá chuẩn bị USB khởi động trong lab"
+  },
+  "icewhaletech/casaos": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0662-icewhaletech-casaos",
+    "title": "CasaOS: Khám phá tổ chức ứng dụng cloud cá nhân"
+  },
+  "utmapp/utm": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0666-utmapp-utm",
+    "title": "UTM: Khám phá tổ chức máy ảo trên macOS và iOS"
+  },
+  "freecad/freecad": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0677-freecad-freecad",
+    "title": "FreeCAD: Khám phá mô hình 3D tham số"
+  },
+  "raysan5/raylib": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0692-raysan5-raylib",
+    "title": "raylib: Khám phá lập trình game qua hình khối 2D"
+  },
+  "podman-container-tools/podman": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0739-podman-container-tools-podman",
+    "title": "Podman: Khám phá container OCI và pod"
+  },
+  "dokku/dokku": {
+    "state": "forthcoming",
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0769-dokku-dokku",
+    "title": "Dokku: Khám phá vòng đời ứng dụng PaaS tự vận hành"
   }
 }

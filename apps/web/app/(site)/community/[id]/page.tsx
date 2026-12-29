@@ -11,7 +11,7 @@ import { ensureRuntime } from "@/lib/admin/runtime";
 import { catalogGet } from "@/lib/catalog";
 import { getThread, listThreads, worthIndexing } from "@/lib/community";
 import { threadPath, TOPICS, type PublicPost } from "@/lib/community-shared";
-import { appTitle } from "@/lib/format";
+import { appDisplayTitle } from "@/lib/format";
 import { appPlatform } from "@/lib/icon";
 import { abs, breadcrumbSchema } from "@/lib/seo";
 
@@ -76,7 +76,7 @@ export default async function Thread({ params }: { params: Params }) {
             <section className="card sim o4">
               <span className="cap">About this app</span>
               <Link href={`/app/${app.owner}/${app.name}`}>
-                <AppIcon icon={app.icon} name={app.name} platform={appPlatform(app)} className="sim-ic" /><span className="n"><span translate="no">{appTitle(app.name)}</span></span><small>View app</small>
+                <AppIcon icon={app.icon} name={app.name} platform={appPlatform(app)} className="sim-ic" /><span className="n"><span translate="no">{appDisplayTitle(app)}</span></span><small>View app</small>
               </Link>
             </section>
           )}

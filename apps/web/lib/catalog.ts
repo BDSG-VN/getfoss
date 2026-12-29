@@ -241,3 +241,6 @@ export function catalogOwnerList(): { login: string; apps: number; avatar: strin
   }
   return [...m.values()];
 }
+
+/** Supplemental projects with verified publisher art and actual file links first; stable within each rank. */
+export function catalogSupplemental(): App[]{return supplemental.map(a=>catalogGet(a.fullName)).filter((a):a is App=>!!a).sort((a,b)=>Number(!!b.icon)-Number(!!a.icon)||Number(Object.values(b.downloads??{}).some(d=>d?.file))-Number(Object.values(a.downloads??{}).some(d=>d?.file)))}

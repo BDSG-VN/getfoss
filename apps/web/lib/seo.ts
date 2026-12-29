@@ -1,7 +1,7 @@
 import { SITE } from "./site";
 import { PLATFORMS, type PlatformId } from "./platforms";
 import type { App, Release } from "./github";
-import { appTitle } from "./format";
+import { appDisplayTitle } from "./format";
 
 export const abs = (path = "/") => `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
 
@@ -92,7 +92,7 @@ export function itemListSchema(name: string, apps: App[], path: string): Json {
         "@type": "ListItem",
         position: i + 1,
         url: abs(`/app/${a.owner}/${a.name}`),
-        name: appTitle(a.name),
+        name: appDisplayTitle(a),
       })),
     },
   };
@@ -114,10 +114,10 @@ export function appSchema(app: App, opts: { platforms: PlatformId[]; release: Re
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "@id": `${abs(`/app/${app.owner}/${app.name}`)}#app`,
-    name: appTitle(app.name),
+    name: appDisplayTitle(app),
     alternateName: app.name,
     url: abs(`/app/${app.owner}/${app.name}`),
-    description: app.description || `${appTitle(app.name)}, an open-source app.`,
+    description: app.description || `${appDisplayTitle(app)}, an open-source app.`,
     applicationCategory: CATEGORY[plats[0]],
     operatingSystem: plats.map((p) => OS[p]).join(", "),
     ...(opts.release ? { softwareVersion: opts.release.tag, datePublished: opts.release.publishedAt || undefined } : {}),
@@ -146,5 +146,5 @@ export function platformList(app: App): PlatformId[] {
 export function appDescription(app: App, plats: PlatformId[]): string {
   const where = plats.length ? ` for ${plats.map((p) => PLATFORMS[p].label).join(", ")}` : "";
   const base = app.description ? `${app.description.replace(/\s+/g, " ").trim()} ` : "";
-  return `${base}Download ${appTitle(app.name)}${where}: free, open-source (${app.license || "public repository"}). ★ ${app.stars.toLocaleString("en")} on GitHub.`.slice(0, 300);
+  return `${base}Download ${appDisplayTitle(app)}${where}: free, open-source (${app.license || "public repository"}). ★ ${app.stars.toLocaleString("en")} on GitHub.`.slice(0, 300);
 }

@@ -39,7 +39,7 @@ import { Glance } from "@/components/Glance";
 import { AppCommunity } from "@/components/community/AppCommunity";
 import { getReviews, listThreads, REVIEWS_TO_INDEX } from "@/lib/community";
 import { PLATFORMS, PLATFORM_ORDER, type PlatformId } from "@/lib/platforms";
-import { ago, appTitle, bytes, compact, isRecent } from "@/lib/format";
+import { ago, appDisplayTitle, bytes, compact, isRecent } from "@/lib/format";
 
 export const revalidate = 3600; // built once and kept for an hour; the admin actions revalidate it sooner
 // no page is built ahead of time: each is built on its first visit, then kept (a route without this always runs per request)
@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: { params: Promise<{ owner: st
   }
   const plats = platformList(app);
   const where = plats.length ? ` for ${plats.map((p) => PLATFORMS[p].label).join(", ")}` : "";
-  const shown = appTitle(app.name);
+  const shown = appDisplayTitle(app);
   const title = `${shown}${where}: open-source project`;
   const description = appDescription(app, plats);
   const path = `/app/${app.owner}/${app.name}`;
@@ -152,12 +152,12 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
       <JsonLd
         data={[
           appSchema(app, { platforms: schemaPlats, release, icon, downloadUrl: held ? undefined : primary?.a.url, rating: reviews }),
-          breadcrumbSchema([{ name: "Home", path: "/" }, { name: schemaPlats[0] ? PLATFORMS[schemaPlats[0]].label : "Apps", path: schemaPlats[0] ? `/platform/${schemaPlats[0]}` : "/" }, { name: appTitle(app.name), path: `/app/${app.owner}/${app.name}` }]),
+          breadcrumbSchema([{ name: "Home", path: "/" }, { name: schemaPlats[0] ? PLATFORMS[schemaPlats[0]].label : "Apps", path: schemaPlats[0] ? `/platform/${schemaPlats[0]}` : "/" }, { name: appDisplayTitle(app), path: `/app/${app.owner}/${app.name}` }]),
         ]}
       />
       {showAds && <AdSense />}
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`}>{app.owner}</Link><span>/</span><span className="cur" translate="no">{appTitle(app.name)}</span>
+        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`}>{app.owner}</Link><span>/</span><span className="cur" translate="no">{appDisplayTitle(app)}</span>
       </nav>
       <div className="detail">
         <div className="col">
@@ -167,7 +167,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
             {isRecent(app.pushedAt) && <span className="badge-up">UPDATED</span>}
             <AppIcon icon={icon} name={app.name} platform={platform} className="big-ic" />
             <div className="acts">
-              <ShareButton title={appTitle(app.name)} />
+              <ShareButton title={appDisplayTitle(app)} />
               <a href={app.url} target="_blank" rel="noreferrer" aria-label="View on GitHub"><Icon n="github" /></a>
               {app.homepage && <a href={app.homepage} target="_blank" rel="noreferrer" aria-label="Website"><Icon n="external" /></a>}
             </div>
@@ -177,12 +177,12 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               {app.pushedAt && <span><Icon n="clock" />{ago(app.pushedAt)}</span>}
 
             </div>
-            <h1><span translate="no">{appTitle(app.name)}</span> <LicenseShield license={app.license} size={24} /></h1>
+            <h1><span translate="no">{appDisplayTitle(app)}</span> <LicenseShield license={app.license} size={24} /></h1>
             <p className="desc">{app.description || "No description provided."}</p><AcademyLearn repo={app.fullName} /><PublisherIconNotice repo={app.fullName} />{!icon && <IconPending />}
             <div className="tags">{app.topics.slice(0, 10).map((t) => <Link key={t} href={`/search?q=${t}`} rel="nofollow" prefetch={false}>{t}</Link>)}</div>
           </article>
 
-          {writeup && <AboutApp name={appTitle(app.name)} w={writeup} />}
+          {writeup && <AboutApp name={appDisplayTitle(app)} w={writeup} />}
           <Glance app={app} platforms={schemaPlats} version={release?.tag} released={release?.publishedAt} others={similar} steps={false} />
 
           {shots.length > 0 && (
@@ -192,7 +192,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                 {shots.map((u, i) => (
                   <a key={u} href={u} target="_blank" rel="noreferrer" aria-label={`Screenshot ${i + 1}`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={u} alt={`${appTitle(app.name)} screenshot ${i + 1}`} loading="lazy" referrerPolicy="no-referrer" />
+                    <img src={u} alt={`${appDisplayTitle(app)} screenshot ${i + 1}`} loading="lazy" referrerPolicy="no-referrer" />
                   </a>
                 ))}
               </div>

@@ -400,7 +400,8 @@
     "language": "TypeScript",
     "name": "leon",
     "homepage": "https://getleon.ai",
-    "owner": "leon-ai"
+    "owner": "leon-ai",
+    "icon": "/publisher-icons/leon-ai-leon.png"
   },
   {
     "avatar": "",
@@ -721,7 +722,8 @@
     "language": "Python",
     "name": "odysseus",
     "homepage": "https://odysseus-dev.github.io/odysseus",
-    "owner": "odysseus-dev"
+    "owner": "odysseus-dev",
+    "icon": "/publisher-icons/odysseus-dev-odysseus.png"
   },
   {
     "avatar": "",
@@ -954,7 +956,8 @@
     "language": "Java",
     "name": "kestra",
     "homepage": "https://go.kestra.io/home",
-    "owner": "kestra-io"
+    "owner": "kestra-io",
+    "icon": "/publisher-icons/kestra-io-kestra.png"
   },
   {
     "avatar": "",
@@ -1134,7 +1137,8 @@
     "language": "Python",
     "name": "saleor",
     "homepage": "https://saleor.io",
-    "owner": "saleor"
+    "owner": "saleor",
+    "icon": "/publisher-icons/saleor-saleor.png"
   },
   {
     "avatar": "",
@@ -1337,7 +1341,8 @@
     "language": "PHP",
     "name": "firefly-iii",
     "homepage": "https://firefly-iii.org/",
-    "owner": "firefly-iii"
+    "owner": "firefly-iii",
+    "icon": "/publisher-icons/firefly-iii-firefly-iii.png"
   },
   {
     "avatar": "",
@@ -1372,7 +1377,8 @@
     "language": "TypeScript",
     "name": "platform",
     "homepage": "https://huly.io",
-    "owner": "hcengineering"
+    "owner": "hcengineering",
+    "icon": "/publisher-icons/hcengineering-platform.png"
   },
   {
     "avatar": "",
@@ -1479,7 +1485,8 @@
     "language": "JavaScript",
     "name": "drawdb",
     "homepage": "https://drawdb.app",
-    "owner": "drawdb-io"
+    "owner": "drawdb-io",
+    "icon": "/publisher-icons/drawdb-io-drawdb.png"
   },
   {
     "avatar": "",
@@ -1611,7 +1618,8 @@
     "language": "TypeScript",
     "name": "redash",
     "homepage": null,
-    "owner": "getredash"
+    "owner": "getredash",
+    "icon": "/publisher-icons/getredash-redash.png"
   },
   {
     "avatar": "",
@@ -1641,7 +1649,8 @@
     "language": "TypeScript",
     "name": "jitsi-meet",
     "homepage": "https://jitsi.org/meet",
-    "owner": "jitsi"
+    "owner": "jitsi",
+    "icon": "/publisher-icons/jitsi-jitsi-meet.png"
   },
   {
     "avatar": "",
@@ -2031,7 +2040,8 @@
     "language": "Python",
     "name": "paperless-ngx",
     "homepage": "https://docs.paperless-ngx.com/",
-    "owner": "paperless-ngx"
+    "owner": "paperless-ngx",
+    "icon": "/publisher-icons/paperless-ngx-paperless-ngx.png"
   },
   {
     "avatar": "",
@@ -2118,7 +2128,8 @@
     "language": "TypeScript",
     "name": "docmost",
     "homepage": "https://docmost.com",
-    "owner": "docmost"
+    "owner": "docmost",
+    "icon": "/publisher-icons/docmost-docmost.png"
   },
   {
     "avatar": "",
@@ -2439,7 +2450,8 @@
     "language": "Crystal",
     "name": "invidious",
     "homepage": "https://invidious.io",
-    "owner": "iv-org"
+    "owner": "iv-org",
+    "icon": "/publisher-icons/iv-org-invidious.svg"
   },
   {
     "avatar": "",

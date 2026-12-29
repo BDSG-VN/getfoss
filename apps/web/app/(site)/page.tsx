@@ -10,7 +10,7 @@ import { Grid } from "@/components/AppTile";
 import type { App } from "@/lib/github";
 import { Advice } from "@/components/Advice";
 import { GUIDES } from "@/lib/guides";
-import { catalogFeatured, catalogPlatform, catalogSponsored, catalogGet } from "@/lib/catalog";
+import { catalogFeatured, catalogPlatform, catalogSponsored, catalogSupplemental } from "@/lib/catalog";
 import { appsLabel, PLATFORMS, PLATFORM_ORDER, type PlatformId } from "@/lib/platforms";
 
 export const revalidate = 3600; // admin changes show up at once: the admin actions revalidate
@@ -33,7 +33,7 @@ export default async function Home() {
   const lists = await Promise.all(PLATFORM_ORDER.map(load));
   const picks = catalogFeatured(8);
   const sponsored = catalogSponsored(4);
-  const sources = supplemental.slice(0,12).map(a=>catalogGet(a.fullName)).filter((a):a is App=>!!a);
+  const sources = catalogSupplemental().slice(0,12);
   return (
     <>
       <JsonLd data={itemListSchema("Featured open-source apps", lists.flat(), "/")} />
