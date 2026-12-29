@@ -44,6 +44,17 @@
     "software_url": "https://bdsg.vn/software/javascript"
   },
   {
+    "repo_key": "ajeetdsouza/zoxide",
+    "description": "A smarter cd command. Supports all major shells.",
+    "license": "MIT",
+    "commit": "155acd3c836306a662b02983e4b77bcfe3a5e9dd",
+    "developer_url": "https://developer.bdsg.vn/BDSG/zoxide",
+    "source_url": "https://github.com/ajeetdsouza/zoxide",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0608-ajeetdsouza-zoxide",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/zoxide"
+  },
+  {
     "repo_key": "alan-turing-institute/clevercsv",
     "description": "CleverCSV is a Python package for handling messy CSV files. It provides a drop-in replacement for the builtin CSV module with improved dialect detection, and comes with a handy command line application for working with CSV files.",
     "license": "MIT",
@@ -86,6 +97,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1175-anhosh-egui_dock",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/egui-dock"
+  },
+  {
+    "repo_key": "anuraghazra/github-readme-stats",
+    "description": ":zap: Dynamically generated stats for your github readmes",
+    "license": "MIT",
+    "commit": "d650a91e4535387e8d9c67a90e8dbaa557d29ed4",
+    "developer_url": "https://developer.bdsg.vn/BDSG/github-readme-stats",
+    "source_url": "https://github.com/anuraghazra/github-readme-stats",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0335-anuraghazra-github-readme-stats",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/github-readme-stats"
   },
   {
     "repo_key": "apvarun/toastify-js",
@@ -143,6 +165,17 @@
     "software_url": "https://bdsg.vn/software/yabai"
   },
   {
+    "repo_key": "autonumeric/autonumeric",
+    "description": "AutoNumeric is a standalone library that provides live as-you-type formatting for international numbers and currencies. ",
+    "license": "MIT",
+    "commit": "526285becf7a4a358382cfc16a196de984369916",
+    "developer_url": "https://developer.bdsg.vn/BDSG/autoNumeric",
+    "source_url": "https://github.com/autoNumeric/autoNumeric",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1256-autonumeric-autonumeric",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/autonumeric"
+  },
+  {
     "repo_key": "ayghri/i-have-adhd",
     "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
     "license": "MIT",
@@ -187,6 +220,17 @@
     "software_url": "https://bdsg.vn/software/humanizer"
   },
   {
+    "repo_key": "bottlepy/bottle",
+    "description": "bottle.py is a fast and simple micro-framework for python web-applications.",
+    "license": "MIT",
+    "commit": "19c42de886f69dafe27f46cf4b0e60c61206277b",
+    "developer_url": "https://developer.bdsg.vn/BDSG/bottle",
+    "source_url": "https://github.com/bottlepy/bottle",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1323-bottlepy-bottle",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/bottle"
+  },
+  {
     "repo_key": "bradtraversy/50projects50days",
     "description": "50+ mini web projects using HTML, CSS & JS",
     "license": "MIT",
@@ -220,6 +264,17 @@
     "software_url": "https://bdsg.vn/software/box"
   },
   {
+    "repo_key": "charmbracelet/bubbletea",
+    "description": "A powerful little TUI framework 🏗",
+    "license": "MIT",
+    "commit": "a3809272b962132444722821c814d0facdb68e4d",
+    "developer_url": "https://developer.bdsg.vn/BDSG/bubbletea",
+    "source_url": "https://github.com/charmbracelet/bubbletea",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0545-charmbracelet-bubbletea",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/bubbletea"
+  },
+  {
     "repo_key": "chartjs/chartjs-chart-financial",
     "description": "Chart.js module for charting financial securities",
     "license": "MIT",
@@ -240,6 +295,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0053-chatgptnextweb-nextchat",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/nextchat"
+  },
+  {
+    "repo_key": "chicagoboss/chicagoboss",
+    "description": "Erlang web MVC, now featuring Comet",
+    "license": "MIT",
+    "commit": "c7b9119b090cf5f4439e8b2b034a4541e746ab0c",
+    "developer_url": "https://developer.bdsg.vn/BDSG/ChicagoBoss",
+    "source_url": "https://github.com/ChicagoBoss/ChicagoBoss",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1349-chicagoboss-chicagoboss",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/chicagoboss"
   },
   {
     "repo_key": "christitustech/winutil",
@@ -275,6 +341,17 @@
     "software_url": "https://bdsg.vn/software/mocktopus"
   },
   {
+    "repo_key": "coleifer/flask-peewee",
+    "description": "flask integration for peewee, including admin, authentication, rest api and more",
+    "license": "MIT",
+    "commit": "e07d994c09e181b8a1af7c9cc764d843d58d9bc6",
+    "developer_url": "https://developer.bdsg.vn/BDSG/flask-peewee",
+    "source_url": "https://github.com/coleifer/flask-peewee",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1374-coleifer-flask-peewee",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/flask-peewee"
+  },
+  {
     "repo_key": "colinespinas/darken",
     "description": "🌑 Dark mode made easy",
     "license": "MIT",
@@ -297,6 +374,39 @@
     "software_url": "https://bdsg.vn/software/jcsprout"
   },
   {
+    "repo_key": "datamade/usaddress",
+    "description": ":us: a python library for parsing unstructured United States address strings into address components",
+    "license": "MIT",
+    "commit": "aa7699b53a0843fc443f9e87285b88cbd9eaf50a",
+    "developer_url": "https://developer.bdsg.vn/BDSG/usaddress",
+    "source_url": "https://github.com/datamade/usaddress",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1087-datamade-usaddress",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/usaddress"
+  },
+  {
+    "repo_key": "ddemidov/amgcl",
+    "description": "C++ library for solving large sparse linear systems with algebraic multigrid method",
+    "license": "MIT",
+    "commit": "99a44ca31adb3434c043e35838d824e642b77de5",
+    "developer_url": "https://developer.bdsg.vn/BDSG/amgcl",
+    "source_url": "https://github.com/ddemidov/amgcl",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1031-ddemidov-amgcl",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/amgcl"
+  },
+  {
+    "repo_key": "dedupeio/dedupe",
+    "description": ":id: A python library for accurate and scalable fuzzy matching, record deduplication and entity-resolution.",
+    "license": "MIT",
+    "commit": "3f61e79102910bd355e920a2df7e44c14c9cb247",
+    "developer_url": "https://developer.bdsg.vn/BDSG/dedupe",
+    "source_url": "https://github.com/dedupeio/dedupe",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1074-dedupeio-dedupe",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/dedupe"
+  },
+  {
     "repo_key": "devopshq/artifactory",
     "description": "dohq-artifactory: a Python client for Artifactory",
     "license": "MIT",
@@ -306,6 +416,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1150-devopshq-artifactory",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/artifactory"
+  },
+  {
+    "repo_key": "donchitos/claude-code-game-studios",
+    "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+    "license": "MIT",
+    "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+    "developer_url": "https://developer.bdsg.vn/BDSG/Claude-Code-Game-Studios",
+    "source_url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0108-donchitos-claude-code-game-studios",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/claude-code-game-studios"
   },
   {
     "repo_key": "drduh/macos-security-and-privacy-guide",
@@ -350,6 +471,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1065-eltonlaw-impyute",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/impyute"
+  },
+  {
+    "repo_key": "eragonj/trip.js",
+    "description": "🚀 Trip.js is a plugin that can help you customize a tutorial trip easily with more flexibilities.",
+    "license": "MIT",
+    "commit": "6c5338fb486a99370de2b33a5242473d60b1faba",
+    "developer_url": "https://developer.bdsg.vn/BDSG/Trip.js",
+    "source_url": "https://github.com/EragonJ/Trip.js",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1284-eragonj-trip.js",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/trip-js"
   },
   {
     "repo_key": "fitzhavey/vue-json-tree-view",
@@ -405,6 +537,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1300-fstirlitz-luaparse",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/luaparse"
+  },
+  {
+    "repo_key": "giotiskl/filterizr",
+    "description": ":sparkles: Filterizr is a JavaScript library that sorts, shuffles and filters responsive galleries using CSS3 transitions :sparkles:",
+    "license": "MIT",
+    "commit": "5455dcd06212e7c3e5c3dc25b6aeefa00b72c8d4",
+    "developer_url": "https://developer.bdsg.vn/BDSG/filterizr",
+    "source_url": "https://github.com/giotiskl/filterizr",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1291-giotiskl-filterizr",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/filterizr"
   },
   {
     "repo_key": "go-aah/aah",
@@ -506,6 +649,17 @@
     "software_url": "https://bdsg.vn/software/halfmoon"
   },
   {
+    "repo_key": "iamkun/dayjs",
+    "description": "⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API",
+    "license": "MIT",
+    "commit": "5dbb6d880be9b4e86d34e5d8272776db3374f70b",
+    "developer_url": "https://developer.bdsg.vn/BDSG/dayjs",
+    "source_url": "https://github.com/iamkun/dayjs",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0513-iamkun-dayjs",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/dayjs"
+  },
+  {
     "repo_key": "icecreamyou/mainloop.js",
     "description": "Provides a well-constructed main loop useful for JavaScript games and other animated or time-dependent applications.",
     "license": "MIT",
@@ -526,6 +680,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1219-iddm-thread-priority",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/thread-priority"
+  },
+  {
+    "repo_key": "image-rs/imageproc",
+    "description": "Image processing operations",
+    "license": "MIT",
+    "commit": "f28465ed1dcf35c55f9a7ebf2b22033bed168354",
+    "developer_url": "https://developer.bdsg.vn/BDSG/imageproc",
+    "source_url": "https://github.com/image-rs/imageproc",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1169-image-rs-imageproc",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/imageproc"
   },
   {
     "repo_key": "impress/impress.js",
@@ -572,6 +737,17 @@
     "software_url": "https://bdsg.vn/software/node"
   },
   {
+    "repo_key": "jacobbogers/librmath.js",
+    "description": "This R statistical nmath module re-created in typescript/javascript and handwritten webassembly.",
+    "license": "MIT",
+    "commit": "9287d6f8614ed56101f83c0866520c5aa5803e23",
+    "developer_url": "https://developer.bdsg.vn/BDSG/libRmath.js",
+    "source_url": "https://github.com/jacobbogers/libRmath.js",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1057-jacobbogers-librmath.js",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/librmath-js"
+  },
+  {
     "repo_key": "jakeswenson/notion",
     "description": "Notion Offical API client library for rust",
     "license": "MIT",
@@ -583,6 +759,17 @@
     "software_url": "https://bdsg.vn/software/notion"
   },
   {
+    "repo_key": "jerosoler/drawflow",
+    "description": "Simple flow library 🖥️🖱️",
+    "license": "MIT",
+    "commit": "ef8a88cdfbf2010cc0b641b94278be6db413938b",
+    "developer_url": "https://developer.bdsg.vn/BDSG/Drawflow",
+    "source_url": "https://github.com/jerosoler/Drawflow",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1243-jerosoler-drawflow",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/drawflow"
+  },
+  {
     "repo_key": "jithurjacob/windows-10-toast-notifications",
     "description": "Python library to display Windows 10 Toast Notifications",
     "license": "MIT",
@@ -592,6 +779,39 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1103-jithurjacob-windows-10-toast-notifications",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/windows-10-toast-notifications"
+  },
+  {
+    "repo_key": "jnmetacode/agency-agents-zh",
+    "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
+    "license": "MIT",
+    "commit": "d95ccb836e58cca4b2577abcec3275393fe05ccd",
+    "developer_url": "https://developer.bdsg.vn/BDSG/agency-agents-zh",
+    "source_url": "https://github.com/jnMetaCode/agency-agents-zh",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0152-jnmetacode-agency-agents-zh",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/agency-agents-zh"
+  },
+  {
+    "repo_key": "js-sdsl/js-sdsl",
+    "description": "A javascript standard data structure library which benchmark against C++ STL.",
+    "license": "MIT",
+    "commit": "c97cd68dd025c9d266d6073f59b75b704409a65f",
+    "developer_url": "https://developer.bdsg.vn/BDSG/js-sdsl",
+    "source_url": "https://github.com/js-sdsl/js-sdsl",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1281-js-sdsl-js-sdsl",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/js-sdsl"
+  },
+  {
+    "repo_key": "jsuites/jsuites",
+    "description": "jSuites is a collection of lightweight common required javascript web components. It is composed of fully responsive vanilla plugins to help you bring the best user experience to your projects, independent of the platform. Same JS codebase across different platforms.",
+    "license": "MIT",
+    "commit": "d01678b8b3cfd054ddf549a5067524f77261498b",
+    "developer_url": "https://developer.bdsg.vn/BDSG/jsuites",
+    "source_url": "https://github.com/jsuites/jsuites",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1299-jsuites-jsuites",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/jsuites"
   },
   {
     "repo_key": "karpathy/nanogpt",
@@ -671,6 +891,17 @@
     "software_url": "https://bdsg.vn/software/google-calendar-simple-api"
   },
   {
+    "repo_key": "labstack/echo",
+    "description": "High performance, minimalist Go web framework",
+    "license": "MIT",
+    "commit": "207d69645f7c30977d507021d4cf68d604fdaca1",
+    "developer_url": "https://developer.bdsg.vn/BDSG/echo",
+    "source_url": "https://github.com/labstack/echo",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0755-labstack-echo",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/echo"
+  },
+  {
     "repo_key": "leonardomso/33-js-concepts",
     "description": "📜 33 JavaScript concepts every developer should know.",
     "license": "MIT",
@@ -702,6 +933,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1209-lonng-lua-rs",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/lua-rs"
+  },
+  {
+    "repo_key": "luciopaiva/heapify",
+    "description": "The fastest JavaScript priority queue out there. Zero dependencies.",
+    "license": "MIT",
+    "commit": "ef4a3b6f81e03113a41b54396d0ebdb8258103ae",
+    "developer_url": "https://developer.bdsg.vn/BDSG/heapify",
+    "source_url": "https://github.com/luciopaiva/heapify",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1286-luciopaiva-heapify",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/heapify"
   },
   {
     "repo_key": "mamunhpath/josh.js",
@@ -825,6 +1067,17 @@
     "software_url": null
   },
   {
+    "repo_key": "niu-grandpa/rabbit-ui",
+    "description": "基于原生HTML的 Javascript UI 组件库",
+    "license": "MIT",
+    "commit": "93164adfa7dceeaf3975011d8ae188a38e95f8b3",
+    "developer_url": "https://developer.bdsg.vn/BDSG/rabbit-ui",
+    "source_url": "https://github.com/niu-grandpa/rabbit-ui",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1303-niu-grandpa-rabbit-ui",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/rabbit-ui"
+  },
+  {
     "repo_key": "nvbn/thefuck",
     "description": "Magnificent app which corrects your previous console command.",
     "license": "MIT",
@@ -924,6 +1177,17 @@
     "software_url": "https://bdsg.vn/software/sound"
   },
   {
+    "repo_key": "pmndrs/zustand",
+    "description": "🐻 Bear necessities for state management in React",
+    "license": "MIT",
+    "commit": "6fd8b3920fcfeab8d3b977db40e548ff66e5264b",
+    "developer_url": "https://developer.bdsg.vn/BDSG/zustand",
+    "source_url": "https://github.com/pmndrs/zustand",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0440-pmndrs-zustand",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/zustand"
+  },
+  {
     "repo_key": "poteto/hiring-without-whiteboards",
     "description": "⭐️  Companies that don't have a broken hiring process",
     "license": "MIT",
@@ -1001,6 +1265,17 @@
     "software_url": "https://bdsg.vn/software/sudoku-js"
   },
   {
+    "repo_key": "romancitodev/cargo-pretty",
+    "description": "A cargo build wrapper with a live, animated status view",
+    "license": "MIT",
+    "commit": "a0384545b2ba49d55a7b111b74e97f7dff530278",
+    "developer_url": "https://developer.bdsg.vn/BDSG/cargo-pretty",
+    "source_url": "https://github.com/romancitodev/cargo-pretty",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1187-romancitodev-cargo-pretty",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/cargo-pretty"
+  },
+  {
     "repo_key": "rrrodzilla/rusty_paseto",
     "description": "A type-driven, ergonomic RUST implementation of the PASETO protocol for secure stateless tokens.",
     "license": "MIT",
@@ -1056,6 +1331,28 @@
     "software_url": "https://bdsg.vn/software/oimophysics"
   },
   {
+    "repo_key": "sepandhaghighi/art",
+    "description": "🎨 ASCII art library for Python",
+    "license": "MIT",
+    "commit": "3917a898faeb7490d3043a1158b13a5d9b51e273",
+    "developer_url": "https://developer.bdsg.vn/BDSG/art",
+    "source_url": "https://github.com/sepandhaghighi/art",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1080-sepandhaghighi-art",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/art"
+  },
+  {
+    "repo_key": "shareai-lab/learn-claude-code",
+    "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+    "license": "MIT",
+    "commit": "448c75bb596917ad196cc1fb7558f459c5c50fdd",
+    "developer_url": "https://developer.bdsg.vn/BDSG/learn-claude-code",
+    "source_url": "https://github.com/shareAI-lab/learn-claude-code",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0324-shareai-lab-learn-claude-code",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/learn-claude-code"
+  },
+  {
     "repo_key": "shisoftresearch/bifrost",
     "description": "Pure rust building block for distributed systems",
     "license": "MIT",
@@ -1076,6 +1373,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1249-simonwep-viselect",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/viselect"
+  },
+  {
+    "repo_key": "sinatra/sinatra",
+    "description": "Classy web-development dressed in a DSL (official / canonical repo)",
+    "license": "MIT",
+    "commit": "2e3f79139154b8bfdaad7ad516f35dcb0e70446a",
+    "developer_url": "https://developer.bdsg.vn/BDSG/sinatra",
+    "source_url": "https://github.com/sinatra/sinatra",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1321-sinatra-sinatra",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/sinatra"
   },
   {
     "repo_key": "sirfz/tesserocr",
@@ -1155,6 +1463,17 @@
     "software_url": "https://bdsg.vn/software/swiftyjson"
   },
   {
+    "repo_key": "thinker3197/progressively",
+    "description": "A JavaScript library to load images progressively 🌇",
+    "license": "MIT",
+    "commit": "9aea32f73bb27828b1c3a7832bfb3035d52c0c60",
+    "developer_url": "https://developer.bdsg.vn/BDSG/progressively",
+    "source_url": "https://github.com/thinker3197/progressively",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1288-thinker3197-progressively",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/progressively"
+  },
+  {
     "repo_key": "thombashi/pathvalidate",
     "description": "A Python library to sanitize/validate a string such as filenames/file-paths/etc.",
     "license": "MIT",
@@ -1197,6 +1516,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0514-type-challenges-type-challenges",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/type-challenges"
+  },
+  {
+    "repo_key": "typestack/routing-controllers",
+    "description": "Create structured, declarative and beautifully organized class-based controllers with heavy decorators usage in Express / Koa using TypeScript and Routing Controllers Framework.",
+    "license": "MIT",
+    "commit": "bf6fbfdc7fa5d4cd7d72eca8e5846b888ea58572",
+    "developer_url": "https://developer.bdsg.vn/BDSG/routing-controllers",
+    "source_url": "https://github.com/typestack/routing-controllers",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1332-typestack-routing-controllers",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/routing-controllers"
   },
   {
     "repo_key": "typicode/json-server",

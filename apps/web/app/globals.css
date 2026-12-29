@@ -905,3 +905,5 @@ details.more summary::-webkit-details-marker{display:none}
 .bdsg-source-list a:hover{text-decoration:underline}
 
 .bdsg-source-list>li{display:block}.bdsg-source-list>li>h2,.bdsg-source-list>li>p{display:block}.bdsg-source-list>li>nav{margin-top:10px}
+
+.bdsg-source-list>li{scroll-margin-top:16px}.bdsg-source-list>li:target{outline:2px solid var(--accent);outline-offset:2px}.bdsg-source-anchor{display:inline-block;color:var(--accent);font-size:.9em;padding:0 5px;vertical-align:baseline}
