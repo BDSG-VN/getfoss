@@ -1,6 +1,7 @@
 "use client";
 import Link from "@/components/Link";
-import { useBarePath } from "@/lib/useLocale";
+import { useBarePath, useLocale } from "@/lib/useLocale";
+import { sourceIndexUi } from "@/lib/bdsg-source-index-ui";
 import { useState } from "react";
 import { Icon } from "./Icon";
 
@@ -20,6 +21,7 @@ const ITEMS = [
 
 export function Sidebar() {
   const path = useBarePath();
+  const sourceLabel = sourceIndexUi(useLocale())[0];
   const [mob, setMob] = useState(path.startsWith("/platform/android") || path.startsWith("/platform/ios"));
   const on = (p: string) => path === p;
   return (
@@ -50,6 +52,7 @@ export function Sidebar() {
             <Icon n={it.icon} /><span className="lbl">{it.label}</span>
           </Link>
         ))}
+        <Link href="/source-repositories" className={"nav-i" + (on("/source-repositories") ? " active" : "")} aria-current={on("/source-repositories")?"page":undefined} aria-label={sourceLabel}><Icon n="code" /><span className="lbl" translate="no">{sourceLabel}</span></Link>
         <Link href="/categories" className={"nav-i" + (on("/categories") ? " active" : "")}><Icon n="fa-list" /><span className="lbl">Categories</span></Link>
 
 

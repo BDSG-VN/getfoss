@@ -7,6 +7,7 @@ import { Icon } from "./Icon";
 import { LanguagePicker } from "./LanguagePicker";
 import { useBarePath, useLocale } from "@/lib/useLocale";
 import { withLocale } from "@/lib/i18n";
+import { sourceIndexUi } from "@/lib/bdsg-source-index-ui";
 
 export function MobileNav() {
   const path = useBarePath();
@@ -57,6 +58,7 @@ export function MobileNav() {
 
 
 
+              <Link href="/source-repositories" translate="no">{sourceIndexUi(locale)[0]}</Link>
               <Link href="/command-line">Command-line tools</Link>
               <Link href="/agent-skills">AI agent skills</Link>
               <Link href="/about">About GetFoss</Link>
