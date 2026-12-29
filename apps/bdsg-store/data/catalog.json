@@ -21696,7 +21696,7 @@
       "key": "iamlukethedev/claw3d",
       "repo": "iamlukethedev/Claw3D",
       "name": "Claw3D",
-      "summary": "Linux source-only at publisher commit 51337f7f250459af61a7cf92b7b0015d59faed5c: isolated Forky build and WebKit 3D demo with three synthetic agents passed; real gateway pairing pending; no official prebuilt or signed package.",
+      "summary": "Claw3D workspace for OpenClaw agents, Linux source-only at publisher commit 51337f7f250459af61a7cf92b7b0015d59faed5c: isolated Forky build and WebKit 3D demo with three synthetic agents passed; real gateway pairing pending; no official prebuilt or signed package.",
       "license": "MIT",
       "platforms": [
         "linux"
@@ -21713,7 +21713,7 @@
       "forkUrl": null,
       "nativeDetailUrl": "/vi/app/iamlukethedev/Claw3D",
       "nativePlatformEvidence": "Exact isolated Forky evidence, Linux browse only; not a BDSG OS signed or standalone package",
-      "compatibilityNote": "Linux source-only at publisher commit 51337f7f250459af61a7cf92b7b0015d59faed5c: isolated Forky build and WebKit 3D demo with three synthetic agents passed; real gateway pairing pending; no official prebuilt or signed package."
+      "compatibilityNote": "Claw3D workspace for OpenClaw agents, Linux source-only at publisher commit 51337f7f250459af61a7cf92b7b0015d59faed5c: isolated Forky build and WebKit 3D demo with three synthetic agents passed; real gateway pairing pending; no official prebuilt or signed package."
     },
     {
       "key": "icsharpcode/ilspy",
