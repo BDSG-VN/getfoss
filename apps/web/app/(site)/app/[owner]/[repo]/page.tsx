@@ -216,7 +216,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
         <aside className="col">
           <section className="card pad o2">
             <dl className="spec">
-              <dt>Version</dt><dd>{release?.tag ?? (["apache/zookeeper","apache/shardingsphere","apache/flink","apache/rocketmq","apache/skywalking","apache/doris","apache/spark","apache/apisix","apache/airflow","apache/incubator-seata","apache/ofbiz-framework","etcd-io/etcd","keycloak/keycloak","k3s-io/k3s","kubernetes/minikube","jupyterlab/jupyterlab","opentofu/opentofu","valkey-io/valkey","milvus-io/milvus","vllm-project/vllm","ray-project/ray"].includes(app.fullName.toLowerCase()) && app.version ? `${app.version} (publisher documentation; no verified installer)` : "—")}</dd>
+              <dt>Version</dt><dd>{release?.tag ?? (["apache/zookeeper","apache/shardingsphere","apache/flink","apache/rocketmq","apache/skywalking","apache/doris","apache/spark","apache/apisix","apache/airflow","apache/incubator-seata","apache/ofbiz-framework","etcd-io/etcd","keycloak/keycloak","k3s-io/k3s","kubernetes/minikube","jupyterlab/jupyterlab","opentofu/opentofu","valkey-io/valkey","milvus-io/milvus","vllm-project/vllm","ray-project/ray","openhpc/ohpc","telegrammessenger/telegram-android"].includes(app.fullName.toLowerCase()) && app.version ? `${app.version} ${app.fullName.toLowerCase()==="telegrammessenger/telegram-android"?"(publisher channel observed 2026-12-30; latest APK may change)":"(publisher documentation; no verified installer)"}` : "—")}</dd>
               <dt>{cats.length > 1 ? "Categories" : "Category"}</dt>
               <dd>{cats.map((c, i) => <span key={c}>{i > 0 && ", "}<Link className="link" href={`/category/${c}`}>{CATEGORIES[c].label}</Link></span>)}</dd>
               <dt>Developer</dt><dd><Link className="link" href={`/developer/${app.owner}`}>{app.owner}</Link></dd>
@@ -254,7 +254,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                 <Icon n="android" size={18} />Get it on Google Play
               </a>
             )}
-            {publisherInstallPage(app.fullName)&&<a className="btn-2" href={publisherInstallPage(app.fullName)} target="_blank" rel="noopener noreferrer">Official publisher installation page</a>}{publisherDistribution(app.fullName)&&<a className="btn-2" href={publisherDistribution(app.fullName)} target="_blank" rel="noopener noreferrer">Official publisher downloads</a>}{!held && release && <ReleasesModal repo={app.fullName} repoUrl={app.url} />}
+            {app.fullName.toLowerCase()==="telegrammessenger/telegram-android"&&<a className="btn-2" href="https://t.me/TAndroidAPK/535" target="_blank" rel="noopener noreferrer">Official publisher release notice (13.4.6)</a>}{publisherInstallPage(app.fullName)&&<a className="btn-2" href={publisherInstallPage(app.fullName)} target="_blank" rel="noopener noreferrer">Official publisher installation page</a>}{publisherDistribution(app.fullName)&&<a className="btn-2" href={publisherDistribution(app.fullName)} target="_blank" rel="noopener noreferrer">Official publisher downloads</a>}{!held && release && <ReleasesModal repo={app.fullName} repoUrl={app.url} />}
             <div className="safe"><Icon n="shield" size={22} /><span>{app.license ? `Open source · license ${app.license}` : "The code is public, but we found no license file. Without one you may not have the right to reuse or share it. Ask the developer first."}</span></div>
           </section>
 

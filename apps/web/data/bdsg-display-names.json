@@ -106,5 +106,7 @@
   "valkey-io/valkey": "Valkey® data server",
   "milvus-io/milvus": "Milvus® vector database",
   "vllm-project/vllm": "vLLM® inference server",
-  "ray-project/ray": "Ray® compute cluster"
+  "ray-project/ray": "Ray® compute cluster",
+  "openhpc/ohpc": "OpenHPC™ cluster software stack",
+  "telegrammessenger/telegram-android": "Telegram for Android"
 }

@@ -33,6 +33,7 @@ const homes: Readonly<Record<string, string>> = Object.freeze({
   "/publisher-icons/apache-superset.svg": "https://superset.apache.org/",
   "/publisher-icons/goharbor-harbor.png": "https://goharbor.io/",
   "/publisher-icons/apache-hertzbeat.svg": "https://hertzbeat.apache.org/",
+  "/publisher-icons/openhpc-ohpc.svg": "https://openhpc.community/",
 });
 export function restrictedPublisherHome(icon?: string): string | undefined {
   return icon ? homes[icon] : undefined;

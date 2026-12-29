@@ -6069,5 +6069,53 @@
     "icon": "/publisher-icons/ray-project-ray.svg",
     "sourceOnly": true,
     "catalogSource": "BDSG_OFFICIAL_SERVER_DOCUMENTATION_VERIFIED"
+  },
+  {
+    "owner": "openhpc",
+    "name": "ohpc",
+    "fullName": "openhpc/ohpc",
+    "description": "Linux high-performance computing cluster software stack. Publisher 4.2 and 3.7 release tracks target different distributions; choose the compatible package repositories and installation guide. Bootstrap repository RPM is not a full platform installer. Official publisher documentation, not a verified direct download. Publisher mark belongs to The Linux Foundation; BDSG is independent and not affiliated or endorsed.",
+    "stars": 1012,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "linux",
+      "self-hosting",
+      "hpc"
+    ],
+    "avatar": "",
+    "language": null,
+    "homepage": "https://openhpc.community/downloads/",
+    "url": "https://github.com/openhpc/ohpc",
+    "pushedAt": "",
+    "version": "4.2 / 3.7",
+    "downloads": {},
+    "icon": "/publisher-icons/openhpc-ohpc.svg",
+    "sourceOnly": true,
+    "catalogSource": "BDSG_OFFICIAL_PUBLISHER_DOCUMENTATION_VERIFIED"
+  },
+  {
+    "owner": "TelegramMessenger",
+    "name": "Telegram-Android",
+    "fullName": "telegrammessenger/telegram-android",
+    "description": "Official Telegram Android messaging client source and publisher website. Official release channel listed 13.4.6 (7421) on 2026-12-30; the publisher latest APK is mutable and may change. Publisher download page and official release notice are external links, not an immutable BDSG-verified installer, signature or checksum. Telegram press artwork identifies the publisher; BDSG is independent and not affiliated or endorsed.",
+    "stars": 30853,
+    "forks": 0,
+    "license": "GPL-2.0",
+    "topics": [
+      "android",
+      "messaging",
+      "communication"
+    ],
+    "avatar": "",
+    "language": "Java",
+    "homepage": "https://telegram.org/android",
+    "url": "https://github.com/TelegramMessenger/Telegram-Android",
+    "pushedAt": "",
+    "version": "13.4.6 (7421)",
+    "downloads": {},
+    "icon": "/publisher-icons/telegrammessenger-telegram-android.png",
+    "sourceOnly": true,
+    "catalogSource": "BDSG_OFFICIAL_PUBLISHER_DOCUMENTATION_VERIFIED"
   }
 ]

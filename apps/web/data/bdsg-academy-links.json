@@ -1228,5 +1228,15 @@
     "url": "https://bdsgacademy.bdsg.vn/home/course/ray-l%E1%BA%ADp-tr%C3%ACnh-python-song-song-task-actor-v%C3%A0-pipeline-x%E1%BB%AD-l%C3%BD-ai/87",
     "title": "Ray – Lập trình Python song song, task, actor và pipeline xử lý AI",
     "state": "learnable"
+  },
+  "openhpc/ohpc": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1028-openhpc-ohpc",
+    "title": "OpenHPC: Khám phá tổ chức gói môi trường tính toán cụm",
+    "state": "forthcoming"
+  },
+  "telegrammessenger/telegram-android": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0802-telegrammessenger-telegram-android",
+    "title": "Telegram Android: Đọc kiến trúc client nhắn tin Android",
+    "state": "forthcoming"
   }
 }

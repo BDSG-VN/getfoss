@@ -22,6 +22,39 @@
     "software_url": "https://bdsg.vn/software/colima"
   },
   {
+    "repo_key": "acro5piano/typed-graphqlify",
+    "description": "Build Typed GraphQL Queries in TypeScript without the code generation",
+    "license": "MIT",
+    "commit": "e511013f8635548ed6a4040f8ac8a2d0cc06119d",
+    "developer_url": "https://developer.bdsg.vn/BDSG/typed-graphqlify",
+    "source_url": "https://github.com/acro5piano/typed-graphqlify",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1289-acro5piano-typed-graphqlify",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/typed-graphqlify"
+  },
+  {
+    "repo_key": "airbnb/javascript",
+    "description": "JavaScript Style Guide",
+    "license": "MIT",
+    "commit": "8ed19247bef145e3cc41b24a02dd1fe6d9b5e681",
+    "developer_url": "https://developer.bdsg.vn/BDSG/javascript",
+    "source_url": "https://github.com/airbnb/javascript",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0229-airbnb-javascript",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/javascript"
+  },
+  {
+    "repo_key": "alan-turing-institute/clevercsv",
+    "description": "CleverCSV is a Python package for handling messy CSV files. It provides a drop-in replacement for the builtin CSV module with improved dialect detection, and comes with a handy command line application for working with CSV files.",
+    "license": "MIT",
+    "commit": "32063f1d41faf27368691bafaaf3f099d1978a9d",
+    "developer_url": "https://developer.bdsg.vn/BDSG/CleverCSV",
+    "source_url": "https://github.com/alan-turing-institute/CleverCSV",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1090-alan-turing-institute-clevercsv",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/clevercsv"
+  },
+  {
     "repo_key": "algorithm-visualizer/algorithm-visualizer",
     "description": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
     "license": "MIT",
@@ -44,6 +77,17 @@
     "software_url": "https://bdsg.vn/software/flowy"
   },
   {
+    "repo_key": "anhosh/egui_dock",
+    "description": "Docking support for egui – an immediate-mode GUI library for Rust",
+    "license": "MIT",
+    "commit": "6b5fb2e52d0f4708d35395321c0a6d1609bb2325",
+    "developer_url": "https://developer.bdsg.vn/BDSG/egui_dock",
+    "source_url": "https://github.com/anhosh/egui_dock",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1175-anhosh-egui_dock",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/egui-dock"
+  },
+  {
     "repo_key": "apvarun/toastify-js",
     "description": "Pure JavaScript library for better notification messages",
     "license": "MIT",
@@ -53,6 +97,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1252-apvarun-toastify-js",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/toastify-js"
+  },
+  {
+    "repo_key": "arthurspk/guiadofrontend",
+    "description": "Guia de Front-end: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.",
+    "license": "MIT",
+    "commit": "61a2c6ee85d43f5c8ae2e7f98650f4e0cf966072",
+    "developer_url": "https://developer.bdsg.vn/BDSG/guiadofrontend",
+    "source_url": "https://github.com/arthurspk/guiadofrontend",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1251-arthurspk-guiadofrontend",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/guiadofrontend"
   },
   {
     "repo_key": "ashishpatel26/500-ai-agents-projects",
@@ -152,6 +207,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1014-bshoshany-thread-pool",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/thread-pool"
+  },
+  {
+    "repo_key": "cdgriffith/box",
+    "description": "Python dictionaries with advanced dot notation access",
+    "license": "MIT",
+    "commit": "ee7d668d0c0f3eae58b6d110e85c7d994ce0dd48",
+    "developer_url": "https://developer.bdsg.vn/BDSG/Box",
+    "source_url": "https://github.com/cdgriffith/Box",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1077-cdgriffith-box",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/box"
   },
   {
     "repo_key": "chartjs/chartjs-chart-financial",
@@ -286,6 +352,17 @@
     "software_url": "https://bdsg.vn/software/impyute"
   },
   {
+    "repo_key": "fitzhavey/vue-json-tree-view",
+    "description": "A JSON Tree View Component for Vue.js",
+    "license": "MIT",
+    "commit": "49ef1196b20015793198fa07fc249d7f72f95b89",
+    "developer_url": "https://developer.bdsg.vn/BDSG/vue-json-tree-view",
+    "source_url": "https://github.com/fitzhavey/vue-json-tree-view",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1305-fitzhavey-vue-json-tree-view",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/vue-json-tree-view"
+  },
+  {
     "repo_key": "flamego/flamego",
     "description": "The modular Go framework for composable systems",
     "license": "MIT",
@@ -308,6 +385,28 @@
     "software_url": "https://bdsg.vn/software/arangors"
   },
   {
+    "repo_key": "formvuelate/formvuelate",
+    "description": "Dynamic schema-based form rendering for VueJS",
+    "license": "MIT",
+    "commit": "4512d393aaba1e201d8ca1becfe6ea454cd63a85",
+    "developer_url": "https://developer.bdsg.vn/BDSG/formvuelate",
+    "source_url": "https://github.com/formvuelate/formvuelate",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1308-formvuelate-formvuelate",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/formvuelate"
+  },
+  {
+    "repo_key": "fstirlitz/luaparse",
+    "description": "A Lua parser written in JavaScript",
+    "license": "MIT",
+    "commit": "0f525b152516bc8afa34564de2423b039aa83bc1",
+    "developer_url": "https://developer.bdsg.vn/BDSG/luaparse",
+    "source_url": "https://github.com/fstirlitz/luaparse",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1300-fstirlitz-luaparse",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/luaparse"
+  },
+  {
     "repo_key": "go-aah/aah",
     "description": "A secure, flexible, rapid Go web framework",
     "license": "MIT",
@@ -317,6 +416,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1378-go-aah-aah",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/aah"
+  },
+  {
+    "repo_key": "go-gorm/gorm",
+    "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+    "license": "MIT",
+    "commit": "ead4e04ba7c6a49654649131e587133b1d9f3eca",
+    "developer_url": "https://developer.bdsg.vn/BDSG/gorm",
+    "source_url": "https://github.com/go-gorm/gorm",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0625-go-gorm-gorm",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/gorm"
   },
   {
     "repo_key": "goodmami/wn",
@@ -352,6 +462,39 @@
     "software_url": "https://bdsg.vn/software/ta-rs"
   },
   {
+    "repo_key": "grimmdude/midiplayerjs",
+    "description": "♬ MIDI parser & player engine for browser or Node.  As a parser converts MIDI events into JSON.  Works well with single or multitrack MIDI files.",
+    "license": "MIT",
+    "commit": "f29afde872f8d715c992608d8cce1404d7be8953",
+    "developer_url": "https://developer.bdsg.vn/BDSG/MidiPlayerJS",
+    "source_url": "https://github.com/grimmdude/MidiPlayerJS",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1313-grimmdude-midiplayerjs",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/midiplayerjs"
+  },
+  {
+    "repo_key": "grimmdude/midiwriterjs",
+    "description": "♬ A JavaScript library which provides an API for programmatically generating and creating expressive multi-track MIDI files and JSON.",
+    "license": "MIT",
+    "commit": "f210a0b6c9470bc0987c1adede160bed6e313de9",
+    "developer_url": "https://developer.bdsg.vn/BDSG/MidiWriterJS",
+    "source_url": "https://github.com/grimmdude/MidiWriterJS",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1294-grimmdude-midiwriterjs",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/midiwriterjs"
+  },
+  {
+    "repo_key": "grych/drab",
+    "description": "Remote controlled frontend framework for Phoenix.",
+    "license": "MIT",
+    "commit": "27132d9be7b9755359af5b8c9022073441ea2009",
+    "developer_url": "https://developer.bdsg.vn/BDSG/drab",
+    "source_url": "https://github.com/grych/drab",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1373-grych-drab",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/drab"
+  },
+  {
     "repo_key": "halfmoonui/halfmoon",
     "description": "Halfmoon is a highly customizable, drop-in Bootstrap replacement. It comes with three built-in core themes, with dark mode support for all themes and components.",
     "license": "MIT",
@@ -385,6 +528,17 @@
     "software_url": "https://bdsg.vn/software/thread-priority"
   },
   {
+    "repo_key": "impress/impress.js",
+    "description": "It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com.",
+    "license": "MIT",
+    "commit": "b44b9694b41fd2c076c3d1ad7a0c3e0cea9eb262",
+    "developer_url": "https://developer.bdsg.vn/BDSG/impress.js",
+    "source_url": "https://github.com/impress/impress.js",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0659-impress-impress.js",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/impress-js"
+  },
+  {
     "repo_key": "ines/termynal",
     "description": "⬛️ Lightweight and modern terminal animations using async/await",
     "license": "MIT",
@@ -394,6 +548,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1255-ines-termynal",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/termynal"
+  },
+  {
+    "repo_key": "infinitered/solidarity",
+    "description": "Solidarity is an environment checker for project dependencies across multiple machines.",
+    "license": "MIT",
+    "commit": "e020420607c2c4baaa7eead062e85b148748b586",
+    "developer_url": "https://developer.bdsg.vn/BDSG/solidarity",
+    "source_url": "https://github.com/infinitered/solidarity",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1290-infinitered-solidarity",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/solidarity"
   },
   {
     "repo_key": "inkonchain/node",
@@ -440,6 +605,17 @@
     "software_url": "https://bdsg.vn/software/nanogpt"
   },
   {
+    "repo_key": "keats/tera",
+    "description": "A template engine for Rust based on Jinja2/Django",
+    "license": "MIT",
+    "commit": "bc776c21670b4fc10da6bf18bcccd119cb05cc7b",
+    "developer_url": "https://developer.bdsg.vn/BDSG/tera",
+    "source_url": "https://github.com/Keats/tera",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1153-keats-tera",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/tera"
+  },
+  {
     "repo_key": "kemalcr/kemal",
     "description": "Fast, Effective, Simple Web Framework",
     "license": "MIT",
@@ -462,6 +638,17 @@
     "software_url": "https://bdsg.vn/software/rbloom"
   },
   {
+    "repo_key": "koding/kite",
+    "description": "Micro-service framework in Go",
+    "license": "MIT",
+    "commit": "baa1a54919e3035417f7571dd46005e91afe8abe",
+    "developer_url": "https://developer.bdsg.vn/BDSG/kite",
+    "source_url": "https://github.com/koding/kite",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1339-koding-kite",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/kite"
+  },
+  {
     "repo_key": "kornelski/dupe-krill",
     "description": "A fast file deduplicator",
     "license": "MIT",
@@ -482,6 +669,28 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1114-kuzmoyev-google-calendar-simple-api",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/google-calendar-simple-api"
+  },
+  {
+    "repo_key": "leonardomso/33-js-concepts",
+    "description": "📜 33 JavaScript concepts every developer should know.",
+    "license": "MIT",
+    "commit": "16d0d95c02b19df6a8c841f1a0012d7b7367a340",
+    "developer_url": "https://developer.bdsg.vn/BDSG/33-js-concepts",
+    "source_url": "https://github.com/leonardomso/33-js-concepts",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0390-leonardomso-33-js-concepts",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/33-js-concepts"
+  },
+  {
+    "repo_key": "light-city/cplusplusthings",
+    "description": "C++那些事 (Stories About C++) — Systematic Modern C++11/14/17/20/23, GCC STL Internals, Concurrency, Idioms & Interview Guide (7 Languages)",
+    "license": "MIT",
+    "commit": "46bed7e98f1492ad8ef3d37f0fce9cab71c0c033",
+    "developer_url": "https://developer.bdsg.vn/BDSG/CPlusPlusThings",
+    "source_url": "https://github.com/Light-City/CPlusPlusThings",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0576-light-city-cplusplusthings",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/cplusplusthings"
   },
   {
     "repo_key": "lonng/lua-rs",
@@ -515,6 +724,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0789-mathiasbynens-dotfiles",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/dotfiles"
+  },
+  {
+    "repo_key": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "license": "MIT",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+    "developer_url": "https://developer.bdsg.vn/BDSG/skills",
+    "source_url": "https://github.com/mattpocock/skills",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0201-mattpocock-skills",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/skills"
   },
   {
     "repo_key": "mechanicalsoup/mechanicalsoup",
@@ -605,6 +825,17 @@
     "software_url": null
   },
   {
+    "repo_key": "nvbn/thefuck",
+    "description": "Magnificent app which corrects your previous console command.",
+    "license": "MIT",
+    "commit": "c7e7e1d884d3bb241ea6448f72a989434c2a35ec",
+    "developer_url": "https://developer.bdsg.vn/BDSG/thefuck",
+    "source_url": "https://github.com/nvbn/thefuck",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0279-nvbn-thefuck",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/thefuck"
+  },
+  {
     "repo_key": "nvim-lua/kickstart.nvim",
     "description": "A launch point for your personal nvim configuration",
     "license": "MIT",
@@ -660,6 +891,17 @@
     "software_url": "https://bdsg.vn/software/quart"
   },
   {
+    "repo_key": "panzerdp/voca",
+    "description": "The ultimate JavaScript string library",
+    "license": "MIT",
+    "commit": "64dabcd3eb5e6f0917ee83fb4e7a15cfb9c2e7fa",
+    "developer_url": "https://developer.bdsg.vn/BDSG/voca",
+    "source_url": "https://github.com/panzerdp/voca",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1246-panzerdp-voca",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/voca"
+  },
+  {
     "repo_key": "pavdmyt/yaspin",
     "description": "A lightweight terminal spinner for Python 🎁",
     "license": "MIT",
@@ -669,6 +911,28 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1104-pavdmyt-yaspin",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/yaspin"
+  },
+  {
+    "repo_key": "pixijs/sound",
+    "description": "WebAudio API playback library, with filters. Modern audio playback for modern browsers.",
+    "license": "MIT",
+    "commit": "b059b1d23f0a6fa68591989fbc17f9ed7b9a3523",
+    "developer_url": "https://developer.bdsg.vn/BDSG/sound",
+    "source_url": "https://github.com/pixijs/sound",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1304-pixijs-sound",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/sound"
+  },
+  {
+    "repo_key": "poteto/hiring-without-whiteboards",
+    "description": "⭐️  Companies that don't have a broken hiring process",
+    "license": "MIT",
+    "commit": "085b4af65775b386a2dc434a1774a98ba03a9949",
+    "developer_url": "https://developer.bdsg.vn/BDSG/hiring-without-whiteboards",
+    "source_url": "https://github.com/poteto/hiring-without-whiteboards",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0464-poteto-hiring-without-whiteboards",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/hiring-without-whiteboards"
   },
   {
     "repo_key": "pr0ger/pyapns2",
@@ -704,6 +968,28 @@
     "software_url": "https://bdsg.vn/software/pageswitch"
   },
   {
+    "repo_key": "qwertyquerty/pypresence",
+    "description": "A complete Discord IPC and Rich Presence wrapper library in Python!",
+    "license": "MIT",
+    "commit": "e941a582d0aa920d5e51301fbc9744d6ab4a9603",
+    "developer_url": "https://developer.bdsg.vn/BDSG/pypresence",
+    "source_url": "https://github.com/qwertyquerty/pypresence",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1113-qwertyquerty-pypresence",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/pypresence"
+  },
+  {
+    "repo_key": "revel/revel",
+    "description": "A high productivity, full-stack web framework for the Go language.",
+    "license": "MIT",
+    "commit": "b053175279547526fe914932716bc313558df4bd",
+    "developer_url": "https://developer.bdsg.vn/BDSG/revel",
+    "source_url": "https://github.com/revel/revel",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1319-revel-revel",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/revel"
+  },
+  {
     "repo_key": "robatron/sudoku.js",
     "description": "A Sudoku puzzle generator and solver JavaScript library",
     "license": "MIT",
@@ -737,6 +1023,17 @@
     "software_url": "https://bdsg.vn/software/hidapi-rs"
   },
   {
+    "repo_key": "rust-lang/rustlings",
+    "description": ":crab: Small exercises to get you used to reading and writing Rust code!",
+    "license": "MIT",
+    "commit": "8815d2ef27c94009dc8d45959d9fdd7518584c34",
+    "developer_url": "https://developer.bdsg.vn/BDSG/rustlings",
+    "source_url": "https://github.com/rust-lang/rustlings",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0401-rust-lang-rustlings",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/rustlings"
+  },
+  {
     "repo_key": "ryanmcdermott/clean-code-javascript",
     "description": "Clean Code concepts adapted for JavaScript",
     "license": "MIT",
@@ -748,6 +1045,17 @@
     "software_url": "https://bdsg.vn/software/clean-code-javascript"
   },
   {
+    "repo_key": "saharan/oimophysics",
+    "description": "A cross-platform 3D physics engine",
+    "license": "MIT",
+    "commit": "5c4681f32e8eaa3916beffef9645e659eae613a9",
+    "developer_url": "https://developer.bdsg.vn/BDSG/OimoPhysics",
+    "source_url": "https://github.com/saharan/OimoPhysics",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1274-saharan-oimophysics",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/oimophysics"
+  },
+  {
     "repo_key": "shisoftresearch/bifrost",
     "description": "Pure rust building block for distributed systems",
     "license": "MIT",
@@ -757,6 +1065,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1214-shisoftresearch-bifrost",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/bifrost"
+  },
+  {
+    "repo_key": "simonwep/viselect",
+    "description": "✨ Viselect - A high performance and lightweight library to add a visual way of selecting elements, just like on your Desktop. Zero dependencies, super small. Support for major frameworks!",
+    "license": "MIT",
+    "commit": "54e2838137f10cc951fb3126da6e21716077404d",
+    "developer_url": "https://developer.bdsg.vn/BDSG/viselect",
+    "source_url": "https://github.com/simonwep/viselect",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1249-simonwep-viselect",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/viselect"
   },
   {
     "repo_key": "sirfz/tesserocr",
@@ -847,6 +1166,50 @@
     "software_url": "https://bdsg.vn/software/pathvalidate"
   },
   {
+    "repo_key": "tuono-labs/tuono",
+    "description": "⚡ Modern fullstack web framework based on Rust and React",
+    "license": "MIT",
+    "commit": "32d7d83d79a242f389832030e11e2751af509f25",
+    "developer_url": "https://developer.bdsg.vn/BDSG/tuono",
+    "source_url": "https://github.com/tuono-labs/tuono",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1366-tuono-labs-tuono",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/tuono"
+  },
+  {
+    "repo_key": "tuskanny/seismic",
+    "description": "Official repository of the Seismic library.",
+    "license": "MIT",
+    "commit": "a39a5a0f47c00d32f89b1f5912d83458352ea214",
+    "developer_url": "https://developer.bdsg.vn/BDSG/seismic",
+    "source_url": "https://github.com/tusKANNy/seismic",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1225-tuskanny-seismic",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/seismic"
+  },
+  {
+    "repo_key": "type-challenges/type-challenges",
+    "description": "Collection of TypeScript type challenges with online judge",
+    "license": "MIT",
+    "commit": "91220864b0cbb84106c3b97e8d116316db2856e7",
+    "developer_url": "https://developer.bdsg.vn/BDSG/type-challenges",
+    "source_url": "https://github.com/type-challenges/type-challenges",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0514-type-challenges-type-challenges",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/type-challenges"
+  },
+  {
+    "repo_key": "typicode/json-server",
+    "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)",
+    "license": "MIT",
+    "commit": "e1c0e35969caf72df65f6f5e394b366d3c81fca9",
+    "developer_url": "https://developer.bdsg.vn/BDSG/json-server",
+    "source_url": "https://github.com/typicode/json-server",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0353-typicode-json-server",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/json-server"
+  },
+  {
     "repo_key": "typicode/lowdb",
     "description": "Simple and fast JSON database",
     "license": "MIT",
@@ -867,6 +1230,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1312-victorqribeiro-radialmenu",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/radialmenu"
+  },
+  {
+    "repo_key": "virattt/ai-hedge-fund",
+    "description": "An AI Hedge Fund Team",
+    "license": "MIT",
+    "commit": "4b9a91e472baa05fe7c6fed0804fee8370b2fdb0",
+    "developer_url": "https://developer.bdsg.vn/BDSG/ai-hedge-fund",
+    "source_url": "https://github.com/virattt/ai-hedge-fund",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0086-virattt-ai-hedge-fund",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/ai-hedge-fund"
   },
   {
     "repo_key": "vladkens/macmon",
@@ -944,6 +1318,17 @@
     "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1307-wouterbulten-kalmanjs",
     "academy_upcoming": true,
     "software_url": "https://bdsg.vn/software/kalmanjs"
+  },
+  {
+    "repo_key": "wyounas/homer",
+    "description": "Homer, a text analyser in Python, can help make your text more clear, simple and useful for your readers.",
+    "license": "MIT",
+    "commit": "8586d908dc0ef349e19815d82281f7e68ce98dbd",
+    "developer_url": "https://developer.bdsg.vn/BDSG/homer",
+    "source_url": "https://github.com/wyounas/homer",
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1116-wyounas-homer",
+    "academy_upcoming": true,
+    "software_url": "https://bdsg.vn/software/homer"
   },
   {
     "repo_key": "zimoliao/scholaraio",

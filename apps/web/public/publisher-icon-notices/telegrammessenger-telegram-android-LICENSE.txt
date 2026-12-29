@@ -1,0 +1,11 @@
+Telegram for Android
+Official publisher art https://telegram.org/file/464001088/1/bI7AJLo7oX4.287931.zip/374fe3b0a59dc60005
+Exact artwork SHA256 f91e9d7c30894cb0f00196581d4cc8867dd1139b2b1455de2c58071103475ca8
+Publisher policy https://telegram.org/press
+Independent BDSG catalog; not affiliated or endorsed. Art only identifies and links original publisher.
+Pinned root source license GPL-2.0: https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/LICENSE
+Root license SHA256 8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643
+Pinned source commit 4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7
+Publisher documentation https://telegram.org/android
+Publisher version announcement independent of source commit.
+Official release notice https://t.me/TAndroidAPK/535 ; publisher listed 13.4.6 (7421) checked 2026-12-30. Latest APK HTTP HEAD 200, 98,112,194 bytes at observation, mutable URL; not pinned/immutable and no checksum or signature proof. No binary fetched or installed. Press archive SHA256 8b1924b30790b3557cd1a76c4028403035dae386f282aaa3d741c5bc5a03d8a7.

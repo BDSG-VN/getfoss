@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "openhpc/ohpc",
+    "app_title": "OpenHPC™ cluster software stack",
+    "version": "4.2 / 3.7",
+    "source_commit": "4c9919d3afc945b192fc4729a1daf1c94f5abccf",
+    "root_license_url": "https://github.com/openhpc/ohpc/blob/4c9919d3afc945b192fc4729a1daf1c94f5abccf/LICENSE",
+    "root_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "art_notice_url": "https://www.linuxfoundation.org/legal/tm-usage",
+    "icon_url": "/publisher-icons/openhpc-ohpc.svg",
+    "icon_source": "https://openhpc.community/wp-content/uploads/sites/12/2024/07/openhpc-horizontal-color.svg",
+    "icon_sha256": "9490e138ca9f531941e416134b028eb7beedcd56a99aea471a90fc2b15fca7b8",
+    "files": [],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1028-openhpc-ohpc",
+    "academy_state": "forthcoming",
+    "publisher_docs": "https://openhpc.community/downloads/",
+    "publisher_home": "https://openhpc.community/",
+    "status": "ACTUAL_SERVER_PLATFORM_SOURCE_DOCUMENTATION_ONLY_NO_VERIFIED_DIRECT_FILE"
+  },
+  {
+    "repo": "telegrammessenger/telegram-android",
+    "app_title": "Telegram for Android",
+    "version": "13.4.6 (7421)",
+    "source_commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7",
+    "root_license_url": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/LICENSE",
+    "root_license_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "art_notice_url": "https://telegram.org/press",
+    "icon_url": "/publisher-icons/telegrammessenger-telegram-android.png",
+    "icon_source": "https://telegram.org/file/464001088/1/bI7AJLo7oX4.287931.zip/374fe3b0a59dc60005",
+    "icon_sha256": "f91e9d7c30894cb0f00196581d4cc8867dd1139b2b1455de2c58071103475ca8",
+    "files": [],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0802-telegrammessenger-telegram-android",
+    "academy_state": "forthcoming",
+    "publisher_docs": "https://telegram.org/android",
+    "publisher_home": "https://telegram.org/android",
+    "status": "PUBLISHER_MUTABLE_DOWNLOAD_PAGE_ONLY_NO_VERIFIED_IMMUTABLE_FILE"
+  }
+]

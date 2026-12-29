@@ -1846,5 +1846,39 @@
     "license": "Publisher mark policy direct official homepage only",
     "official_homepage": "https://hertzbeat.apache.org/",
     "root_source_commit": null
+  },
+  {
+    "repo": "openhpc/ohpc",
+    "license_notice": "/publisher-icon-notices/openhpc-ohpc-LICENSE.txt",
+    "icon_url": "/publisher-icons/openhpc-ohpc.svg",
+    "license_source": "https://github.com/openhpc/ohpc/blob/4c9919d3afc945b192fc4729a1daf1c94f5abccf/LICENSE",
+    "source_path": "https://openhpc.community/wp-content/uploads/sites/12/2024/07/openhpc-horizontal-color.svg",
+    "policy_url": "https://www.linuxfoundation.org/legal/tm-usage",
+    "sha256": "9490e138ca9f531941e416134b028eb7beedcd56a99aea471a90fc2b15fca7b8",
+    "usage": "Publisher-provided exact artwork, factual publisher identification only. No BDSG affiliation or endorsement.",
+    "source_url": "https://openhpc.community/wp-content/uploads/sites/12/2024/07/openhpc-horizontal-color.svg",
+    "commit": null,
+    "git_blob": "b5b1cc12be17074f264eb2878cdae27f00b3227d",
+    "state": "PUBLISHER_MARK_DIRECT_HOMEPAGE_LINK_ONLY",
+    "license": "Publisher art policy, distinct from code license",
+    "official_homepage": "https://openhpc.community/",
+    "root_source_commit": "4c9919d3afc945b192fc4729a1daf1c94f5abccf"
+  },
+  {
+    "repo": "telegrammessenger/telegram-android",
+    "license_notice": "/publisher-icon-notices/telegrammessenger-telegram-android-LICENSE.txt",
+    "icon_url": "/publisher-icons/telegrammessenger-telegram-android.png",
+    "license_source": "https://github.com/TelegramMessenger/Telegram-Android/blob/4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7/LICENSE",
+    "source_path": "Logo.png, official Telegram press archive",
+    "policy_url": "https://telegram.org/press",
+    "sha256": "f91e9d7c30894cb0f00196581d4cc8867dd1139b2b1455de2c58071103475ca8",
+    "usage": "Publisher-provided exact artwork, factual publisher identification only. No BDSG affiliation or endorsement.",
+    "source_url": "https://telegram.org/file/464001088/1/bI7AJLo7oX4.287931.zip/374fe3b0a59dc60005",
+    "commit": null,
+    "git_blob": "e2402f9e525f1fb6b7a0c395c1ad770b97b69e32",
+    "state": "PUBLISHER_PRESS_ARCHIVE_EXACT",
+    "license": "Publisher art policy, distinct from code license",
+    "official_homepage": "https://telegram.org/android",
+    "root_source_commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7"
   }
 ]

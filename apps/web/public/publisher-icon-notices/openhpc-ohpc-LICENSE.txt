@@ -1,0 +1,12 @@
+OpenHPC™ cluster software stack
+Official publisher art https://openhpc.community/wp-content/uploads/sites/12/2024/07/openhpc-horizontal-color.svg
+Exact artwork SHA256 9490e138ca9f531941e416134b028eb7beedcd56a99aea471a90fc2b15fca7b8
+Publisher policy https://www.linuxfoundation.org/legal/tm-usage
+Independent BDSG catalog; not affiliated or endorsed. Art only identifies and links original publisher.
+Pinned root source license Apache-2.0: https://github.com/openhpc/ohpc/blob/4c9919d3afc945b192fc4729a1daf1c94f5abccf/LICENSE
+Root license SHA256 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Pinned source commit 4c9919d3afc945b192fc4729a1daf1c94f5abccf
+Publisher documentation https://openhpc.community/downloads/
+Publisher version announcement independent of source commit.
+The Linux Foundation trademark list: https://www.linuxfoundation.org/legal/trademarks ; official logo as direct homepage link only.
+4.2 official https://openhpc.community/news/2026/openhpc-v4-2-release-additional-provisioners-resource-managers-and-module-systems/ ; 3.7 official: https://openhpc.community/news/ . No package downloaded, checksum or runtime tested.
