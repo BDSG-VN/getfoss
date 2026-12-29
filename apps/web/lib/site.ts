@@ -1,6 +1,6 @@
 /** Fill these in before launch. Empty values are hidden from the UI. */
 export const SITE = {
-  name: "GetFoss",
+  name: "BDSG App Store",
   /** Public origin, no trailing slash. Set NEXT_PUBLIC_SITE_URL in production (used by sitemap, canonicals, schema). */
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "production" ? "https://getfoss.space" : "http://localhost:3000")).replace(/\/$/, ""),
   tagline: "Free and open-source apps for Android, iOS, Windows, macOS, Linux and the web",

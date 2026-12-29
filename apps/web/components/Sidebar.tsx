@@ -4,12 +4,7 @@ import { useBarePath } from "@/lib/useLocale";
 import { useState } from "react";
 import { Icon } from "./Icon";
 
-export const LogoMark = ({ size = 36 }: { size?: number }) => (
-  <svg className="i" viewBox="0 0 24 24" style={{ width: size, height: size, strokeWidth: 2.2, color: "var(--accent)" }}>
-    <rect x="3" y="3" width="18" height="18" rx="5" />
-    <path d="M8 9.5h8M8 14.5h5" />
-  </svg>
-);
+export const LogoMark = ({ size = 36 }: { size?: number }) => (<img src="/bdsg-symbol.svg" alt="BDSG" style={{width:size,height:size,objectFit:"contain"}} />);
 
 const ITEMS = [
   { href: "/platform/android", icon: "android", label: "Android", rail: true },
@@ -29,9 +24,9 @@ export function Sidebar() {
   const on = (p: string) => path === p;
   return (
     <aside className="side">
-      <Link className="brand" href="/" aria-label="GetFoss home">
-        <LogoMark />
-        <span className="brand-t" translate="no">Get<b>Foss</b></span>
+      <Link className="brand" href="/" aria-label="BDSG App Store">
+        <img src="/bdsg-logo.svg" alt="BDSG" width={100} height={32} style={{objectFit:"contain"}}/>
+        <span className="brand-t" translate="no">App Store</span>
       </Link>
       <nav aria-label="Platforms">
         <Link href="/" className={"nav-i" + (on("/") ? " active" : "")}><Icon n="home" /><span className="lbl">Discover</span></Link>
@@ -60,8 +55,7 @@ export function Sidebar() {
 
       </nav>
       <div className="foot">
-        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Guides</Link> , <Link href="/about">About</Link> , <Link href="/privacy">Privacy</Link> , <Link href="/terms">Terms</Link> ,  ,
-      </div>
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Guides</Link> , <Link href="/about">About</Link> , <Link href="/privacy">Privacy</Link> , <Link href="/terms">Terms</Link></div>
     </aside>
   );
 }

@@ -89,7 +89,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
     Promise.resolve(catalogSimilar(app, 4)),
     Promise.resolve(undefined),
     Promise.resolve([] as Awaited<ReturnType<typeof getInstallCommands>>),
-    Promise.resolve(catalogGet(app.fullName)?.screenshots??[]),
+    Promise.resolve((catalogGet(app.fullName)?.screenshots??[]).filter(x=>{try{const u=new URL(x);return u.protocol==="https:"&&u.hostname==="raw.githubusercontent.com"&&(u.pathname.toLowerCase().startsWith(`/${app.fullName.toLowerCase()}/`)||u.pathname.toLowerCase().startsWith(`/wiki/${app.fullName.toLowerCase()}/`));}catch{return false;}})),
     Promise.resolve(undefined as Awaited<ReturnType<typeof getPlayPackage>>),
   ]);
   const icon = catalogGet(app.fullName)?.icon ?? liveIcon;
@@ -126,7 +126,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
   const buttons: Record<string, React.ReactNode> = {};
   const rows: Record<string, React.ReactNode> = {};
   for (const { p, a } of perPlatform) {
-    const label = `Download for ${PLATFORMS[p].label} (${bytes(a.size)})`;
+    const architecture = /(?:arm64|aarch64)/i.test(a.name)?" · ARM64":/(?:x64|x86_64|amd64)/i.test(a.name)?" · x64":/universal/i.test(a.name)?" · Universal":""; const label = `Download for ${PLATFORMS[p].label}${architecture} (${bytes(a.size)})`;
     buttons[p] = p === "android"
       ? <ApkLink className="btn-dl" repo={app.fullName} url={a.url}><Icon n="download" size={20} />{label}</ApkLink>
       : <a className="btn-dl" href={a.url}><Icon n="download" size={20} />{label}</a>;

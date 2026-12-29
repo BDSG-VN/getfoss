@@ -22,10 +22,10 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         {children}
         <footer className="site-foot">
           <Link href="/categories">Categories</Link><a href="https://developer.bdsg.vn/">BDSG Developer</a><a href="https://github.com/BDSG-VN/getfoss">Source fork (MIT)</a><Link href="/about">About</Link><Link href="/privacy">Privacy policy</Link><Link href="/terms">Terms</Link>
-        </footer>
+        <p>Phát triển từ GetFoss (MIT) của Nitheesh Rajendran và Setups Works. Các mô tả gốc chưa dịch vẫn giữ nguyên.</p></footer>
       </main>
       <MobileNav />
-      <ToTop />
+      <ToTop /><Translator />
 
 
 
