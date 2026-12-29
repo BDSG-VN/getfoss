@@ -1093,5 +1093,20 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0731-telegramdesktop-tdesktop",
     "title": "Telegram Desktop: Khám phá kiến trúc ứng dụng nhắn tin desktop",
     "state": "forthcoming"
+  },
+  "servo/servo": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0638-servo-servo",
+    "title": "Servo: Khám phá engine hiển thị web",
+    "state": "forthcoming"
+  },
+  "istio/istio": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0650-istio-istio",
+    "title": "Istio: Khám phá kết nối và quan sát dịch vụ",
+    "state": "forthcoming"
+  },
+  "envoyproxy/envoy": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0829-envoyproxy-envoy",
+    "title": "Envoy: Hiểu vai trò proxy dịch vụ cloud-native",
+    "state": "forthcoming"
   }
 }

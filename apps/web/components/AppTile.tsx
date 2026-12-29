@@ -33,7 +33,7 @@ export function AppTile({ app, platform, bare }: { app: App; platform?: Platform
         <span className="upd" title="Recently updated"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" /></svg></span>
       )}
       {d?.file && d.size > 0 && <span className="size">{bytes(d.size)}</span>}
-      <AppIcon icon={app.icon} name={app.name} platform={appPlatform(app, platform)} />
+      <AppIcon icon={app.icon} name={app.name} platform={appPlatform(app, platform)} linkPublisher />
       <span className="t"><span translate="no">{appDisplayTitle(app)}</span><LicenseShield license={app.license} /></span>
       <span className="v">{app.version ?? (app.stars > 0 ? `★ ${compact(app.stars)}` : "")}</span>
       <span className="c">{app.version && app.stars > 0 ? `★ ${compact(app.stars)} · ` : ""}<span translate="no">{app.language ?? app.license}</span></span>

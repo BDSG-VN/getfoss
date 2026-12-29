@@ -5383,5 +5383,98 @@
     },
     "icon": "/publisher-icons/telegramdesktop-tdesktop.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "servo",
+    "name": "servo",
+    "fullName": "servo/servo",
+    "description": "Servo™ is a Rust web-rendering engine. This official Apple Silicon macOS DMG contains the servoshell test browser for developers, not a finished production web browser; it may be unsigned and is not for sensitive browsing. Servo™ is a mark of The Linux Foundation Europe; BDSG is independent and not affiliated or endorsed.",
+    "stars": 39259,
+    "forks": 0,
+    "license": "MPL-2.0",
+    "topics": [
+      "developer-tools",
+      "browser"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://book.servo.org/trying/getting-servoshell.html",
+    "url": "https://github.com/servo/servo",
+    "pushedAt": "",
+    "version": "0.9.0",
+    "downloads": {
+      "macos": {
+        "size": 111844543,
+        "name": "servo-aarch64-apple-darwin.dmg",
+        "file": true,
+        "url": "https://github.com/servo/servo/releases/download/v0.9.0/servo-aarch64-apple-darwin.dmg"
+      }
+    },
+    "icon": "/publisher-icons/servo-servo.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "istio",
+    "name": "istio",
+    "fullName": "istio/istio",
+    "description": "Istio® is an open-source service mesh for Kubernetes. The official release archives contain the deployment CLI and resources for authorized environments; infrastructure configuration is required, not a desktop application. Istio® is a mark of The Linux Foundation; BDSG is independent and not affiliated or endorsed.",
+    "stars": 38646,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "cloud",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Go",
+    "homepage": "https://istio.io/latest/docs/setup/additional-setup/download-istio-release/",
+    "url": "https://github.com/istio/istio",
+    "pushedAt": "",
+    "version": "1.32.2",
+    "downloads": {
+      "linux": {
+        "size": 30903190,
+        "name": "istio-1.32.2-linux-amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-linux-amd64.tar.gz"
+      },
+      "macos": {
+        "size": 31636274,
+        "name": "istio-1.32.2-osx-amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-osx-amd64.tar.gz"
+      }
+    },
+    "icon": "/publisher-icons/istio-istio.svg",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "envoyproxy",
+    "name": "envoy",
+    "fullName": "envoyproxy/envoy",
+    "description": "Envoy® is a cloud-native edge and service proxy. The selected publisher file is the Linux x86-64 server executable, requiring configuration and authorized deployment. Envoy® is a mark of The Linux Foundation; BDSG is independent and not affiliated or endorsed.",
+    "stars": 29480,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "cloud",
+      "network"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://www.envoyproxy.io/docs/envoy/latest/start/install",
+    "url": "https://github.com/envoyproxy/envoy",
+    "pushedAt": "",
+    "version": "1.40.2",
+    "downloads": {
+      "linux": {
+        "size": 106860504,
+        "name": "envoy-1.40.2-linux-x86_64",
+        "file": true,
+        "url": "https://github.com/envoyproxy/envoy/releases/download/v1.40.2/envoy-1.40.2-linux-x86_64"
+      }
+    },
+    "icon": "/publisher-icons/envoyproxy-envoy.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

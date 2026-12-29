@@ -4386,5 +4386,89 @@
     ],
     "repo": "telegramdesktop/tdesktop",
     "source": "https://github.com/telegramdesktop/tdesktop/releases/tag/v7.5.4"
+  },
+  {
+    "name": "v0.9.0",
+    "date": "2026-12-11T09:38:23Z",
+    "tag": "v0.9.0",
+    "api": "https://api.github.com/repos/servo/servo/releases/latest",
+    "assets": [
+      {
+        "name": "servo-aarch64-apple-darwin.dmg",
+        "url": "https://github.com/servo/servo/releases/download/v0.9.0/servo-aarch64-apple-darwin.dmg",
+        "head200": true,
+        "size": 111844543,
+        "platform": "macos",
+        "sha256": "dfcbac70eefecbf758ae70d3e1696ffaa7a7f88a28de51cac6837e3567271388",
+        "content_length_rechecked": false
+      }
+    ],
+    "repo": "servo/servo",
+    "source": "https://github.com/servo/servo/releases/tag/v0.9.0"
+  },
+  {
+    "name": "1.32.2",
+    "date": "2026-12-17T15:34:32Z",
+    "tag": "1.32.2",
+    "api": "https://api.github.com/repos/istio/istio/releases/latest",
+    "assets": [
+      {
+        "name": "istio-1.32.2-linux-amd64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-linux-amd64.tar.gz",
+        "head200": true,
+        "size": 30903190,
+        "platform": "linux",
+        "sha256": "a9aedb1cc3ba5fb70bad60cc18799711ef3d7f51ddd1ab4c89b7c15cc375ff11",
+        "content_length_rechecked": true
+      },
+      {
+        "name": "istio-1.32.2-linux-arm64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-linux-arm64.tar.gz",
+        "head200": true,
+        "size": 27423055,
+        "platform": "linux",
+        "sha256": "f8d1c9cc17e7177989440df8a8fdb0f95533dcf747dabd25918a9d2c1db7c8a4",
+        "content_length_rechecked": true
+      },
+      {
+        "name": "istio-1.32.2-osx-amd64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-osx-amd64.tar.gz",
+        "head200": true,
+        "size": 31636274,
+        "platform": "macos",
+        "sha256": "c6029eb220251f607196d7cf9a38500bfa3bcc05d91b984240844557f4061c92",
+        "content_length_rechecked": true
+      },
+      {
+        "name": "istio-1.32.2-osx-arm64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-osx-arm64.tar.gz",
+        "head200": true,
+        "size": 28964568,
+        "platform": "macos",
+        "sha256": "e2df5c2668fe2848451ce05e9177bd3b4f0959df889cb030504829c33cf33214",
+        "content_length_rechecked": true
+      }
+    ],
+    "repo": "istio/istio",
+    "source": "https://github.com/istio/istio/releases/tag/1.32.2"
+  },
+  {
+    "name": "v1.40.2",
+    "date": "2026-10-27T01:51:56Z",
+    "tag": "v1.40.2",
+    "api": "https://api.github.com/repos/envoyproxy/envoy/releases/latest",
+    "assets": [
+      {
+        "name": "envoy-1.40.2-linux-x86_64",
+        "url": "https://github.com/envoyproxy/envoy/releases/download/v1.40.2/envoy-1.40.2-linux-x86_64",
+        "head200": true,
+        "size": 106860504,
+        "platform": "linux",
+        "sha256": "1d64506e25c1844f146162ddb2ece7010fa4e784faddb40a079021491f1f03cc",
+        "content_length_rechecked": false
+      }
+    ],
+    "repo": "envoyproxy/envoy",
+    "source": "https://github.com/envoyproxy/envoy/releases/tag/v1.40.2"
   }
 ]

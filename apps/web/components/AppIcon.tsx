@@ -2,6 +2,7 @@
 import { useState } from "react";
 import {useIconLabels} from "./PublisherIconStatus";
 import { Icon } from "./Icon";
+import {restrictedPublisherHome} from "@/lib/bdsg-restricted-publisher-icons";
 
 import { PLATFORM_BG as BG } from "@/lib/icon";
 
@@ -11,16 +12,29 @@ export function AppIcon({
   name,
   platform,
   className = "ic",
+  linkPublisher = false,
 }: {
   icon?: string;
   name: string;
   platform?: string;
   className?: string;
+  linkPublisher?: boolean;
 }) {
-  const [label]=useIconLabels();
+  const [label, publisherLabel]=useIconLabels();
+  const publisherHome=restrictedPublisherHome(icon);
   const [bad, setBad] = useState(false);
   const [wide, setWide] = useState(false);
-  if (icon && !bad) {
+  if (icon && publisherHome && linkPublisher && !bad) {
+    return <a className={className + " publisher-logo-link"} href={publisherHome}
+      target="_blank" rel="noopener noreferrer" aria-label={name + " — " + publisherLabel + " ↗"}
+      title={publisherLabel + " ↗"} data-publisher-logo-link="true">
+      {/* Explicit publisher homepage link; never crop, recolor, or overlay the mark. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={icon} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setBad(true)} />
+      <span className="publisher-logo-out" aria-hidden="true">↗</span>
+    </a>;
+  }
+  if (icon && !publisherHome && !bad) {
     // eslint-disable-next-line @next/next/no-img-element
     return (
       <img

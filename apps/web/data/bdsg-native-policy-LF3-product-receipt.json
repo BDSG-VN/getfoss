@@ -1,0 +1,116 @@
+[
+  {
+    "repo": "servo/servo",
+    "app_title": "Servo™ test browser",
+    "source_commit": "2ca85441d3224b9114c17783bd48288e5170cb6a",
+    "root_license_url": "https://raw.githubusercontent.com/servo/servo/2ca85441d3224b9114c17783bd48288e5170cb6a/LICENSE",
+    "root_license_sha256": "1af2d2b02d9c86030d29ed77117ca7a1b0e4b6ff35bcf8eeb124867d0f5cb59e",
+    "art_license": "CC0-1.0 artwork, trademark usage restricted",
+    "art_notice_url": "https://linuxfoundation.eu/policies/trademark-policy",
+    "icon_url": "/publisher-icons/servo-servo.svg",
+    "icon_source": "https://raw.githubusercontent.com/servo/project/c84f892403a0ce5577434e3788e9c378e3158926/logo/servo-symbol-color-no-container.svg",
+    "icon_sha256": "b97657f133ef0ce50d77cff20efe6261257174f13481fddc7a72c6279d197c90",
+    "icon_commit": "c84f892403a0ce5577434e3788e9c378e3158926",
+    "release_url": "https://github.com/servo/servo/releases/tag/v0.9.0",
+    "files": [
+      {
+        "name": "servo-aarch64-apple-darwin.dmg",
+        "url": "https://github.com/servo/servo/releases/download/v0.9.0/servo-aarch64-apple-darwin.dmg",
+        "head200": true,
+        "size": 111844543,
+        "platform": "macos",
+        "sha256": "dfcbac70eefecbf758ae70d3e1696ffaa7a7f88a28de51cac6837e3567271388",
+        "content_length_rechecked": false
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0638-servo-servo",
+    "publisher_docs": "https://book.servo.org/trying/getting-servoshell.html",
+    "publisher_home": "https://servo.org/",
+    "status": "OFFICIAL_ART_DIRECT_HOMEPAGE_LINK_ONLY_PUBLISHER_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "istio/istio",
+    "app_title": "Istio® service mesh",
+    "source_commit": "ed33a165a6f4dbf7c76a3daea1f8a914c5300a53",
+    "root_license_url": "https://raw.githubusercontent.com/istio/istio/ed33a165a6f4dbf7c76a3daea1f8a914c5300a53/LICENSE",
+    "root_license_sha256": "9fa6e54dafda853bb3cdc01486b677a55102f0d488282a85ba6e426d9125f8c5",
+    "art_license": "LF project trademark policy external homepage link only",
+    "art_notice_url": "https://www.linuxfoundation.org/legal/tm-usage",
+    "icon_url": "/publisher-icons/istio-istio.svg",
+    "icon_source": "https://raw.githubusercontent.com/istio/istio/ed33a165a6f4dbf7c76a3daea1f8a914c5300a53/logo/istio-bluelogo-whitebackground-unframed.svg",
+    "icon_sha256": "3f4e6403fa5a7cb506eda7465b6c8d04ab09a2a6a18402c45a2d9bd302dbb31e",
+    "icon_commit": "ed33a165a6f4dbf7c76a3daea1f8a914c5300a53",
+    "release_url": "https://github.com/istio/istio/releases/tag/1.32.2",
+    "files": [
+      {
+        "name": "istio-1.32.2-linux-amd64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-linux-amd64.tar.gz",
+        "head200": true,
+        "size": 30903190,
+        "platform": "linux",
+        "sha256": "a9aedb1cc3ba5fb70bad60cc18799711ef3d7f51ddd1ab4c89b7c15cc375ff11",
+        "content_length_rechecked": true
+      },
+      {
+        "name": "istio-1.32.2-linux-arm64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-linux-arm64.tar.gz",
+        "head200": true,
+        "size": 27423055,
+        "platform": "linux",
+        "sha256": "f8d1c9cc17e7177989440df8a8fdb0f95533dcf747dabd25918a9d2c1db7c8a4",
+        "content_length_rechecked": true
+      },
+      {
+        "name": "istio-1.32.2-osx-amd64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-osx-amd64.tar.gz",
+        "head200": true,
+        "size": 31636274,
+        "platform": "macos",
+        "sha256": "c6029eb220251f607196d7cf9a38500bfa3bcc05d91b984240844557f4061c92",
+        "content_length_rechecked": true
+      },
+      {
+        "name": "istio-1.32.2-osx-arm64.tar.gz",
+        "url": "https://github.com/istio/istio/releases/download/1.32.2/istio-1.32.2-osx-arm64.tar.gz",
+        "head200": true,
+        "size": 28964568,
+        "platform": "macos",
+        "sha256": "e2df5c2668fe2848451ce05e9177bd3b4f0959df889cb030504829c33cf33214",
+        "content_length_rechecked": true
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0650-istio-istio",
+    "publisher_docs": "https://istio.io/latest/docs/setup/additional-setup/download-istio-release/",
+    "publisher_home": "https://istio.io/",
+    "status": "OFFICIAL_ART_DIRECT_HOMEPAGE_LINK_ONLY_PUBLISHER_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "envoyproxy/envoy",
+    "app_title": "Envoy® proxy",
+    "source_commit": "66f759bb083321b51631ba013822462a462fb602",
+    "root_license_url": "https://raw.githubusercontent.com/envoyproxy/envoy/66f759bb083321b51631ba013822462a462fb602/LICENSE",
+    "root_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "art_license": "LF project trademark policy external homepage link only",
+    "art_notice_url": "https://www.linuxfoundation.org/legal/tm-usage",
+    "icon_url": "/publisher-icons/envoyproxy-envoy.png",
+    "icon_source": "https://raw.githubusercontent.com/envoyproxy/artwork/98440390f8958b448e18c32d37fdc9f0ba34f617/PNG/Envoy_Logo_Final_PANTONE.png",
+    "icon_sha256": "2c9dd1750a3f90baa3c9cddd17244352d3979460de79fad4ad203de96f12d807",
+    "icon_commit": "98440390f8958b448e18c32d37fdc9f0ba34f617",
+    "release_url": "https://github.com/envoyproxy/envoy/releases/tag/v1.40.2",
+    "files": [
+      {
+        "name": "envoy-1.40.2-linux-x86_64",
+        "url": "https://github.com/envoyproxy/envoy/releases/download/v1.40.2/envoy-1.40.2-linux-x86_64",
+        "head200": true,
+        "size": 106860504,
+        "platform": "linux",
+        "sha256": "1d64506e25c1844f146162ddb2ece7010fa4e784faddb40a079021491f1f03cc",
+        "content_length_rechecked": false
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0829-envoyproxy-envoy",
+    "publisher_docs": "https://www.envoyproxy.io/docs/envoy/latest/start/install",
+    "publisher_home": "https://www.envoyproxy.io/",
+    "status": "OFFICIAL_ART_DIRECT_HOMEPAGE_LINK_ONLY_PUBLISHER_ARTIFACTS_HEAD_VERIFIED"
+  }
+]

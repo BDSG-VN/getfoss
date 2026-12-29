@@ -28,6 +28,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { appDescription, appSchema, breadcrumbSchema, platformList } from "@/lib/seo";
 import { appPlatform, PLATFORM_BG } from "@/lib/icon";
 import { AppIcon } from "@/components/AppIcon";
+import {restrictedPublisherHome} from "@/lib/bdsg-restricted-publisher-icons";
 import { CopyCommand, CopyPrimary } from "@/components/CopyCommand";
 import { ReleasesModal } from "@/components/ReleasesModal";
 import { BackButton } from "@/components/BackButton";
@@ -154,7 +155,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
     <>
       <JsonLd
         data={[
-          appSchema(app, { platforms: schemaPlats, release, icon, downloadUrl: held ? undefined : primary?.a.url, rating: reviews }),
+          appSchema(app, { platforms: schemaPlats, release, icon: restrictedPublisherHome(icon) ? undefined : icon, downloadUrl: held ? undefined : primary?.a.url, rating: reviews }),
           breadcrumbSchema([{ name: "Home", path: "/" }, { name: schemaPlats[0] ? PLATFORMS[schemaPlats[0]].label : "Apps", path: schemaPlats[0] ? `/platform/${schemaPlats[0]}` : "/" }, { name: appDisplayTitle(app), path: `/app/${app.owner}/${app.name}` }]),
         ]}
       />
@@ -168,7 +169,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
             <div className="band" style={platform ? { background: PLATFORM_BG[platform], opacity: 0.35 } : undefined} />
             <BackButton />
             {isRecent(app.pushedAt) && <span className="badge-up">UPDATED</span>}
-            <AppIcon icon={icon} name={app.name} platform={platform} className="big-ic" />
+            <AppIcon icon={icon} name={app.name} platform={platform} className="big-ic" linkPublisher />
             <div className="acts">
               <ShareButton title={appDisplayTitle(app)} />
               <a href={developerSource?.repo_url ?? app.url} target="_blank" rel="noopener noreferrer" aria-label={developerSource ? "BDSG Developer" : "Official upstream source"}>{developerSource ? <img src="/bdsg-symbol.svg" width={20} height={20} alt="" /> : <Icon n="github" />}</a>

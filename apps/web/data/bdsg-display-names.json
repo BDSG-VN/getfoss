@@ -79,5 +79,8 @@
   "herdrdev/herdr": "Herdr TUI",
   "visit-dav/visit": "VisIt",
   "postgrest/postgrest": "PostgREST",
-  "telegramdesktop/tdesktop": "Telegram Desktop"
+  "telegramdesktop/tdesktop": "Telegram Desktop",
+  "servo/servo": "Servo™ test browser",
+  "istio/istio": "Istio® service mesh",
+  "envoyproxy/envoy": "Envoy® proxy"
 }
