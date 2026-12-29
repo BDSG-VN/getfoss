@@ -1880,5 +1880,22 @@
     "license": "Publisher art policy, distinct from code license",
     "official_homepage": "https://telegram.org/android",
     "root_source_commit": "4a0740dc2a41e53bbb563eee9dafdcf3999bb8d7"
+  },
+  {
+    "repo": "hyprwm/hyprland",
+    "license_notice": "/publisher-icon-notices/hyprwm-hyprland-LICENSE.txt",
+    "icon_url": "/publisher-icons/hyprwm-hyprland.svg",
+    "license_source": "https://github.com/hyprwm/Hyprland/blob/70901dc800f7d762f65f4d13427acb9f329d46c7/LICENSE",
+    "source_path": "https://hypr.land/imgs/logo/hyprland_short.svg",
+    "policy_url": "https://hypr.land/trademark-usage/",
+    "sha256": "c7e675dfd023e2e7406edcd0ab5f34ca1f20f4d84a1b9245da0368abf7ffe4ca",
+    "usage": "Exact publisher logo only as direct link to project homepage; factual identification with nonendorsement, as expressly permitted by Hyprland Development trademark policy.",
+    "source_url": "https://hypr.land/imgs/logo/hyprland_short.svg",
+    "commit": null,
+    "git_blob": "fefe957cc16fda6c71897ebdf5b375b40bee2871",
+    "state": "PUBLISHER_MARK_DIRECT_HOMEPAGE_LINK_ONLY",
+    "license": "Publisher trademark policy, separate from code license",
+    "official_homepage": "https://hypr.land/",
+    "root_source_commit": "70901dc800f7d762f65f4d13427acb9f329d46c7"
   }
 ]

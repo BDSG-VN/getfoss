@@ -1,0 +1,10 @@
+Hyprland® Wayland compositor
+Official project artwork: https://hypr.land/imgs/logo/hyprland_short.svg
+Exact logo SHA256: c7e675dfd023e2e7406edcd0ab5f34ca1f20f4d84a1b9245da0368abf7ffe4ca
+Publisher trademark policy: https://hypr.land/trademark-usage/
+Official logo is linked directly to https://hypr.land/ as expressly permitted by publisher. BDSG is independent, not affiliated or endorsed.
+Pinned root license BSD-3-Clause: https://github.com/hyprwm/Hyprland/blob/70901dc800f7d762f65f4d13427acb9f329d46c7/LICENSE
+Root SHA256 e01df754903af0ab26babb317b5f5a62dd95f770b733c5275414dd3245d00ae7
+Pinned earlier source commit 70901dc800f7d762f65f4d13427acb9f329d46c7; current public branch head d828fa878f6932fdda833e4d9a0deea4d98cbca5 is not the same commit.
+Publisher stable v0.57.2 announcement: https://github.com/hyprwm/Hyprland/releases/tag/v0.57.2
+Publisher asset list contains only source-v0.57.2.tar.gz (55858187 bytes metadata; not fetched or installed). Official distro installation docs: https://wiki.hypr.land/getting-started/installation/ . No verified direct executable/installer, SHA or signature/runtime proof.

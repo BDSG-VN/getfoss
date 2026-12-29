@@ -280,4 +280,206 @@ export const sourceIndexLex = {
     "결과"
   ]
 } as Record<string, readonly string[]>;
-export const sourceIndexUi=(locale:string|null)=>sourceIndexLex[locale||"en"]||sourceIndexLex.en;
+const sourceIndexExtraLex = {
+  "en": [
+    "Previous",
+    "Next",
+    "Page",
+    "Developer not synchronized",
+    "Pinned license",
+    "Pinned README",
+    "Pinned source commit",
+    "Source directory pagination"
+  ],
+  "vi": [
+    "Trước",
+    "Sau",
+    "Trang",
+    "Developer chưa đồng bộ",
+    "Giấy phép nguồn đã chốt",
+    "README đã chốt",
+    "Commit nguồn đã chốt",
+    "Phân trang kho mã nguồn"
+  ],
+  "zh-cn": [
+    "上一页",
+    "下一页",
+    "页",
+    "Developer 尚未同步",
+    "固定许可证",
+    "固定 README",
+    "固定源提交",
+    "仓库分页"
+  ],
+  "zh-tw": [
+    "上一頁",
+    "下一頁",
+    "頁",
+    "Developer 尚未同步",
+    "固定授權",
+    "固定 README",
+    "固定來源提交",
+    "儲存庫分頁"
+  ],
+  "hi": [
+    "पिछला",
+    "अगला",
+    "पृष्ठ",
+    "Developer सिंक नहीं हुआ",
+    "पिन किया लाइसेंस",
+    "पिन किया README",
+    "पिन किया स्रोत कमिट",
+    "रिपॉज़िटरी पृष्ठ"
+  ],
+  "es": [
+    "Anterior",
+    "Siguiente",
+    "Página",
+    "Developer aún no sincronizado",
+    "Licencia fijada",
+    "README fijado",
+    "Commit de origen fijado",
+    "Paginación de repositorios"
+  ],
+  "ar": [
+    "السابق",
+    "التالي",
+    "صفحة",
+    "Developer غير متزامن",
+    "ترخيص مثبت",
+    "README مثبت",
+    "التزام المصدر المثبت",
+    "صفحات المستودعات"
+  ],
+  "fr": [
+    "Précédent",
+    "Suivant",
+    "Page",
+    "Developer non synchronisé",
+    "Licence épinglée",
+    "README épinglé",
+    "Commit source épinglé",
+    "Pagination des dépôts"
+  ],
+  "bn": [
+    "আগের",
+    "পরের",
+    "পৃষ্ঠা",
+    "Developer এখনও সিঙ্ক হয়নি",
+    "পিন করা লাইসেন্স",
+    "পিন করা README",
+    "পিন করা সোর্স কমিট",
+    "রিপোজিটরি পৃষ্ঠা"
+  ],
+  "pt": [
+    "Anterior",
+    "Próximo",
+    "Página",
+    "Developer ainda não sincronizado",
+    "Licença fixada",
+    "README fixado",
+    "Commit de origem fixado",
+    "Paginação de repositórios"
+  ],
+  "ru": [
+    "Назад",
+    "Далее",
+    "Страница",
+    "Developer не синхронизирован",
+    "Закреплённая лицензия",
+    "Закреплённый README",
+    "Закреплённый коммит",
+    "Страницы репозиториев"
+  ],
+  "ur": [
+    "پچھلا",
+    "اگلا",
+    "صفحہ",
+    "Developer ابھی ہم آہنگ نہیں",
+    "مقررہ لائسنس",
+    "مقررہ README",
+    "مقررہ سورس کمٹ",
+    "ذخیرے کے صفحات"
+  ],
+  "id": [
+    "Sebelumnya",
+    "Berikutnya",
+    "Halaman",
+    "Developer belum disinkronkan",
+    "Lisensi tersemat",
+    "README tersemat",
+    "Commit sumber tersemat",
+    "Halaman repositori"
+  ],
+  "de": [
+    "Zurück",
+    "Weiter",
+    "Seite",
+    "Developer noch nicht synchronisiert",
+    "Fixierte Lizenz",
+    "Fixierte README",
+    "Fixierter Quell-Commit",
+    "Repository-Seiten"
+  ],
+  "ja": [
+    "前へ",
+    "次へ",
+    "ページ",
+    "Developer 未同期",
+    "固定ライセンス",
+    "固定 README",
+    "固定ソースコミット",
+    "リポジトリのページ"
+  ],
+  "mr": [
+    "मागील",
+    "पुढील",
+    "पृष्ठ",
+    "Developer समक्रमित नाही",
+    "पिन केलेला परवाना",
+    "पिन केलेले README",
+    "पिन केलेला स्रोत कमिट",
+    "रिपॉझिटरी पृष्ठे"
+  ],
+  "te": [
+    "మునుపటి",
+    "తదుపరి",
+    "పేజీ",
+    "Developer ఇంకా సింక్ కాలేదు",
+    "పిన్ చేసిన లైసెన్స్",
+    "పిన్ చేసిన README",
+    "పిన్ చేసిన సోర్స్ కమిట్",
+    "రిపోజిటరీ పేజీలు"
+  ],
+  "tr": [
+    "Önceki",
+    "Sonraki",
+    "Sayfa",
+    "Developer henüz eşitlenmedi",
+    "Sabit lisans",
+    "Sabit README",
+    "Sabit kaynak commit",
+    "Depo sayfaları"
+  ],
+  "ta": [
+    "முந்தைய",
+    "அடுத்த",
+    "பக்கம்",
+    "Developer இன்னும் ஒத்திசைக்கப்படவில்லை",
+    "நிலையான உரிமம்",
+    "நிலையான README",
+    "நிலையான மூல commit",
+    "களஞ்சியப் பக்கங்கள்"
+  ],
+  "ko": [
+    "이전",
+    "다음",
+    "페이지",
+    "Developer 아직 동기화되지 않음",
+    "고정 라이선스",
+    "고정 README",
+    "고정 소스 커밋",
+    "저장소 페이지"
+  ]
+} as Record<string,readonly string[]>;
+export const sourceIndexUi=(locale:string|null)=>[...(sourceIndexLex[locale||"en"]||sourceIndexLex.en),...(sourceIndexExtraLex[locale||"en"]||sourceIndexExtraLex.en)];

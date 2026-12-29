@@ -206,5 +206,13 @@
     "public_verified": true,
     "upstream_commit": "ec3ff21e1904fe15b3c7c563a9f7caa619ac2203",
     "public_verified_at": "2026-12-29T21:34:47Z"
+  },
+  {
+    "repo_key": "filosottile/mkcert",
+    "repo_url": "https://developer.bdsg.vn/BDSG/mkcert",
+    "clone_url": "https://developer.bdsg.vn/BDSG/mkcert.git",
+    "public_verified": true,
+    "upstream_commit": "1c1dc4ed27ed5936046b6398d39cab4d657a2d8e",
+    "public_verified_at": "2026-12-29T22:08:12Z"
   }
 ]

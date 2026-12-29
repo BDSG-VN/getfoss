@@ -6117,5 +6117,30 @@
     "icon": "/publisher-icons/telegrammessenger-telegram-android.png",
     "sourceOnly": true,
     "catalogSource": "BDSG_OFFICIAL_PUBLISHER_DOCUMENTATION_VERIFIED"
+  },
+  {
+    "owner": "hyprwm",
+    "name": "Hyprland",
+    "fullName": "hyprwm/hyprland",
+    "description": "Customizable Linux Wayland compositor with dynamic tiling. This is a display compositor, not a complete operating system or a bundled desktop environment. Publisher v0.57.2 has a source archive; install compatible distro packages using official documentation, not a verified standalone installer. Pinned root-license proof refers to an earlier exact source commit, not current HEAD. Hyprland Development owns the publisher mark; BDSG is independent and not affiliated or endorsed.",
+    "stars": 41107,
+    "forks": 0,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "linux",
+      "wayland",
+      "desktop",
+      "compositor"
+    ],
+    "avatar": "",
+    "language": "C++",
+    "homepage": "https://wiki.hypr.land/getting-started/installation/",
+    "url": "https://github.com/hyprwm/Hyprland",
+    "pushedAt": "",
+    "version": "v0.57.2",
+    "downloads": {},
+    "icon": "/publisher-icons/hyprwm-hyprland.svg",
+    "sourceOnly": true,
+    "catalogSource": "BDSG_OFFICIAL_PUBLISHER_DOCUMENTATION_VERIFIED"
   }
 ]

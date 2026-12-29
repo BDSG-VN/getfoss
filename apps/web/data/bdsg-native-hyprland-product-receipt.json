@@ -1,0 +1,19 @@
+{
+  "repo": "hyprwm/hyprland",
+  "app_title": "Hyprland® Wayland compositor",
+  "version": "v0.57.2",
+  "source_commit": "70901dc800f7d762f65f4d13427acb9f329d46c7",
+  "current_metadata_head": "d828fa878f6932fdda833e4d9a0deea4d98cbca5",
+  "root_license_url": "https://github.com/hyprwm/Hyprland/blob/70901dc800f7d762f65f4d13427acb9f329d46c7/LICENSE",
+  "root_license_sha256": "e01df754903af0ab26babb317b5f5a62dd95f770b733c5275414dd3245d00ae7",
+  "art_notice_url": "https://hypr.land/trademark-usage/",
+  "icon_url": "/publisher-icons/hyprwm-hyprland.svg",
+  "icon_source": "https://hypr.land/imgs/logo/hyprland_short.svg",
+  "icon_sha256": "c7e675dfd023e2e7406edcd0ab5f34ca1f20f4d84a1b9245da0368abf7ffe4ca",
+  "files": [],
+  "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0613-hyprwm-hyprland",
+  "academy_state": "forthcoming",
+  "publisher_docs": "https://wiki.hypr.land/getting-started/installation/",
+  "publisher_home": "https://hypr.land/",
+  "status": "ACTUAL_DESKTOP_COMPOSITOR_SOURCE_DOCUMENTATION_ONLY_NO_VERIFIED_DIRECT_FILE"
+}

@@ -108,5 +108,6 @@
   "vllm-project/vllm": "vLLM® inference server",
   "ray-project/ray": "Ray® compute cluster",
   "openhpc/ohpc": "OpenHPC™ cluster software stack",
-  "telegrammessenger/telegram-android": "Telegram for Android"
+  "telegrammessenger/telegram-android": "Telegram for Android",
+  "hyprwm/hyprland": "Hyprland® Wayland compositor"
 }
