@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./Icon";
+import {BDSGAccount} from "./BDSGAccount";
 import { LogoMark } from "./Sidebar";
 import { appTitle, compact } from "@/lib/format";
 import { AppIcon } from "./AppIcon";
@@ -140,7 +141,7 @@ export function Header({ repo }: { repo?: string }) {
           </ul>
         )}
       </form>
-      <button className="hbtn" onClick={toggle} aria-label="Toggle dark mode"><Icon n={dark ? "moon" : "sun"} /></button>
+      <BDSGAccount/><button className="hbtn" onClick={toggle} aria-label="Toggle dark mode"><Icon n={dark ? "moon" : "sun"} /></button>
       <label className="hlang" title="Language">
         <Icon n="web" />
         <LanguagePicker />

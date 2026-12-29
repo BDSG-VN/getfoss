@@ -1,0 +1,4 @@
+"use client";
+import {useLocale} from "@/lib/useLocale";
+const pending:Record<string,string>={en:"Sign-in coming soon",vi:"Đăng nhập đang hoàn thiện","zh-cn":"登录功能即将开放","zh-tw":"登入功能即將開放",hi:"साइन-इन जल्द उपलब्ध",es:"Inicio de sesión próximamente",ar:"تسجيل الدخول قريبًا",fr:"Connexion bientôt disponible",bn:"সাইন-ইন শীঘ্রই আসছে",pt:"Login em breve",ru:"Вход скоро появится",ur:"سائن ان جلد دستیاب",id:"Masuk segera tersedia",de:"Anmeldung demnächst",ja:"ログイン準備中",mr:"लॉगिन लवकरच",te:"సైన్ ఇన్ త్వరలో",tr:"Giriş yakında",ta:"உள்நுழைவு விரைவில்",ko:"로그인 준비 중"};
+export function BDSGAccount(){const label=pending[useLocale()??"en"]??pending.en;return <span translate="no" role="status" title={label} style={{fontSize:11,maxWidth:110,lineHeight:1.2,color:"var(--text-2)"}}><b>BDSG ID</b> · {label}</span>}

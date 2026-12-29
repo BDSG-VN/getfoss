@@ -87,7 +87,7 @@
       ],
       "tag": "v0.24.0",
       "source": "https://github.com/marktext/marktext/releases/tag/v0.24.0",
-      "date": "2026-12-01T18:08:25.0000000Z",
+      "date": "2026-12-01T18:08:25Z",
       "name": "v0.24.0",
       "repo": "marktext/marktext"
     },
@@ -145,7 +145,7 @@
       ],
       "tag": "26.3",
       "source": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "date": "2026-12-03T15:07:52.0000000Z",
+      "date": "2026-12-03T15:07:52Z",
       "name": "FreeCAD 26.3",
       "repo": "FreeCAD/FreeCAD"
     },
@@ -259,9 +259,59 @@
       ],
       "tag": "v20.4.0",
       "source": "https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0",
-      "date": "2026-12-18T18:39:45.0000000Z",
+      "date": "2026-12-18T18:39:45Z",
       "name": "v20.4.0",
       "repo": "super-productivity/super-productivity"
+    },
+    {
+      "repo": "openclaw/openclaw",
+      "name": "v2026.12.23",
+      "date": "",
+      "tag": "v2026.12.23",
+      "api": "https://api.github.com/repos/openclaw/openclaw/releases/tags/v2026.12.23",
+      "source": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "assets": [
+        {
+          "id": 963426769,
+          "sha256": "1c63b90aed6d2f74043c37856f76073d76ad47f8c2abdfdd4665051783d28941",
+          "name": "OpenClaw-2026.12.23-amd64.AppImage",
+          "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.23/OpenClaw-2026.12.23-amd64.AppImage",
+          "size": 502544888,
+          "head200": false
+        },
+        {
+          "id": 963432758,
+          "sha256": "7729136ce6d842ed76aeeace5e7955330a6ef5aced1c67b13aa0b42b2d7a6bb8",
+          "name": "OpenClaw-2026.12.23-amd64.deb",
+          "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.23/OpenClaw-2026.12.23-amd64.deb",
+          "size": 423716340,
+          "head200": false
+        },
+        {
+          "id": 963504850,
+          "sha256": "facea6a540af537c8ce218113ec6574251430c400f89584d503a10c2f73aa0b5",
+          "name": "OpenClaw-2026.12.23-arm64.dmg",
+          "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.23/OpenClaw-2026.12.23-arm64.dmg",
+          "size": 236219990,
+          "head200": false
+        },
+        {
+          "id": 963506715,
+          "sha256": "eba855d33f6883b6b8384d7d12ceee73bb7636b6f84af094ad5a4c5208974f7d",
+          "name": "OpenClaw-2026.12.23-x86_64.dmg",
+          "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.23/OpenClaw-2026.12.23-x86_64.dmg",
+          "size": 257940917,
+          "head200": false
+        },
+        {
+          "id": 963504840,
+          "sha256": "21f479a46711c72826686a6ab2ac8391402caba1a45d5e36854cffbf93ee87fc",
+          "name": "OpenClaw-2026.12.23.dmg",
+          "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.23/OpenClaw-2026.12.23.dmg",
+          "size": 370655907,
+          "head200": false
+        }
+      ]
     }
   ],
   "verified_at": "2026-12-29T17:08:53.2641663Z"

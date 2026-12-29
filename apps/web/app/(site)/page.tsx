@@ -19,7 +19,7 @@ export const metadata: Metadata = { title: { absolute: "BDSG App Store: open-sou
 const slides: Slide[] = [
   { over: "OpenWidget AI", title: "Build your own widgets: describe one and the AI makes it", cta: "Get OpenWidget AI", href: "/app/nitheeshdr/openwidget-ai", bg: "linear-gradient(135deg,#F3F8FF,#CFE2FF)", light: true, blue: true, img: "https://raw.githubusercontent.com/nitheeshdr/openwidget-ai/HEAD/brand/app-icon.svg", tags: ["Android", "No login", "Free templates", "Open source"] },
   { over: "Welcome", title: "BDSG App Store: open-source apps for every device", cta: "Start exploring", href: "/platform/android", bg: "linear-gradient(135deg,#1453B8,#3F8CFF)" },
-  { over: "From the GetFoss team · Naazhi", title: "Your personal workspace for notes, tasks and journal", cta: "Get Naazhi", href: "/app/Setups-Works/Naazhi", bg: "linear-gradient(135deg,#FBF4E4,#DDEBDD)", light: true, img: "/naazhi.png", tags: ["Notes", "Tasks", "Journal", "Open source"], connect: { label: "Connects with Google Workspace", items: ["Gmail", "Calendar", "Drive"] } },
+  { over: "Featured project · Naazhi", title: "Your personal workspace for notes, tasks and journal", cta: "Get Naazhi", href: "/app/Setups-Works/Naazhi", bg: "linear-gradient(135deg,#FBF4E4,#DDEBDD)", light: true, img: "/naazhi.png", tags: ["Notes", "Tasks", "Journal", "Open source"], connect: { label: "Connects with Google Workspace", items: ["Gmail", "Calendar", "Drive"] } },
   { over: "Linux", title: "The best open-source desktop apps for Linux", cta: "Browse Linux", href: "/platform/linux", bg: "linear-gradient(160deg,#3A2430,#8A3A2E 60%,#D9783A)" },
   { over: "Android", title: "Replace your closed-source apps with FOSS alternatives", cta: "Browse Android", href: "/platform/android", bg: "linear-gradient(135deg,#2F7D32,#66B53F)" },
   { over: "Self-hosted", title: "Run your own services: web apps you can host anywhere", cta: "Browse web apps", href: "/platform/web", bg: "linear-gradient(135deg,#5B2A9E,#A45BE0)" },
@@ -67,10 +67,10 @@ export default async function Home() {
       <Advice
         title="Finding a good open-source app"
         points={[
-          { h: "What GetFoss does", p: "GetFoss lists free, open-source apps and links to the files their developers publish on GitHub. We host no installers and change no files. This mirror uses a pinned upstream catalog, so versions and dates follow each project’s own releases." },
+          { h: "What BDSG App Store does", p: "BDSG App Store lists free, open-source apps and links to the files their developers publish on GitHub. We host no installers and change no files. This mirror uses a pinned upstream catalog, so versions and dates follow each project’s own releases." },
           { h: "Before you install", p: "Look at three things on an app’s page: when the code last changed, which license it has, and whether the download has a checksum. A project with recent work and a clear license is more likely to be there next year. Many stars show interest, not safety." },
           { h: "Switching from a paid app", p: "Use the new app next to the old one for a week and move a small part of your data first. Check that you can export everything again. If one feature is missing, ask in the community: another project may have it." },
-          { h: "Where our text comes from", p: "App overviews and guides are written for GetFoss, and each shows when it was last reviewed. Reviews come from visitors, and posts by our team are marked “Team”. Paid placements are always marked “Sponsored”." },
+          { h: "Where our text comes from", p: "App overviews are adapted from upstream documentation. The current BDSG catalogue does not accept public reviews or paid placements. Original upstream content was marked “Team”. Paid placements are always marked “Sponsored”." },
         ]}
         apps={picks}
       />

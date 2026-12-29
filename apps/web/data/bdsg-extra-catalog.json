@@ -1,0 +1,78 @@
+[
+  {
+    "homepage": "https://github.com/openclaw/openclaw",
+    "description": "Open-source AI agent and gateway. Official publisher release links; Linux amd64 AppImage was checked in an isolated BDSG OS guest, but no BDSG signature or malware scan.",
+    "owner": "openclaw",
+    "name": "openclaw",
+    "license": "MIT",
+    "pushedAt": "",
+    "topics": [
+      "ai",
+      "assistant",
+      "open-source"
+    ],
+    "forks": 0,
+    "fullName": "openclaw/openclaw",
+    "stars": 0,
+    "url": "https://github.com/openclaw/openclaw",
+    "language": null,
+    "downloads": {
+      "macos": {
+        "size": 236219990,
+        "name": "OpenClaw-2026.12.23-arm64.dmg",
+        "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.23/OpenClaw-2026.12.23-arm64.dmg",
+        "file": true
+      },
+      "linux": {
+        "size": 502544888,
+        "name": "OpenClaw-2026.12.23-amd64.AppImage",
+        "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.23/OpenClaw-2026.12.23-amd64.AppImage",
+        "file": true
+      }
+    },
+    "avatar": "",
+    "version": "v2026.12.23"
+  },
+  {
+    "homepage": "https://www.npmjs.com/package/@openuidev/openclaw-os-plugin",
+    "description": "OpenClaw OS is a plugin for OpenClaw, not a standalone operating-system installer. Official package @openuidev/openclaw-os-plugin 0.1.5; BDSG integration under test.",
+    "owner": "thesysdev",
+    "name": "openclaw-os",
+    "license": "MIT",
+    "pushedAt": "",
+    "topics": [
+      "ai",
+      "assistant",
+      "open-source"
+    ],
+    "forks": 0,
+    "fullName": "thesysdev/openclaw-os",
+    "stars": 0,
+    "url": "https://github.com/thesysdev/openclaw-os",
+    "language": null,
+    "downloads": {},
+    "avatar": "",
+    "version": "0.1.5"
+  },
+  {
+    "homepage": "https://github.com/iamlukethedev/Claw3D",
+    "description": "3D workspace for OpenClaw agents. Source project; no publisher binary or signed BDSG release verified. BDSG integration under test.",
+    "owner": "iamlukethedev",
+    "name": "Claw3D",
+    "license": "MIT",
+    "pushedAt": "",
+    "topics": [
+      "ai",
+      "assistant",
+      "open-source"
+    ],
+    "forks": 0,
+    "fullName": "iamlukethedev/Claw3D",
+    "stars": 0,
+    "url": "https://github.com/iamlukethedev/Claw3D",
+    "language": null,
+    "downloads": {},
+    "avatar": "",
+    "version": "v0.1.4"
+  }
+]

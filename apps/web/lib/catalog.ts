@@ -1,4 +1,5 @@
 import raw from "@/data/catalog.json";
+import supplemental from "@/data/bdsg-extra-catalog.json";
 import type { App } from "./github";
 import type { PlatformId } from "./platforms";
 import { autoCategories, isCategory, type CategoryId } from "./categories";
@@ -6,7 +7,9 @@ import { runtime } from "./admin/runtime";
 import { SITE } from "./site";
 
 interface Catalog { generatedAt: string; apps: App[] }
-const catalog = raw as unknown as Catalog;
+const base = raw as unknown as Catalog;
+const seenBase = new Set(base.apps.map(a=>a.fullName.toLowerCase()));
+const catalog:Catalog = {...base,apps:[...base.apps,...(supplemental as unknown as App[]).filter(a=>!seenBase.has(a.fullName.toLowerCase()))]};
 
 export const catalogReady = catalog.apps.length > 0;
 export const catalogDate = catalog.generatedAt;
