@@ -299,7 +299,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               <span className="cap">Similar</span>
               {similar.map((s) => (
                 <Link key={s.fullName} href={`/app/${s.owner}/${s.name}`}>
-                  <AppIcon icon={s.icon} name={s.name} platform={appPlatform(s)} className="sim-ic" /><span className="n"><span translate="no">{appTitle(s.name)}</span><LicenseShield license={s.license} /></span><small>★ {compact(s.stars)}</small>
+                  <AppIcon icon={s.icon} name={s.name} platform={appPlatform(s)} className="sim-ic" /><span className="n"><span translate="no">{appDisplayTitle(s)}</span><LicenseShield license={s.license} /></span><small>★ {compact(s.stars)}</small>
                 </Link>
               ))}
             </section>
