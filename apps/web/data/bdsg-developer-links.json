@@ -102,5 +102,45 @@
     "public_verified": true,
     "upstream_commit": "5655c5eb90a075b8bcdd8617bd331bd3dd96c5c2",
     "public_verified_at": "2026-12-29T20:41:22Z"
+  },
+  {
+    "repo_key": "rqlite/rqlite",
+    "repo_url": "https://developer.bdsg.vn/BDSG/rqlite",
+    "clone_url": "https://developer.bdsg.vn/BDSG/rqlite.git",
+    "public_verified": true,
+    "upstream_commit": "b0f0c722ff9c305a125aa4d5d09339284a886dd6",
+    "public_verified_at": "2026-12-29T20:55:20Z"
+  },
+  {
+    "repo_key": "nginxproxymanager/nginx-proxy-manager",
+    "repo_url": "https://developer.bdsg.vn/BDSG/nginx-proxy-manager",
+    "clone_url": "https://developer.bdsg.vn/BDSG/nginx-proxy-manager.git",
+    "public_verified": true,
+    "upstream_commit": "280ed5ba3ee32135c45abf6ac3b7a28dac05fc13",
+    "public_verified_at": "2026-12-29T20:55:22Z"
+  },
+  {
+    "repo_key": "fastfetch-cli/fastfetch",
+    "repo_url": "https://developer.bdsg.vn/BDSG/fastfetch",
+    "clone_url": "https://developer.bdsg.vn/BDSG/fastfetch.git",
+    "public_verified": true,
+    "upstream_commit": "dd0c07bc4f7b21df673ffa680a4f0b6b5eb2039c",
+    "public_verified_at": "2026-12-29T20:55:24Z"
+  },
+  {
+    "repo_key": "louislam/uptime-kuma",
+    "repo_url": "https://developer.bdsg.vn/BDSG/uptime-kuma",
+    "clone_url": "https://developer.bdsg.vn/BDSG/uptime-kuma.git",
+    "public_verified": true,
+    "upstream_commit": "45eaf9d33836029ea6376b68468a2e744824db23",
+    "public_verified_at": "2026-12-29T20:55:25Z"
+  },
+  {
+    "repo_key": "sxyazi/yazi",
+    "repo_url": "https://developer.bdsg.vn/BDSG/yazi-source",
+    "clone_url": "https://developer.bdsg.vn/BDSG/yazi-source.git",
+    "public_verified": true,
+    "upstream_commit": "c462688f114c12177d4f6e91896001e4b635d87c",
+    "public_verified_at": "2026-12-29T20:55:26Z"
   }
 ]
