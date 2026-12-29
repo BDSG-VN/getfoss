@@ -75,5 +75,37 @@
       }
     ],
     "repo": "syncthing/syncthing"
+  },
+  {
+    "repo": "ladybirdbrowser/ladybird",
+    "tag": "2026.52.1 ALPHA",
+    "source": "https://download.ladybird.org/releases.json",
+    "assets": [
+      {
+        "platform": "macos",
+        "head200": true,
+        "size": 81367805,
+        "name": "ladybird-2026.52.1-macOS-arm64.dmg",
+        "url": "https://download.ladybird.org/macos/2026.52.1/ladybird-2026.52.1-macOS-arm64.dmg",
+        "sha256": "6a1ea0b7777c3d54dc65327cb70439132b48209c3201ecf4a955a6592f9c9e16",
+        "publisher_checksum_source": "https://download.ladybird.org/releases.json"
+      }
+    ]
+  },
+  {
+    "repo": "gem/oq-engine",
+    "tag": "3.26.2-1",
+    "source": "https://docs.openquake.org/oq-engine/manual/latest/getting-started/installation-instructions/windows.html",
+    "assets": [
+      {
+        "platform": "windows",
+        "head200": true,
+        "size": 404048352,
+        "name": "OpenQuake_Engine_3.26.2-1-no-toolkit.exe",
+        "url": "https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe",
+        "sha256": "cc8e02910f5b5dba63dc8e7104c99b94932fb0efffa23498ce2f0398d85d25c6",
+        "publisher_checksum_source": "https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe.sha256"
+      }
+    ]
   }
 ]

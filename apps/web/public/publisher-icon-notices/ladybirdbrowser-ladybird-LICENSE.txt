@@ -1,0 +1,12 @@
+Ladybird (ALPHA)
+Publisher artwork: https://ladybird.org/assets/img/logo-new-light.webp
+SHA256: abceb55a80e4a4c6bbee9d900266133805a4efb289e375c66698f534d1e78c54
+Publisher policy: https://ladybird.org/trademark/
+Use: unchanged factual reference, no endorsement; artwork is a direct hyperlink to the relevant official publisher project page: https://ladybird.org/
+Source root license: BSD-2-Clause
+Pinned source license: https://github.com/LadybirdBrowser/ladybird/blob/3872f8d7a5ace9324abbda07f1d58a79308dc3ba/LICENSE
+License SHA256: 275f18944ac7ba41acabbb468387c1c9e8e2f81f7d49e6442dafe37c25ffeea7
+Installer provenance: https://download.ladybird.org/macos/2026.52.1/ladybird-2026.52.1-macOS-arm64.dmg
+Publisher checksum metadata: https://download.ladybird.org/releases.json
+SHA256: 6a1ea0b7777c3d54dc65327cb70439132b48209c3201ecf4a955a6592f9c9e16
+BDSG has not installed, scanned, signed or verified the binary signature. Download is hosted by the original publisher; no BDSG redistributed binary.

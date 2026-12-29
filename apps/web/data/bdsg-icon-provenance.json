@@ -1387,5 +1387,39 @@
     "license": "LF project trademark policy external homepage link only",
     "official_homepage": "https://www.envoyproxy.io/",
     "root_source_commit": "66f759bb083321b51631ba013822462a462fb602"
+  },
+  {
+    "repo": "ladybirdbrowser/ladybird",
+    "license_notice": "/publisher-icon-notices/ladybirdbrowser-ladybird-LICENSE.txt",
+    "icon_url": "/publisher-icons/ladybirdbrowser-ladybird.webp",
+    "license_source": "https://github.com/LadybirdBrowser/ladybird/blob/3872f8d7a5ace9324abbda07f1d58a79308dc3ba/LICENSE",
+    "source_path": "https://ladybird.org/assets/img/logo-new-light.webp",
+    "policy_url": "https://ladybird.org/trademark/",
+    "sha256": "abceb55a80e4a4c6bbee9d900266133805a4efb289e375c66698f534d1e78c54",
+    "usage": "Factual reference/review/documentation permitted with no sponsorship/endorsement, not rebranding or misleading official store status; builds clearly attributed",
+    "source_url": "https://ladybird.org/assets/img/logo-new-light.webp",
+    "commit": null,
+    "git_blob": "1961ac9f44b278e858ee1789c7be6982a77b047c",
+    "state": "PUBLISHER_MARK_DIRECT_HOMEPAGE_LINK_ONLY",
+    "license": "Publisher trademark policy factual identification, direct official link only",
+    "official_homepage": "https://ladybird.org/",
+    "root_source_commit": "3872f8d7a5ace9324abbda07f1d58a79308dc3ba"
+  },
+  {
+    "repo": "gem/oq-engine",
+    "license_notice": "/publisher-icon-notices/gem-oq-engine-LICENSE.txt",
+    "icon_url": "/publisher-icons/gem-oq-engine.png",
+    "license_source": "https://github.com/gem/oq-engine/blob/dc94c2c886cc799f94e7c037ff1a671697c54841/LICENSE",
+    "source_path": "https://docs.openquake.org/oq-engine/manual/latest/_static/OQ-Logo-Standard-RGB-72DPI-01-transparent.png",
+    "policy_url": "https://www.globalquakemodel.org/faq",
+    "sha256": "de0eebd55bae618856acb39834588d4dc18ab47a82e11a329d4886909d693372",
+    "usage": "CONDITIONAL: official unmodified logo as hyperlink to actual project homepage, no endorsement; not authorization as standalone store icon/internal detail link",
+    "source_url": "https://docs.openquake.org/oq-engine/manual/latest/_static/OQ-Logo-Standard-RGB-72DPI-01-transparent.png",
+    "commit": null,
+    "git_blob": "c6ac43817fd966a0c985675976d7c614692095c7",
+    "state": "PUBLISHER_MARK_DIRECT_HOMEPAGE_LINK_ONLY",
+    "license": "Publisher trademark policy factual identification, direct official link only",
+    "official_homepage": "https://www.globalquakemodel.org/product/openquake-engine?tab=oq-platform",
+    "root_source_commit": "dc94c2c886cc799f94e7c037ff1a671697c54841"
   }
 ]

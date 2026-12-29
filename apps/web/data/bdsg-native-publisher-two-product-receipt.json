@@ -1,0 +1,54 @@
+[
+  {
+    "repo": "ladybirdbrowser/ladybird",
+    "app_title": "Ladybird (ALPHA)",
+    "source_commit": "3872f8d7a5ace9324abbda07f1d58a79308dc3ba",
+    "root_license_url": "https://github.com/LadybirdBrowser/ladybird/blob/3872f8d7a5ace9324abbda07f1d58a79308dc3ba/LICENSE",
+    "root_license_sha256": "275f18944ac7ba41acabbb468387c1c9e8e2f81f7d49e6442dafe37c25ffeea7",
+    "art_notice_url": "https://ladybird.org/trademark/",
+    "icon_url": "/publisher-icons/ladybirdbrowser-ladybird.webp",
+    "icon_source": "https://ladybird.org/assets/img/logo-new-light.webp",
+    "icon_sha256": "abceb55a80e4a4c6bbee9d900266133805a4efb289e375c66698f534d1e78c54",
+    "files": [
+      {
+        "platform": "macos",
+        "head200": true,
+        "size": 81367805,
+        "name": "ladybird-2026.52.1-macOS-arm64.dmg",
+        "url": "https://download.ladybird.org/macos/2026.52.1/ladybird-2026.52.1-macOS-arm64.dmg",
+        "sha256": "6a1ea0b7777c3d54dc65327cb70439132b48209c3201ecf4a955a6592f9c9e16",
+        "publisher_checksum_source": "https://download.ladybird.org/releases.json"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0362-ladybirdbrowser-ladybird",
+    "publisher_docs": "https://ladybird.org/download/",
+    "publisher_home": "https://ladybird.org/",
+    "status": "OFFICIAL_PUBLISHER_LINK_AND_CHECKSUM_METADATA_ONLY_NOT_RUNTIME_TESTED"
+  },
+  {
+    "repo": "gem/oq-engine",
+    "app_title": "OpenQuake Engine",
+    "source_commit": "dc94c2c886cc799f94e7c037ff1a671697c54841",
+    "root_license_url": "https://github.com/gem/oq-engine/blob/dc94c2c886cc799f94e7c037ff1a671697c54841/LICENSE",
+    "root_license_sha256": "57c8ff33c9c0cfc3ef00e650a1cc910d7ee479a8bc509f6c9209a7c2a11399d6",
+    "art_notice_url": "https://www.globalquakemodel.org/faq",
+    "icon_url": "/publisher-icons/gem-oq-engine.png",
+    "icon_source": "https://docs.openquake.org/oq-engine/manual/latest/_static/OQ-Logo-Standard-RGB-72DPI-01-transparent.png",
+    "icon_sha256": "de0eebd55bae618856acb39834588d4dc18ab47a82e11a329d4886909d693372",
+    "files": [
+      {
+        "platform": "windows",
+        "head200": true,
+        "size": 404048352,
+        "name": "OpenQuake_Engine_3.26.2-1-no-toolkit.exe",
+        "url": "https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe",
+        "sha256": "cc8e02910f5b5dba63dc8e7104c99b94932fb0efffa23498ce2f0398d85d25c6",
+        "publisher_checksum_source": "https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe.sha256"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1055-gem-oq-engine",
+    "publisher_docs": "https://docs.openquake.org/oq-engine/manual/latest/getting-started/installation-instructions/windows.html",
+    "publisher_home": "https://www.globalquakemodel.org/product/openquake-engine?tab=oq-platform",
+    "status": "OFFICIAL_PUBLISHER_LINK_AND_CHECKSUM_METADATA_ONLY_NOT_RUNTIME_TESTED"
+  }
+]

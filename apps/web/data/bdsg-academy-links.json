@@ -1108,5 +1108,15 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0829-envoyproxy-envoy",
     "title": "Envoy: Hiểu vai trò proxy dịch vụ cloud-native",
     "state": "forthcoming"
+  },
+  "ladybirdbrowser/ladybird": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0362-ladybirdbrowser-ladybird",
+    "title": "Ladybird: Khám phá kiến trúc trình duyệt độc lập",
+    "state": "forthcoming"
+  },
+  "gem/oq-engine": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1055-gem-oq-engine",
+    "title": "OpenQuake Engine: Khám phá cách tổ chức mô hình nguy cơ động đất",
+    "state": "forthcoming"
   }
 }

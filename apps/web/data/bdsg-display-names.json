@@ -82,5 +82,7 @@
   "telegramdesktop/tdesktop": "Telegram Desktop",
   "servo/servo": "Servo™ test browser",
   "istio/istio": "Istio® service mesh",
-  "envoyproxy/envoy": "Envoy® proxy"
+  "envoyproxy/envoy": "Envoy® proxy",
+  "ladybirdbrowser/ladybird": "Ladybird (ALPHA)",
+  "gem/oq-engine": "OpenQuake Engine"
 }

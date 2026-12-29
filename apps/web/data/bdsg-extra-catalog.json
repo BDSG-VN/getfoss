@@ -5476,5 +5476,63 @@
     },
     "icon": "/publisher-icons/envoyproxy-envoy.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "LadybirdBrowser",
+    "name": "ladybird",
+    "fullName": "LadybirdBrowser/ladybird",
+    "description": "Independent web browser ALPHA preview for Apple Silicon macOS 14.4 or newer. Experimental build; not recommended for ordinary or sensitive browsing. No Windows file listed here. Publisher artwork used for factual identification only; BDSG is independent and not affiliated or endorsed.",
+    "stars": 72959,
+    "forks": 0,
+    "license": "BSD-2-Clause",
+    "topics": [
+      "browser",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://ladybird.org/download/",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "pushedAt": "",
+    "version": "2026.52.1 ALPHA",
+    "downloads": {
+      "macos": {
+        "size": 81367805,
+        "name": "ladybird-2026.52.1-macOS-arm64.dmg",
+        "file": true,
+        "url": "https://download.ladybird.org/macos/2026.52.1/ladybird-2026.52.1-macOS-arm64.dmg"
+      }
+    },
+    "icon": "/publisher-icons/ladybirdbrowser-ladybird.webp",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "gem",
+    "name": "oq-engine",
+    "fullName": "gem/oq-engine",
+    "description": "Software for seismic hazard and risk analysis from the Global Earthquake Model Foundation. This official Windows installer is the no-toolkit edition. Models and data may have separate licenses; scientific and engineering use requires qualified interpretation. GEM publisher logo links directly to its relevant project page. BDSG is independent and not affiliated or endorsed.",
+    "stars": 478,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "science",
+      "education"
+    ],
+    "avatar": "",
+    "language": "Python",
+    "homepage": "https://docs.openquake.org/oq-engine/manual/latest/getting-started/installation-instructions/windows.html",
+    "url": "https://github.com/gem/oq-engine",
+    "pushedAt": "",
+    "version": "3.26.2-1",
+    "downloads": {
+      "windows": {
+        "size": 404048352,
+        "name": "OpenQuake_Engine_3.26.2-1-no-toolkit.exe",
+        "file": true,
+        "url": "https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe"
+      }
+    },
+    "icon": "/publisher-icons/gem-oq-engine.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

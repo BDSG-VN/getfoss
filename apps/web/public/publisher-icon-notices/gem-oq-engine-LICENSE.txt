@@ -1,0 +1,12 @@
+OpenQuake Engine
+Publisher artwork: https://docs.openquake.org/oq-engine/manual/latest/_static/OQ-Logo-Standard-RGB-72DPI-01-transparent.png
+SHA256: de0eebd55bae618856acb39834588d4dc18ab47a82e11a329d4886909d693372
+Publisher policy: https://www.globalquakemodel.org/faq
+Use: unchanged factual reference, no endorsement; artwork is a direct hyperlink to the relevant official publisher project page: https://www.globalquakemodel.org/product/openquake-engine?tab=oq-platform
+Source root license: AGPL-3.0
+Pinned source license: https://github.com/gem/oq-engine/blob/dc94c2c886cc799f94e7c037ff1a671697c54841/LICENSE
+License SHA256: 57c8ff33c9c0cfc3ef00e650a1cc910d7ee479a8bc509f6c9209a7c2a11399d6
+Installer provenance: https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe
+Publisher checksum metadata: https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe.sha256
+SHA256: cc8e02910f5b5dba63dc8e7104c99b94932fb0efffa23498ce2f0398d85d25c6
+BDSG has not installed, scanned, signed or verified the binary signature. Download is hosted by the original publisher; no BDSG redistributed binary.
