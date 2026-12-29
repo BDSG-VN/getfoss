@@ -1348,7 +1348,7 @@
     "usage": "ONLY direct external link to official project homepage; unmodified, no endorsement or use as BDSG mark.",
     "source_url": "https://raw.githubusercontent.com/servo/project/c84f892403a0ce5577434e3788e9c378e3158926/logo/servo-symbol-color-no-container.svg",
     "commit": "c84f892403a0ce5577434e3788e9c378e3158926",
-    "git_blob": "e31055f4c474e2b006f84316b6d39bee86f72808",
+    "git_blob": "1bff43ffbb8c4a2d2e2151e6b2bb8ea4796e3ad6",
     "state": "PUBLISHER_MARK_DIRECT_HOMEPAGE_LINK_ONLY",
     "license": "CC0-1.0 artwork, trademark usage restricted",
     "official_homepage": "https://servo.org/",
