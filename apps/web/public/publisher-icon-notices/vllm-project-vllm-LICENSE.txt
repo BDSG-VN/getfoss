@@ -1,0 +1,12 @@
+vLLM® inference server
+Official project artwork: https://vllm.ai/vLLM-Full-Logo.svg
+Exact logo SHA256: 29fbbc5dd4b83c6935cc93ac253b84186aeeabee610cc8e7f636dc9c868dfe27
+Publisher artwork/mark owner: LF Projects, LLC
+Publisher policy: https://lfprojects.org/policies/trademark-policy/
+Exact artwork only as direct official project homepage link: https://vllm.ai/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/vllm-project/vllm/blob/a072c124bf6ad490609466d358139f2653c2b32b/LICENSE
+Source license SHA256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+Source commit: a072c124bf6ad490609466d358139f2653c2b32b. Publisher release label is independent: 0.36.0
+Official release/installation documentation: https://vllm.ai/
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

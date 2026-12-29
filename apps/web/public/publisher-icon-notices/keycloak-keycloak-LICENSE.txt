@@ -1,0 +1,12 @@
+Keycloak™ identity server
+Official project artwork: https://www.keycloak.org/resources/images/logo.svg
+Exact logo SHA256: 495d6a2e3ef8e90f0b2d36d3ca9f74d88f2421c1b0d8637b51c4f55bb044da35
+Publisher artwork/mark owner: The Linux Foundation
+Publisher policy: https://www.linuxfoundation.org/legal/tm-usage
+Exact artwork only as direct official project homepage link: https://www.keycloak.org/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/keycloak/keycloak/blob/850d9030014577f9d2ef55ca6151daaa15a661e4/LICENSE.txt
+Source license SHA256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+Source commit: 850d9030014577f9d2ef55ca6151daaa15a661e4. Publisher release label is independent: 26.8.4
+Official release/installation documentation: https://www.keycloak.org/getting-started/getting-started-zip
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

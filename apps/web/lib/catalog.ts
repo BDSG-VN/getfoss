@@ -15,6 +15,11 @@ export const catalogReady = catalog.apps.length > 0;
 export const catalogDate = catalog.generatedAt;
 
 const lc = (x: string) => x.toLowerCase();
+const officialArtOnly: Readonly<Record<string,{icon:string;suffix:string}>> = Object.freeze({
+  "apache/superset": {icon:"/publisher-icons/apache-superset.svg", suffix:" Publisher logo is a mark of Apache Software Foundation; BDSG is independent and not affiliated or endorsed."},
+  "goharbor/harbor": {icon:"/publisher-icons/goharbor-harbor.png", suffix:" Publisher logo is a mark of The Linux Foundation; BDSG is independent and not affiliated or endorsed."},
+  "apache/hertzbeat": {icon:"/publisher-icons/apache-hertzbeat.svg", suffix:" Publisher logo is a mark of Apache Software Foundation; BDSG is independent and not affiliated or endorsed."},
+});
 
 /** Every app the admin panel can manage: the daily catalog plus manually added apps (no filtering). */
 export function catalogEverything(): App[] {
@@ -78,7 +83,9 @@ function visible(): App[] {
   for (const a of catalogEverything()) {
     if (hidden.has(lc(a.fullName)) || isBlocked(a.fullName)) continue;
     const d = o.descriptions[a.fullName];
-    const app = d ? { ...a, description: d } : a;
+    const item = d ? { ...a, description: d } : a;
+    const art = officialArtOnly[lc(item.fullName)];
+    const app = art ? {...item, icon:art.icon, description:item.description+art.suffix} : item;
     out.push({ ...app, categories: categoriesOf(app) });
   }
   return out;

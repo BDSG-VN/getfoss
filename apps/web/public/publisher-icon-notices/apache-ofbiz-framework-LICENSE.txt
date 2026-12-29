@@ -1,0 +1,12 @@
+Apache OFBiz® platform
+Official project artwork: https://ofbiz.apache.org/images/ofbiz_logo.png
+Exact logo SHA256: 03b381e6be823ebda41341e272096dbe44a48df3fb7741b2d79374a87155eaa6
+Publisher artwork/mark owner: Apache Software Foundation
+Publisher policy: https://www.apache.org/foundation/marks/
+Exact artwork only as direct official project homepage link: https://ofbiz.apache.org/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/apache/ofbiz-framework/blob/a11e1dda2e9d179c5bdafd19b66db771824ffc3a/LICENSE
+Source license SHA256: cbac9a0fde0598111b821378374122ab895b7f5963767e4928e85ebabab13cda
+Source commit: a11e1dda2e9d179c5bdafd19b66db771824ffc3a. Publisher release label is independent: 24.09.09
+Official release/installation documentation: https://ofbiz.apache.org/download.cgi
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

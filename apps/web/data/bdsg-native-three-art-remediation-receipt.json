@@ -1,0 +1,35 @@
+[
+  {
+    "repo": "apache/superset",
+    "icon_url": "/publisher-icons/apache-superset.svg",
+    "icon_source": "https://superset.apache.org/img/superset-logo-horiz.svg",
+    "icon_sha256": "b439797de0bbd2cd2d04a47d2ae9069ab3db508a11a36ffc4b1e1c7cc041300c",
+    "art_notice_url": "https://www.apache.org/foundation/marks/",
+    "publisher_home": "https://superset.apache.org/",
+    "publisher_docs": "https://superset.apache.org/user-docs/6.1.0/quickstart/",
+    "files": [],
+    "status": "EXISTING_LISTING_ARTWORK_ONLY_NO_NEW_SOFTWARE_LICENSE_OR_FILE_CLAIM"
+  },
+  {
+    "repo": "goharbor/harbor",
+    "icon_url": "/publisher-icons/goharbor-harbor.png",
+    "icon_source": "https://goharbor.io/img/logos/harbor-horizontal-color.png",
+    "icon_sha256": "6c0ee44dd6bf4e9a340857dd35d372d3c677874fedc71e75ed27820fe4650484",
+    "art_notice_url": "https://www.linuxfoundation.org/legal/tm-usage",
+    "publisher_home": "https://goharbor.io/",
+    "publisher_docs": "https://goharbor.io/docs/main/install-config/",
+    "files": [],
+    "status": "EXISTING_LISTING_ARTWORK_ONLY_NO_NEW_SOFTWARE_LICENSE_OR_FILE_CLAIM"
+  },
+  {
+    "repo": "apache/hertzbeat",
+    "icon_url": "/publisher-icons/apache-hertzbeat.svg",
+    "icon_source": "https://hertzbeat.apache.org/img/hertzbeat-brand.svg",
+    "icon_sha256": "91584adaa6fc3c83c155b62ce4cd5fa1d767a11b260f69f32753037d96fe4151",
+    "art_notice_url": "https://www.apache.org/foundation/marks/",
+    "publisher_home": "https://hertzbeat.apache.org/",
+    "publisher_docs": "https://hertzbeat.apache.org/blog/2026/11/02/hertzbeat-v1.9.1/",
+    "files": [],
+    "status": "EXISTING_LISTING_ARTWORK_ONLY_NO_NEW_SOFTWARE_LICENSE_OR_FILE_CLAIM"
+  }
+]

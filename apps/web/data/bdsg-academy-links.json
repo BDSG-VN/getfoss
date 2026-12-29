@@ -1158,5 +1158,75 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0162-apache-apisix",
     "title": "Apache APISIX: Cổng API và định tuyến dịch vụ",
     "state": "forthcoming"
+  },
+  "apache/airflow": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/apache-airflow-%C4%90i%E1%BB%81u-ph%E1%BB%91i-dag-v%C3%A0-pipeline-d%E1%BB%AF-li%E1%BB%87u-ai/92",
+    "title": "Apache Airflow – Điều phối DAG và pipeline dữ liệu AI",
+    "state": "learnable"
+  },
+  "apache/incubator-seata": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0900-apache-incubator-seata",
+    "title": "Apache Seata: Hiểu giao dịch phân tán",
+    "state": "forthcoming"
+  },
+  "apache/ofbiz-framework": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-1364-apache-ofbiz-framework",
+    "title": "Apache OFBiz: Khám phá hệ thống ERP nguồn mở",
+    "state": "forthcoming"
+  },
+  "etcd-io/etcd": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0473-etcd-io-etcd",
+    "title": "etcd: Tìm hiểu kho cấu hình phân tán",
+    "state": "forthcoming"
+  },
+  "keycloak/keycloak": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0647-keycloak-keycloak",
+    "title": "Keycloak: Khám phá nhận diện và phân quyền ứng dụng",
+    "state": "forthcoming"
+  },
+  "k3s-io/k3s": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0713-k3s-io-k3s",
+    "title": "K3s: Khám phá phân lớp Kubernetes nhẹ",
+    "state": "forthcoming"
+  },
+  "kubernetes/minikube": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0768-kubernetes-minikube",
+    "title": "Minikube: Khám phá Kubernetes cục bộ để học tập",
+    "state": "forthcoming"
+  },
+  "jenkinsci/jenkins": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0877-jenkinsci-jenkins",
+    "title": "Jenkins: Khám phá pipeline tự động hóa build",
+    "state": "forthcoming"
+  },
+  "jupyterlab/jupyterlab": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/jupyterlab-th%E1%BB%B1c-h%C3%A0nh-notebook-d%E1%BB%AF-li%E1%BB%87u-v%C3%A0-quy-tr%C3%ACnh-th%E1%BB%AD-nghi%E1%BB%87m-ai-c%C3%B3-th%E1%BB%83-t%C3%A1i-l%E1%BA%ADp/79",
+    "title": "JupyterLab thực hành: notebook, dữ liệu và quy trình thử nghiệm AI có thể tái lập",
+    "state": "learnable"
+  },
+  "opentofu/opentofu": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0794-opentofu-opentofu",
+    "title": "OpenTofu: Mô tả hạ tầng bằng cấu hình khai báo",
+    "state": "forthcoming"
+  },
+  "valkey-io/valkey": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0850-valkey-io-valkey",
+    "title": "Valkey: Khám phá lưu trữ key-value phân tán",
+    "state": "forthcoming"
+  },
+  "milvus-io/milvus": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0537-milvus-io-milvus",
+    "title": "Milvus: Khám phá lưu trữ và truy vấn vector",
+    "state": "forthcoming"
+  },
+  "vllm-project/vllm": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/vllm-th%E1%BB%B1c-h%C3%A0nh-tri%E1%BB%83n-khai-m%C3%B4-h%C3%ACnh-ai-api-v%C3%A0-%C4%91o-hi%E1%BB%87u-n%C4%83ng/70",
+    "title": "vLLM thực hành: triển khai mô hình AI, API và đo hiệu năng",
+    "state": "learnable"
+  },
+  "ray-project/ray": {
+    "url": "https://bdsgacademy.bdsg.vn/home/course/ray-l%E1%BA%ADp-tr%C3%ACnh-python-song-song-task-actor-v%C3%A0-pipeline-x%E1%BB%AD-l%C3%BD-ai/87",
+    "title": "Ray – Lập trình Python song song, task, actor và pipeline xử lý AI",
+    "state": "learnable"
   }
 }

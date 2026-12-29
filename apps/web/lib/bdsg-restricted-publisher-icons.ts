@@ -16,6 +16,23 @@ const homes: Readonly<Record<string, string>> = Object.freeze({
   "/publisher-icons/apache-doris.svg": "https://doris.apache.org/",
   "/publisher-icons/apache-spark.svg": "https://spark.apache.org/",
   "/publisher-icons/apache-apisix.svg": "https://apisix.apache.org/",
+  "/publisher-icons/apache-airflow.png": "https://airflow.apache.org/",
+  "/publisher-icons/apache-incubator-seata.png": "https://seata.apache.org/",
+  "/publisher-icons/apache-ofbiz-framework.png": "https://ofbiz.apache.org/",
+  "/publisher-icons/etcd-io-etcd.svg": "https://etcd.io/",
+  "/publisher-icons/keycloak-keycloak.svg": "https://www.keycloak.org/",
+  "/publisher-icons/k3s-io-k3s.svg": "https://k3s.io/",
+  "/publisher-icons/kubernetes-minikube.png": "https://minikube.sigs.k8s.io/",
+  "/publisher-icons/jenkinsci-jenkins.png": "https://www.jenkins.io/",
+  "/publisher-icons/jupyterlab-jupyterlab.png": "https://jupyterlab.readthedocs.io/en/stable/",
+  "/publisher-icons/opentofu-opentofu.svg": "https://opentofu.org/",
+  "/publisher-icons/valkey-io-valkey.svg": "https://valkey.io/",
+  "/publisher-icons/milvus-io-milvus.svg": "https://milvus.io/",
+  "/publisher-icons/vllm-project-vllm.svg": "https://vllm.ai/",
+  "/publisher-icons/ray-project-ray.svg": "https://docs.ray.io/en/latest/",
+  "/publisher-icons/apache-superset.svg": "https://superset.apache.org/",
+  "/publisher-icons/goharbor-harbor.png": "https://goharbor.io/",
+  "/publisher-icons/apache-hertzbeat.svg": "https://hertzbeat.apache.org/",
 });
 export function restrictedPublisherHome(icon?: string): string | undefined {
   return icon ? homes[icon] : undefined;

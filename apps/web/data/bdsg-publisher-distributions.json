@@ -107,5 +107,21 @@
         "publisher_checksum_source": "https://downloads.openquake.org/pkgs/windows/oq-engine/OpenQuake_Engine_3.26.2-1-no-toolkit.exe.sha256"
       }
     ]
+  },
+  {
+    "repo": "jenkinsci/jenkins",
+    "tag": "2.580.3 LTS",
+    "source": "https://www.jenkins.io/download/",
+    "assets": [
+      {
+        "platform": "linux",
+        "head200": true,
+        "size": 54054873,
+        "name": "jenkins.war",
+        "url": "https://get.jenkins.io/war-stable/2.580.3/jenkins.war",
+        "sha256": "248c149e2e8d97e57ffe68d987f00ec46c9d125130ecc25428bdbb12660b1ce0",
+        "publisher_checksum_source": "https://www.jenkins.io/download/"
+      }
+    ]
   }
 ]

@@ -1,0 +1,12 @@
+Milvus® vector database
+Official project artwork: https://milvus.io/_next/static/media/milvus_logo.393b6025.svg
+Exact logo SHA256: 828adaab14912e5a0390298743d5845c1bac4cc6837a3dc30fd9e697f8f87514
+Publisher artwork/mark owner: LF Projects, LLC
+Publisher policy: https://lfprojects.org/policies/trademark-policy/
+Exact artwork only as direct official project homepage link: https://milvus.io/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/milvus-io/milvus/blob/9b82122cf63a49321f10f6b3e6487d9eda19d770/LICENSE
+Source license SHA256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+Source commit: 9b82122cf63a49321f10f6b3e6487d9eda19d770. Publisher release label is independent: 3.0.7
+Official release/installation documentation: https://milvus.io/blog/milvus-patch-roundup-307.md
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

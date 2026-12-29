@@ -1,0 +1,12 @@
+Apache Seata™ server (incubating)
+Official project artwork: https://seata.apache.org/img/seata_logo.png
+Exact logo SHA256: 83d10625b202110cf560246369212570acaedcef98f88948df5089872003bc37
+Publisher artwork/mark owner: Apache Software Foundation
+Publisher policy: https://www.apache.org/foundation/marks/
+Exact artwork only as direct official project homepage link: https://seata.apache.org/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/apache/incubator-seata/blob/30ad972c0cad3e67eb3eda7e1dc979ada93a8952/LICENSE
+Source license SHA256: 4ac0227b44afd8074799e2a77cc41d7f33ed26c42b972d321c5d59103b9e6938
+Source commit: 30ad972c0cad3e67eb3eda7e1dc979ada93a8952. Publisher release label is independent: 2.7.0
+Official release/installation documentation: https://seata.apache.org/download/seata-server/
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

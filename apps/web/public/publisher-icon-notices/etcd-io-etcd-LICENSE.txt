@@ -1,0 +1,12 @@
+etcd® server
+Official project artwork: https://landscape.cncf.io/logos/0d8c081f2c074582caafefe4b135388d3e62c6e64ca1faf2058743c9d784f14f.svg
+Exact logo SHA256: 0d8c081f2c074582caafefe4b135388d3e62c6e64ca1faf2058743c9d784f14f
+Publisher artwork/mark owner: The Linux Foundation
+Publisher policy: https://www.linuxfoundation.org/legal/tm-usage
+Exact artwork only as direct official project homepage link: https://etcd.io/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/etcd-io/etcd/blob/ebc79446e22b1771bc940bc5833cb7f5ecf01383/LICENSE
+Source license SHA256: 43ca1b4bbf462789ba15b28373e0c536e510f49e4d05d85a7690cfee94de6f49
+Source commit: ebc79446e22b1771bc940bc5833cb7f5ecf01383. Publisher release label is independent: 3.7.5
+Official release/installation documentation: https://etcd.io/blog/2026/dec-15-patch-release/
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

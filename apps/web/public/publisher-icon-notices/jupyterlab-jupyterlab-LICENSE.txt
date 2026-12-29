@@ -1,0 +1,12 @@
+JupyterLab notebook interface
+Official project artwork: https://jupyterlab.readthedocs.io/en/stable/_static/logo-icon.png
+Exact logo SHA256: 4bf399e84971105195763bad6a2e153d688073b8a400ccab0675e8475b8bff4d
+Publisher artwork/mark owner: Project Jupyter
+Publisher policy: https://jupyter.org/governance/trademarks/
+Exact artwork only as direct official project homepage link: https://jupyterlab.readthedocs.io/en/stable/. No BDSG affiliation or endorsement.
+Pinned source root license: BSD-3-Clause
+Source license URL: https://github.com/jupyterlab/jupyterlab/blob/88e8203f85997960fa3f6f0a20b7eb7e6921bf49/LICENSE
+Source license SHA256: 56b2e89eae0571033d778a9790872f17ee219c723b826399052522ddb94b2853
+Source commit: 88e8203f85997960fa3f6f0a20b7eb7e6921bf49. Publisher release label is independent: 4.7.0
+Official release/installation documentation: https://jupyterlab.readthedocs.io/en/stable/getting_started/changelog.html
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

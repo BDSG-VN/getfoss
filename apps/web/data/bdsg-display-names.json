@@ -92,5 +92,19 @@
   "apache/skywalking": "Apache SkyWalking™",
   "apache/doris": "Apache Doris™",
   "apache/spark": "Apache Spark™",
-  "apache/apisix": "Apache APISIX™"
+  "apache/apisix": "Apache APISIX™",
+  "apache/airflow": "Apache Airflow®",
+  "apache/incubator-seata": "Apache Seata™ server (incubating)",
+  "apache/ofbiz-framework": "Apache OFBiz® platform",
+  "etcd-io/etcd": "etcd® server",
+  "keycloak/keycloak": "Keycloak™ identity server",
+  "k3s-io/k3s": "K3s™ cluster",
+  "kubernetes/minikube": "minikube local Kubernetes® cluster",
+  "jenkinsci/jenkins": "Jenkins® automation server",
+  "jupyterlab/jupyterlab": "JupyterLab notebook interface",
+  "opentofu/opentofu": "OpenTofu® infrastructure CLI",
+  "valkey-io/valkey": "Valkey® data server",
+  "milvus-io/milvus": "Milvus® vector database",
+  "vllm-project/vllm": "vLLM® inference server",
+  "ray-project/ray": "Ray® compute cluster"
 }

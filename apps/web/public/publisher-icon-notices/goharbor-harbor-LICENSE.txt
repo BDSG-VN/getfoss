@@ -1,0 +1,7 @@
+Existing Store listing artwork-only remediation: goharbor/harbor
+Publisher artwork URL: https://goharbor.io/img/logos/harbor-horizontal-color.png
+Original SHA256: 6c0ee44dd6bf4e9a340857dd35d372d3c677874fedc71e75ed27820fe4650484
+Publisher trademark policy: https://www.linuxfoundation.org/legal/tm-usage
+Displayed unchanged only as direct official project homepage link: https://goharbor.io/. No BDSG affiliation or endorsement.
+Publisher documentation: https://goharbor.io/docs/main/install-config/
+Existing source/edition/file metadata unchanged; no additional root source license or installer verification claimed in this artwork-only repair.

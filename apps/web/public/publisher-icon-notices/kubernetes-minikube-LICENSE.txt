@@ -1,0 +1,12 @@
+minikube local Kubernetes® cluster
+Official project artwork: https://minikube.sigs.k8s.io/favicons/apple-touch-icon-180x180.png
+Exact logo SHA256: 0a21a9525599d4846d281260ea947c687bf43b2fad2a6d80247914041ea1b887
+Publisher artwork/mark owner: The Linux Foundation
+Publisher policy: https://www.linuxfoundation.org/legal/tm-usage
+Exact artwork only as direct official project homepage link: https://minikube.sigs.k8s.io/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/kubernetes/minikube/blob/6a62ace1680a4068f6a9f01dc793ccb981d6474c/LICENSE
+Source license SHA256: d37370a858c97dfbb12d3157ee36f8cbfe9a41a24f00a1f0e4b20e0a76e17842
+Source commit: 6a62ace1680a4068f6a9f01dc793ccb981d6474c. Publisher release label is independent: v1.39.0
+Official release/installation documentation: https://minikube.sigs.k8s.io/docs/start/
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

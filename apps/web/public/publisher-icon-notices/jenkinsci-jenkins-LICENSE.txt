@@ -1,0 +1,15 @@
+Jenkins® automation server
+Official project artwork: https://www.jenkins.io/images/logo_128.png
+Exact logo SHA256: 2b2e8a867ee229c5b848982a4d30ba1f015d122a262bb8d86b0f054cb084f6d3
+Publisher artwork/mark owner: LF CHARITIES, Inc.; artwork attributed to Jenkins project, CC BY-SA 3.0
+Publisher policy: https://www.jenkins.io/artwork/
+Exact artwork only as direct official project homepage link: https://www.jenkins.io/. No BDSG affiliation or endorsement.
+Pinned source root license: MIT
+Source license URL: https://github.com/jenkinsci/jenkins/blob/63cd463c05218855def21a9f9f18d4c0f62f25e3/LICENSE.txt
+Source license SHA256: 0599d996b7b64a61ff60fabb4b69dc807b6d396abbc6d2ddb43c3dc36204b89d
+Source commit: 63cd463c05218855def21a9f9f18d4c0f62f25e3. Publisher release label is independent: 2.580.3 LTS
+Official release/installation documentation: https://www.jenkins.io/download/
+Artwork: Jenkins project attribution https://www.jenkins.io/artwork/ ; CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ .
+Official Java WAR: https://get.jenkins.io/war-stable/2.580.3/jenkins.war
+Publisher SHA256 metadata: 248c149e2e8d97e57ffe68d987f00ec46c9d125130ecc25428bdbb12660b1ce0
+No install, scan or signature verification. Original publisher-hosted file only.

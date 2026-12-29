@@ -1,0 +1,7 @@
+Existing Store listing artwork-only remediation: apache/hertzbeat
+Publisher artwork URL: https://hertzbeat.apache.org/img/hertzbeat-brand.svg
+Original SHA256: 91584adaa6fc3c83c155b62ce4cd5fa1d767a11b260f69f32753037d96fe4151
+Publisher trademark policy: https://www.apache.org/foundation/marks/
+Displayed unchanged only as direct official project homepage link: https://hertzbeat.apache.org/. No BDSG affiliation or endorsement.
+Publisher documentation: https://hertzbeat.apache.org/blog/2026/11/02/hertzbeat-v1.9.1/
+Existing source/edition/file metadata unchanged; no additional root source license or installer verification claimed in this artwork-only repair.

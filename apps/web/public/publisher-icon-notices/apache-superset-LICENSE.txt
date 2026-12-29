@@ -1,0 +1,7 @@
+Existing Store listing artwork-only remediation: apache/superset
+Publisher artwork URL: https://superset.apache.org/img/superset-logo-horiz.svg
+Original SHA256: b439797de0bbd2cd2d04a47d2ae9069ab3db508a11a36ffc4b1e1c7cc041300c
+Publisher trademark policy: https://www.apache.org/foundation/marks/
+Displayed unchanged only as direct official project homepage link: https://superset.apache.org/. No BDSG affiliation or endorsement.
+Publisher documentation: https://superset.apache.org/user-docs/6.1.0/quickstart/
+Existing source/edition/file metadata unchanged; no additional root source license or installer verification claimed in this artwork-only repair.

@@ -1,0 +1,12 @@
+K3s™ cluster
+Official project artwork: https://k3s.io/img/k3s-logo-light.svg
+Exact logo SHA256: 2a6147916f824bdd8451298c9a9000fd2f89a25265651f517a377a9f4837add8
+Publisher artwork/mark owner: The Linux Foundation
+Publisher policy: https://www.linuxfoundation.org/legal/tm-usage
+Exact artwork only as direct official project homepage link: https://k3s.io/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/k3s-io/k3s/blob/e5d2c97f9f0038388ed808ede52df86a6d492595/LICENSE
+Source license SHA256: 0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+Source commit: e5d2c97f9f0038388ed808ede52df86a6d492595. Publisher release label is independent: v1.36.8+k3s1
+Official release/installation documentation: https://docs.k3s.io/release-notes/v1.36.X
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

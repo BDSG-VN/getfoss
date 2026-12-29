@@ -1,0 +1,12 @@
+Valkey® data server
+Official project artwork: https://valkey.io/img/valkey-horizontal.svg
+Exact logo SHA256: b4878cd62f3ffa2e8f4fff9cf66fe00fde0b483a63d8e3c38ee5336e7fd1e0c3
+Publisher artwork/mark owner: LF Projects, LLC
+Publisher policy: https://lfprojects.org/policies/trademark-policy/
+Exact artwork only as direct official project homepage link: https://valkey.io/. No BDSG affiliation or endorsement.
+Pinned source root license: BSD-3-Clause
+Source license URL: https://github.com/valkey-io/valkey/blob/dda9128cfd7cc3be733dd3a9178cc0ddf925c4bd/COPYING
+Source license SHA256: 9a67d40ae9076cd60b9d228135a9c0ce5d60f84f0c54c472965d4e03fdeb8f8f
+Source commit: dda9128cfd7cc3be733dd3a9178cc0ddf925c4bd. Publisher release label is independent: 9.2.2
+Official release/installation documentation: https://valkey.io/download/
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

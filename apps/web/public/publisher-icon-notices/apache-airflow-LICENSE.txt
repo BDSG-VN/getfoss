@@ -1,0 +1,12 @@
+Apache Airflow®
+Official project artwork: https://airflow.apache.org/favicons/apple-touch-icon-180x180.png
+Exact logo SHA256: bfef77848ac76d76738020aa2b6671745c85e849b52f3ec0cc7153c52afadc4f
+Publisher artwork/mark owner: Apache Software Foundation
+Publisher policy: https://www.apache.org/foundation/marks/
+Exact artwork only as direct official project homepage link: https://airflow.apache.org/. No BDSG affiliation or endorsement.
+Pinned source root license: Apache-2.0
+Source license URL: https://github.com/apache/airflow/blob/d6a695dc3efcee665d24ecf0a78af709448f254a/LICENSE
+Source license SHA256: cb0d37346e7916e782a2904dc5b8c8cdb8424eac5effb91ac409329c883619d4
+Source commit: d6a695dc3efcee665d24ecf0a78af709448f254a. Publisher release label is independent: 3.4.1
+Official release/installation documentation: https://airflow.apache.org/docs/apache-airflow/stable/installation/index.html
+No verified direct download, installer, checksum or runtime; follow publisher documentation.

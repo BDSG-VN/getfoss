@@ -1,0 +1,12 @@
+OpenTofu® infrastructure CLI
+Official project artwork: https://opentofu.org/favicons/favicon.svg
+Exact logo SHA256: a903ba2f5bb9acf7ae234ae61e641367152869f1e5ea2010fb8aea56d91b8622
+Publisher artwork/mark owner: LF Projects, LLC
+Publisher policy: https://lfprojects.org/policies/trademark-policy/
+Exact artwork only as direct official project homepage link: https://opentofu.org/. No BDSG affiliation or endorsement.
+Pinned source root license: MPL-2.0
+Source license URL: https://github.com/opentofu/opentofu/blob/bccaba5683f568cbf3f821d05606c2e945e2be6d/LICENSE
+Source license SHA256: 142b957651baf401646dd7f3d855cb7c4f6f0921d645faa27e7cb540bc33cf4c
+Source commit: bccaba5683f568cbf3f821d05606c2e945e2be6d. Publisher release label is independent: 1.13.0
+Official release/installation documentation: https://opentofu.org/docs/intro/install/
+No verified direct download, installer, checksum or runtime; follow publisher documentation.
