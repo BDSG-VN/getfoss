@@ -1,0 +1,308 @@
+[
+  {
+    "repo": "dbeaver/dbeaver",
+    "app_title": "DBeaver Community",
+    "source_commit": "15a06ccfe6766361d483bbfe9764f6886bcd0dbf",
+    "root_license_url": "https://raw.githubusercontent.com/dbeaver/dbeaver/15a06ccfe6766361d483bbfe9764f6886bcd0dbf/LICENSE.md",
+    "root_license_sha256": "0834a04ee1a883271abb98ab1882b72cf690c6e84536e3af01dc2bc33b7011c6",
+    "icon_url": "/publisher-icons/dbeaver-dbeaver.png",
+    "icon_source": "https://raw.githubusercontent.com/dbeaver/dbeaver/15a06ccfe6766361d483bbfe9764f6886bcd0dbf/product/community/icons-sources/icon_512x512.png",
+    "icon_sha256": "9e028698815a9f02a3b7d7d9dfafb3f6ff3803cea8050832527dabdece862a9a",
+    "release_url": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.1",
+    "files": [
+      {
+        "name": "dbeaver-ce-26.3.1-macos-x86_64.dmg",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-macos-x86_64.dmg",
+        "head200": true,
+        "size": 133468744,
+        "platform": "macos",
+        "id": 912052047,
+        "sha256": "8f0b31d62b63ab481957ee129463b922e45e817effad256722a4a26aec0c24eb"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-linux-x86_64.deb",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-x86_64.deb",
+        "head200": true,
+        "size": 136678792,
+        "platform": "linux",
+        "id": 912051509,
+        "sha256": "42f27e20e6adcb8652e5177a46a2cee10e7693e7d74894b5b6043da07ffb2a88"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-windows-x86_64.exe",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
+        "head200": true,
+        "size": 119845168,
+        "platform": "windows",
+        "id": 912052769,
+        "sha256": "2a637e912596569340cacdc53d03bb1812e4b1265f4f33a5119d733fa204d4d2"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-linux-aarch64.deb",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-aarch64.deb",
+        "head200": true,
+        "size": 135727904,
+        "platform": "linux",
+        "id": 912052713,
+        "sha256": "4366439037b2fe1f98db4f8f61ba92ca29cb421fa8bfb06038c1d3a515129ae8"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-windows-aarch64.exe",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-aarch64.exe",
+        "head200": true,
+        "size": 115123112,
+        "platform": "windows",
+        "id": 912052089,
+        "sha256": "10047b6fc574385afc1df647cea7fc8ee45936f994a99133d370dd0cea235bd0"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-macos-aarch64.dmg",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-macos-aarch64.dmg",
+        "head200": true,
+        "size": 132136544,
+        "platform": "macos",
+        "id": 912052017,
+        "sha256": "e05a8c547893919976edf3b0db167d7d977befbf9af9a352cdb24ba4721e5552"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0476-dbeaver-dbeaver",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "aaif-goose/goose",
+    "app_title": "Goose",
+    "source_commit": "250d77def390b48065d22aa8841e1404361b69d8",
+    "root_license_url": "https://raw.githubusercontent.com/aaif-goose/goose/250d77def390b48065d22aa8841e1404361b69d8/LICENSE",
+    "root_license_sha256": "44459b86c2e96fdbfd8a6b5c33d30d4b04b5293fcb2ec96fe4dcc4e0f90b8962",
+    "icon_url": "/publisher-icons/aaif-goose-goose.png",
+    "icon_source": "https://raw.githubusercontent.com/aaif-goose/goose/250d77def390b48065d22aa8841e1404361b69d8/ui/desktop/src/images/icon-512.png",
+    "icon_sha256": "19cfc037d273b4e7989aaa39303249400d26f393431e21f120decf94792d48cd",
+    "release_url": "https://github.com/aaif-goose/goose/releases/tag/v1.64.0",
+    "files": [
+      {
+        "name": "Goose-darwin-arm64.zip",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-darwin-arm64.zip",
+        "head200": true,
+        "size": 184190470,
+        "platform": "macos",
+        "id": 897152460,
+        "sha256": "91823d6765a960ed44bff4638eba241877c1ef75ef6edcb13fea10cb40e6c8f4"
+      },
+      {
+        "name": "Goose-win32-x64-setup.exe",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-win32-x64-setup.exe",
+        "head200": true,
+        "size": 163337512,
+        "platform": "windows",
+        "id": 897183835,
+        "sha256": "0bda3a2351f9043c9e8799396290cfa4d5e2b19b978b1845ff2881ec91acaf96"
+      },
+      {
+        "name": "goose_1.64.0_amd64.deb",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose_1.64.0_amd64.deb",
+        "head200": true,
+        "size": 140650656,
+        "platform": "linux",
+        "id": 897155601,
+        "sha256": "86285501db3f937097ed4b2342b6d40ac325ec9701e6ddbd702e6998bf998254"
+      },
+      {
+        "name": "Goose-darwin-x64.zip",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-darwin-x64.zip",
+        "head200": true,
+        "size": 196329166,
+        "platform": "macos",
+        "id": 897151859,
+        "sha256": "240de52545e31a510d761f78ee50ce72850ef33b3443292182d06d26f474f757"
+      },
+      {
+        "name": "goose_1.64.0_arm64.deb",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose_1.64.0_arm64.deb",
+        "head200": true,
+        "size": 131968288,
+        "platform": "linux",
+        "id": 897153070,
+        "sha256": "983f7603ebc7062735c385d9ed5fb11f9354395c97689d842d2ed0d1d2f514d9"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0090-aaif-goose-goose",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "koreader/koreader",
+    "app_title": "KOReader",
+    "source_commit": "efe768eaee61c6028456fdb847ee21bf310528a9",
+    "root_license_url": "https://raw.githubusercontent.com/koreader/koreader/efe768eaee61c6028456fdb847ee21bf310528a9/COPYING",
+    "root_license_sha256": "57c8ff33c9c0cfc3ef00e650a1cc910d7ee479a8bc509f6c9209a7c2a11399d6",
+    "icon_url": "/publisher-icons/koreader-koreader.png",
+    "icon_source": "https://raw.githubusercontent.com/koreader/koreader/efe768eaee61c6028456fdb847ee21bf310528a9/platform/linux/icons/512x512/koreader.png",
+    "icon_sha256": "02d2aeb28d44e125f8cbf6b316c881528b0c37f9a116ee12e0957d4a542269dd",
+    "release_url": "https://github.com/koreader/koreader/releases/tag/v2026.07.1",
+    "files": [
+      {
+        "name": "koreader-v2026.07.1-x86_64.AppImage",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-v2026.07.1-x86_64.AppImage",
+        "head200": true,
+        "size": 40370488,
+        "platform": "linux",
+        "id": 497835003,
+        "sha256": "e60ed106cf4e824d50394a259b3aa6c46fb1daee189df73a1734e5732b5dc245"
+      },
+      {
+        "name": "koreader-android-x86-v2026.07.1.apk",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-x86-v2026.07.1.apk",
+        "head200": true,
+        "size": 30674543,
+        "platform": "android",
+        "id": 497833676,
+        "sha256": "3cd979cc6474308ce37c408a8753fce27898249599e6ec6875d34ecd9b3d4144"
+      },
+      {
+        "name": "koreader-android-arm-v2026.07.1.apk",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm-v2026.07.1.apk",
+        "head200": true,
+        "size": 29085335,
+        "platform": "android",
+        "id": 497833602,
+        "sha256": "37c5b72202241ee8e85d186b9147534ffde28d39a98981e3e8f794274ee7df93"
+      },
+      {
+        "name": "koreader-android-arm64-v2026.07.1.apk",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
+        "head200": true,
+        "size": 30084751,
+        "platform": "android",
+        "id": 497833549,
+        "sha256": "89cecbe06eacd2ff7d91e37152d6beeb52809f2ca38060b6515ed8b00d152412"
+      },
+      {
+        "name": "koreader-v2026.07.1-aarch64.AppImage",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-v2026.07.1-aarch64.AppImage",
+        "head200": true,
+        "size": 40366288,
+        "platform": "linux",
+        "id": 497834818,
+        "sha256": "fff2394e2d896f4df61501d89c1ae7f53903c34433b5e587551ed2279f90ab10"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0776-koreader-koreader",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "NaiboWang/EasySpider",
+    "app_title": "EasySpider",
+    "source_commit": "da3a60a350b5b09153df3ea0bce2d71e70157732",
+    "root_license_url": "https://raw.githubusercontent.com/NaiboWang/EasySpider/da3a60a350b5b09153df3ea0bce2d71e70157732/LICENSE",
+    "root_license_sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+    "icon_url": "/publisher-icons/naibowang-easyspider.png",
+    "icon_source": "https://raw.githubusercontent.com/NaiboWang/EasySpider/da3a60a350b5b09153df3ea0bce2d71e70157732/ElectronJS/EasySpider_en/assets/icon-128.png",
+    "icon_sha256": "99564d826d3ac238a8ede9f40da56436f167a35a97de0ef4a2121a625f9f701c",
+    "release_url": "https://github.com/NaiboWang/EasySpider/releases/tag/v0.6.5",
+    "files": [
+      {
+        "name": "EasySpider_0.6.5_Windows_x64.7z",
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_Windows_x64.7z",
+        "head200": true,
+        "size": 378612326,
+        "platform": "windows",
+        "id": 570156438,
+        "sha256": "5b60c019d53ddc442b2f1eba1fa2c7ffb13be41f0556501407927eae87013fa4"
+      },
+      {
+        "name": "EasySpider_0.6.5_MacOS_Apple_Arm_Chip.7z",
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_MacOS_Apple_Arm_Chip.7z",
+        "head200": true,
+        "size": 614724385,
+        "platform": "macos",
+        "id": 570154798,
+        "sha256": "0c78e62aba0cbbaa05691f865f0212288d9e2cdc81db8b1345fa66dc4f1c182d"
+      },
+      {
+        "name": "EasySpider_0.6.5_Linux_x64.tar.xz",
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_Linux_x64.tar.xz",
+        "head200": true,
+        "size": 384994120,
+        "platform": "linux",
+        "id": 570153817,
+        "sha256": "88f6f53fa9275c18c8d3932a72810a0ec7c4432011ce3025adee382894de6866"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0556-naibowang-easyspider",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "spacedriveapp/spacedrive",
+    "app_title": "Spacedrive",
+    "source_commit": "628114d17c1789bdcccabf1991c5f14793d921a4",
+    "root_license_url": "https://raw.githubusercontent.com/spacedriveapp/spacedrive/628114d17c1789bdcccabf1991c5f14793d921a4/LICENSE",
+    "root_license_sha256": "57b9dfbad7aaae518f06685835124ca850c722aceef664feaf6a05144b0e7ae8",
+    "icon_url": "/publisher-icons/spacedriveapp-spacedrive.png",
+    "icon_source": "https://raw.githubusercontent.com/spacedriveapp/spacedrive/628114d17c1789bdcccabf1991c5f14793d921a4/.github/logo.png",
+    "icon_sha256": "dfe1fed20ef7ef4e11c398564f9bad45937261f491396ae702f9baa9c1c94374",
+    "release_url": "https://github.com/spacedriveapp/spacedrive/releases/tag/0.4.3",
+    "files": [
+      {
+        "name": "Spacedrive-linux-x86_64.deb",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-linux-x86_64.deb",
+        "head200": true,
+        "size": 89520954,
+        "platform": "linux",
+        "id": 234065251,
+        "sha256": ""
+      },
+      {
+        "name": "Spacedrive-darwin-aarch64.dmg",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-aarch64.dmg",
+        "head200": true,
+        "size": 83734297,
+        "platform": "macos",
+        "id": 234065257,
+        "sha256": ""
+      },
+      {
+        "name": "Spacedrive-windows-x86_64.msi",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-windows-x86_64.msi",
+        "head200": true,
+        "size": 91103232,
+        "platform": "windows",
+        "id": 234065255,
+        "sha256": ""
+      },
+      {
+        "name": "Spacedrive-darwin-x86_64.dmg",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-x86_64.dmg",
+        "head200": true,
+        "size": 89883866,
+        "platform": "macos",
+        "id": 234065254,
+        "sha256": ""
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0626-spacedriveapp-spacedrive",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "DevToys-app/DevToys",
+    "app_title": "DevToys",
+    "source_commit": "2dbbc8aa594978d11165a0e8112243c96a277dbc",
+    "root_license_url": "https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/LICENSE.md",
+    "root_license_sha256": "dab6c9a4f219185c9d26fe229c8f55881628fd0e11a79e19dd794c08c1a81425",
+    "icon_url": "/publisher-icons/devtoys-app-devtoys.png",
+    "icon_source": "https://raw.githubusercontent.com/DevToys-app/DevToys/2dbbc8aa594978d11165a0e8112243c96a277dbc/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png",
+    "icon_sha256": "291b0f23606ea87c1e489d4b7e1d8125d21b90e786e08de4e01328dbdb0877e3",
+    "release_url": "https://github.com/DevToys-app/DevToys/releases/tag/v1.0.13.0",
+    "files": [
+      {
+        "name": "64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle",
+        "url": "https://github.com/DevToys-app/DevToys/releases/download/v1.0.13.0/64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle",
+        "head200": true,
+        "size": 166568573,
+        "platform": "windows",
+        "id": 118559923,
+        "sha256": ""
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0766-devtoys-app-devtoys",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  }
+]

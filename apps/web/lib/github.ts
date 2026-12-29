@@ -149,7 +149,7 @@ async function search(q: string, perPage: number, page = 1, licensedOnly = true)
   return licensedOnly ? apps.filter(isOpen) : apps;
 }
 
-const JUNK = /(source|src|debug|sha\d*|checksum|\.sig|\.asc|\.sbom|\.blockmap|\.yml|\.txt|\.json)/i;
+const JUNK = /(source|src|debug|(?:^|[._-])sha(?:1|224|256|384|512)?(?:sums?)?(?:[._-]|$)|checksum|\.sig|\.asc|\.sbom|\.blockmap|\.yml|\.txt|\.json)/i;
 
 /** Best release file for a platform (skips checksums, sources, debug builds). */
 export function pickAsset(assets: Asset[], id: PlatformId): Asset | undefined {

@@ -41,5 +41,11 @@
   "sharex/sharex": "ShareX",
   "upscayl/upscayl": "Upscayl",
   "cherryhq/cherry-studio": "Cherry Studio",
-  "logseq/logseq": "Logseq"
+  "logseq/logseq": "Logseq",
+  "dbeaver/dbeaver": "DBeaver Community",
+  "aaif-goose/goose": "Goose",
+  "koreader/koreader": "KOReader",
+  "naibowang/easyspider": "EasySpider",
+  "spacedriveapp/spacedrive": "Spacedrive",
+  "devtoys-app/devtoys": "DevToys"
 }

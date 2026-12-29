@@ -898,5 +898,35 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0547-logseq-logseq",
     "title": "Logseq: Tổ chức tri thức bằng ghi chú liên kết",
     "state": "forthcoming"
+  },
+  "dbeaver/dbeaver": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0476-dbeaver-dbeaver",
+    "title": "DBeaver: Khám phá giao diện làm việc với cơ sở dữ liệu",
+    "state": "forthcoming"
+  },
+  "aaif-goose/goose": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0090-aaif-goose-goose",
+    "title": "Goose: Trợ lý lập trình có công cụ và kiểm thử",
+    "state": "forthcoming"
+  },
+  "koreader/koreader": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0776-koreader-koreader",
+    "title": "KOReader: Khám phá ứng dụng đọc sách điện tử",
+    "state": "forthcoming"
+  },
+  "naibowang/easyspider": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0556-naibowang-easyspider",
+    "title": "EasySpider: Khám phá giao diện tạo workflow kiểm thử web",
+    "state": "forthcoming"
+  },
+  "spacedriveapp/spacedrive": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0626-spacedriveapp-spacedrive",
+    "title": "Spacedrive: Khám phá tổ chức tệp phân tán",
+    "state": "forthcoming"
+  },
+  "devtoys-app/devtoys": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0766-devtoys-app-devtoys",
+    "title": "DevToys: Khám phá công cụ biến đổi dữ liệu dành cho developer",
+    "state": "forthcoming"
   }
 }

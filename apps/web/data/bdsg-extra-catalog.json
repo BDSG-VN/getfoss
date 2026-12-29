@@ -3903,5 +3903,233 @@
     },
     "icon": "/publisher-icons/logseq-logseq.png",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "dbeaver",
+    "name": "dbeaver",
+    "fullName": "dbeaver/dbeaver",
+    "description": "Database management client, Community Edition. Official Linux, Windows and macOS packages for matching CPU architecture.",
+    "stars": 52844,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "database",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Java",
+    "homepage": "https://github.com/dbeaver/dbeaver",
+    "url": "https://github.com/dbeaver/dbeaver",
+    "pushedAt": "",
+    "version": "26.3.1",
+    "downloads": {
+      "macos": {
+        "size": 133468744,
+        "name": "dbeaver-ce-26.3.1-macos-x86_64.dmg",
+        "file": true,
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-macos-x86_64.dmg"
+      },
+      "linux": {
+        "size": 136678792,
+        "name": "dbeaver-ce-26.3.1-linux-x86_64.deb",
+        "file": true,
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-x86_64.deb"
+      },
+      "windows": {
+        "size": 119845168,
+        "name": "dbeaver-ce-26.3.1-windows-x86_64.exe",
+        "file": true,
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe"
+      }
+    },
+    "icon": "/publisher-icons/dbeaver-dbeaver.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "aaif-goose",
+    "name": "goose",
+    "fullName": "aaif-goose/goose",
+    "description": "Desktop coding and AI agent application. Official Linux packages, Windows setup, and macOS archives. Model configuration and permissions are required.",
+    "stars": 58359,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "ai",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/aaif-goose/goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "pushedAt": "",
+    "version": "1.64.0",
+    "downloads": {
+      "macos": {
+        "size": 196329166,
+        "name": "Goose-darwin-x64.zip",
+        "file": true,
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-darwin-x64.zip"
+      },
+      "linux": {
+        "size": 140650656,
+        "name": "goose_1.64.0_amd64.deb",
+        "file": true,
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose_1.64.0_amd64.deb"
+      },
+      "windows": {
+        "size": 163337512,
+        "name": "Goose-win32-x64-setup.exe",
+        "file": true,
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-win32-x64-setup.exe"
+      }
+    },
+    "icon": "/publisher-icons/aaif-goose-goose.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "koreader",
+    "name": "koreader",
+    "fullName": "koreader/koreader",
+    "description": "Document and e-book reader for Android, desktop Linux and dedicated e-readers. Listed files are official Android/Linux packages; device-specific e-reader downloads are on publisher release page.",
+    "stars": 32158,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "reader",
+      "books"
+    ],
+    "avatar": "",
+    "language": "Lua",
+    "homepage": "https://github.com/koreader/koreader",
+    "url": "https://github.com/koreader/koreader",
+    "pushedAt": "",
+    "version": "2026.07.1",
+    "downloads": {
+      "android": {
+        "size": 30084751,
+        "name": "koreader-android-arm64-v2026.07.1.apk",
+        "file": true,
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk"
+      },
+      "linux": {
+        "size": 40370488,
+        "name": "koreader-v2026.07.1-x86_64.AppImage",
+        "file": true,
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-v2026.07.1-x86_64.AppImage"
+      }
+    },
+    "icon": "/publisher-icons/koreader-koreader.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "NaiboWang",
+    "name": "EasySpider",
+    "fullName": "NaiboWang/EasySpider",
+    "description": "Visual web data extraction desktop application for authorized sources. Official platform archives from the publisher.",
+    "stars": 44872,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "web-scraping",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "JavaScript",
+    "homepage": "https://github.com/NaiboWang/EasySpider",
+    "url": "https://github.com/NaiboWang/EasySpider",
+    "pushedAt": "",
+    "version": "0.6.5",
+    "downloads": {
+      "macos": {
+        "size": 614724385,
+        "name": "EasySpider_0.6.5_MacOS_Apple_Arm_Chip.7z",
+        "file": true,
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_MacOS_Apple_Arm_Chip.7z"
+      },
+      "linux": {
+        "size": 384994120,
+        "name": "EasySpider_0.6.5_Linux_x64.tar.xz",
+        "file": true,
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_Linux_x64.tar.xz"
+      },
+      "windows": {
+        "size": 378612326,
+        "name": "EasySpider_0.6.5_Windows_x64.7z",
+        "file": true,
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_Windows_x64.7z"
+      }
+    },
+    "icon": "/publisher-icons/naibowang-easyspider.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "spacedriveapp",
+    "name": "spacedrive",
+    "fullName": "spacedriveapp/spacedrive",
+    "description": "Multi-platform file management application. Official desktop packages for Windows, macOS and Linux; feature availability may vary.",
+    "stars": 39993,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "file-manager",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/spacedriveapp/spacedrive",
+    "url": "https://github.com/spacedriveapp/spacedrive",
+    "pushedAt": "",
+    "version": "0.4.3",
+    "downloads": {
+      "macos": {
+        "size": 89883866,
+        "name": "Spacedrive-darwin-x86_64.dmg",
+        "file": true,
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-x86_64.dmg"
+      },
+      "linux": {
+        "size": 89520954,
+        "name": "Spacedrive-linux-x86_64.deb",
+        "file": true,
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-linux-x86_64.deb"
+      },
+      "windows": {
+        "size": 91103232,
+        "name": "Spacedrive-windows-x86_64.msi",
+        "file": true,
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-windows-x86_64.msi"
+      }
+    },
+    "icon": "/publisher-icons/spacedriveapp-spacedrive.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "DevToys-app",
+    "name": "DevToys",
+    "fullName": "DevToys-app/DevToys",
+    "description": "Developer toolbox with text, data and encoding utilities. Official Windows MSIX bundle for this release; other desktop systems are not asserted for this file.",
+    "stars": 32446,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "developer-tools",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "C#",
+    "homepage": "https://github.com/DevToys-app/DevToys",
+    "url": "https://github.com/DevToys-app/DevToys",
+    "pushedAt": "",
+    "version": "1.0.13.0",
+    "downloads": {
+      "windows": {
+        "size": 166568573,
+        "name": "64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle",
+        "file": true,
+        "url": "https://github.com/DevToys-app/DevToys/releases/download/v1.0.13.0/64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle"
+      }
+    },
+    "icon": "/publisher-icons/devtoys-app-devtoys.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

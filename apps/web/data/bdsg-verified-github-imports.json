@@ -2512,5 +2512,281 @@
     ],
     "repo": "logseq/logseq",
     "source": "https://github.com/logseq/logseq/releases/tag/2.0.4"
+  },
+  {
+    "name": "26.3.1",
+    "date": "2026-12-20T18:45:41Z",
+    "tag": "26.3.1",
+    "api": "https://api.github.com/repos/dbeaver/dbeaver/releases/latest",
+    "assets": [
+      {
+        "name": "dbeaver-ce-26.3.1-macos-x86_64.dmg",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-macos-x86_64.dmg",
+        "head200": true,
+        "size": 133468744,
+        "platform": "macos",
+        "id": 912052047,
+        "sha256": "8f0b31d62b63ab481957ee129463b922e45e817effad256722a4a26aec0c24eb"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-linux-x86_64.deb",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-x86_64.deb",
+        "head200": true,
+        "size": 136678792,
+        "platform": "linux",
+        "id": 912051509,
+        "sha256": "42f27e20e6adcb8652e5177a46a2cee10e7693e7d74894b5b6043da07ffb2a88"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-windows-x86_64.exe",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
+        "head200": true,
+        "size": 119845168,
+        "platform": "windows",
+        "id": 912052769,
+        "sha256": "2a637e912596569340cacdc53d03bb1812e4b1265f4f33a5119d733fa204d4d2"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-linux-aarch64.deb",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-aarch64.deb",
+        "head200": true,
+        "size": 135727904,
+        "platform": "linux",
+        "id": 912052713,
+        "sha256": "4366439037b2fe1f98db4f8f61ba92ca29cb421fa8bfb06038c1d3a515129ae8"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-windows-aarch64.exe",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-aarch64.exe",
+        "head200": true,
+        "size": 115123112,
+        "platform": "windows",
+        "id": 912052089,
+        "sha256": "10047b6fc574385afc1df647cea7fc8ee45936f994a99133d370dd0cea235bd0"
+      },
+      {
+        "name": "dbeaver-ce-26.3.1-macos-aarch64.dmg",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-macos-aarch64.dmg",
+        "head200": true,
+        "size": 132136544,
+        "platform": "macos",
+        "id": 912052017,
+        "sha256": "e05a8c547893919976edf3b0db167d7d977befbf9af9a352cdb24ba4721e5552"
+      }
+    ],
+    "repo": "dbeaver/dbeaver",
+    "source": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.1"
+  },
+  {
+    "name": "v1.64.0",
+    "date": "2026-12-17T17:58:54Z",
+    "tag": "v1.64.0",
+    "api": "https://api.github.com/repos/aaif-goose/goose/releases/latest",
+    "assets": [
+      {
+        "name": "Goose-darwin-arm64.zip",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-darwin-arm64.zip",
+        "head200": true,
+        "size": 184190470,
+        "platform": "macos",
+        "id": 897152460,
+        "sha256": "91823d6765a960ed44bff4638eba241877c1ef75ef6edcb13fea10cb40e6c8f4"
+      },
+      {
+        "name": "Goose-win32-x64-setup.exe",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-win32-x64-setup.exe",
+        "head200": true,
+        "size": 163337512,
+        "platform": "windows",
+        "id": 897183835,
+        "sha256": "0bda3a2351f9043c9e8799396290cfa4d5e2b19b978b1845ff2881ec91acaf96"
+      },
+      {
+        "name": "goose_1.64.0_amd64.deb",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose_1.64.0_amd64.deb",
+        "head200": true,
+        "size": 140650656,
+        "platform": "linux",
+        "id": 897155601,
+        "sha256": "86285501db3f937097ed4b2342b6d40ac325ec9701e6ddbd702e6998bf998254"
+      },
+      {
+        "name": "Goose-darwin-x64.zip",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/Goose-darwin-x64.zip",
+        "head200": true,
+        "size": 196329166,
+        "platform": "macos",
+        "id": 897151859,
+        "sha256": "240de52545e31a510d761f78ee50ce72850ef33b3443292182d06d26f474f757"
+      },
+      {
+        "name": "goose_1.64.0_arm64.deb",
+        "url": "https://github.com/aaif-goose/goose/releases/download/v1.64.0/goose_1.64.0_arm64.deb",
+        "head200": true,
+        "size": 131968288,
+        "platform": "linux",
+        "id": 897153070,
+        "sha256": "983f7603ebc7062735c385d9ed5fb11f9354395c97689d842d2ed0d1d2f514d9"
+      }
+    ],
+    "repo": "aaif-goose/goose",
+    "source": "https://github.com/aaif-goose/goose/releases/tag/v1.64.0"
+  },
+  {
+    "name": "KOReader 2026.07.1",
+    "date": "2026-08-01T11:10:30Z",
+    "tag": "v2026.07.1",
+    "api": "https://api.github.com/repos/koreader/koreader/releases/latest",
+    "assets": [
+      {
+        "name": "koreader-v2026.07.1-x86_64.AppImage",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-v2026.07.1-x86_64.AppImage",
+        "head200": true,
+        "size": 40370488,
+        "platform": "linux",
+        "id": 497835003,
+        "sha256": "e60ed106cf4e824d50394a259b3aa6c46fb1daee189df73a1734e5732b5dc245"
+      },
+      {
+        "name": "koreader-android-x86-v2026.07.1.apk",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-x86-v2026.07.1.apk",
+        "head200": true,
+        "size": 30674543,
+        "platform": "android",
+        "id": 497833676,
+        "sha256": "3cd979cc6474308ce37c408a8753fce27898249599e6ec6875d34ecd9b3d4144"
+      },
+      {
+        "name": "koreader-android-arm-v2026.07.1.apk",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm-v2026.07.1.apk",
+        "head200": true,
+        "size": 29085335,
+        "platform": "android",
+        "id": 497833602,
+        "sha256": "37c5b72202241ee8e85d186b9147534ffde28d39a98981e3e8f794274ee7df93"
+      },
+      {
+        "name": "koreader-android-arm64-v2026.07.1.apk",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
+        "head200": true,
+        "size": 30084751,
+        "platform": "android",
+        "id": 497833549,
+        "sha256": "89cecbe06eacd2ff7d91e37152d6beeb52809f2ca38060b6515ed8b00d152412"
+      },
+      {
+        "name": "koreader-v2026.07.1-aarch64.AppImage",
+        "url": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-v2026.07.1-aarch64.AppImage",
+        "head200": true,
+        "size": 40366288,
+        "platform": "linux",
+        "id": 497834818,
+        "sha256": "fff2394e2d896f4df61501d89c1ae7f53903c34433b5e587551ed2279f90ab10"
+      }
+    ],
+    "repo": "koreader/koreader",
+    "source": "https://github.com/koreader/koreader/releases/tag/v2026.07.1"
+  },
+  {
+    "name": "Version 0.6.5",
+    "date": "2026-08-19T12:58:48Z",
+    "tag": "v0.6.5",
+    "api": "https://api.github.com/repos/NaiboWang/EasySpider/releases/latest",
+    "assets": [
+      {
+        "name": "EasySpider_0.6.5_Windows_x64.7z",
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_Windows_x64.7z",
+        "head200": true,
+        "size": 378612326,
+        "platform": "windows",
+        "id": 570156438,
+        "sha256": "5b60c019d53ddc442b2f1eba1fa2c7ffb13be41f0556501407927eae87013fa4"
+      },
+      {
+        "name": "EasySpider_0.6.5_MacOS_Apple_Arm_Chip.7z",
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_MacOS_Apple_Arm_Chip.7z",
+        "head200": true,
+        "size": 614724385,
+        "platform": "macos",
+        "id": 570154798,
+        "sha256": "0c78e62aba0cbbaa05691f865f0212288d9e2cdc81db8b1345fa66dc4f1c182d"
+      },
+      {
+        "name": "EasySpider_0.6.5_Linux_x64.tar.xz",
+        "url": "https://github.com/NaiboWang/EasySpider/releases/download/v0.6.5/EasySpider_0.6.5_Linux_x64.tar.xz",
+        "head200": true,
+        "size": 384994120,
+        "platform": "linux",
+        "id": 570153817,
+        "sha256": "88f6f53fa9275c18c8d3932a72810a0ec7c4432011ce3025adee382894de6866"
+      }
+    ],
+    "repo": "NaiboWang/EasySpider",
+    "source": "https://github.com/NaiboWang/EasySpider/releases/tag/v0.6.5"
+  },
+  {
+    "name": "0.4.3",
+    "date": "2025-03-24T14:16:59Z",
+    "tag": "0.4.3",
+    "api": "https://api.github.com/repos/spacedriveapp/spacedrive/releases/latest",
+    "assets": [
+      {
+        "name": "Spacedrive-linux-x86_64.deb",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-linux-x86_64.deb",
+        "head200": true,
+        "size": 89520954,
+        "platform": "linux",
+        "id": 234065251,
+        "sha256": ""
+      },
+      {
+        "name": "Spacedrive-darwin-aarch64.dmg",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-aarch64.dmg",
+        "head200": true,
+        "size": 83734297,
+        "platform": "macos",
+        "id": 234065257,
+        "sha256": ""
+      },
+      {
+        "name": "Spacedrive-windows-x86_64.msi",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-windows-x86_64.msi",
+        "head200": true,
+        "size": 91103232,
+        "platform": "windows",
+        "id": 234065255,
+        "sha256": ""
+      },
+      {
+        "name": "Spacedrive-darwin-x86_64.dmg",
+        "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-x86_64.dmg",
+        "head200": true,
+        "size": 89883866,
+        "platform": "macos",
+        "id": 234065254,
+        "sha256": ""
+      }
+    ],
+    "repo": "spacedriveapp/spacedrive",
+    "source": "https://github.com/spacedriveapp/spacedrive/releases/tag/0.4.3"
+  },
+  {
+    "name": "v1.0.13.0",
+    "date": "2023-07-25T14:23:58Z",
+    "tag": "v1.0.13.0",
+    "api": "https://api.github.com/repos/DevToys-app/DevToys/releases/latest",
+    "assets": [
+      {
+        "name": "64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle",
+        "url": "https://github.com/DevToys-app/DevToys/releases/download/v1.0.13.0/64360VelerSoftware.DevToys_1.0.13.0_neutral_._j80j2txgjg9dj.msixbundle",
+        "head200": true,
+        "size": 166568573,
+        "platform": "windows",
+        "id": 118559923,
+        "sha256": ""
+      }
+    ],
+    "repo": "DevToys-app/DevToys",
+    "source": "https://github.com/DevToys-app/DevToys/releases/tag/v1.0.13.0"
   }
 ]
