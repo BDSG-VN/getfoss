@@ -1,6 +1,6 @@
 import {PLATFORM_ORDER} from "./getfoss-platforms";
 import data from "@/data/catalog.json";
-export type OssEntry={key:string;repo:string;name:string;summary:string;license:string;platforms:string[];provenance:string;sourceUrl:string;releasePage:string;version:string|null;assetEvidence:{platform:string;name:string;bytes:number}[];stars:number|null;updatedAt:string;category:string;docsUrl:string|null;forkUrl:string|null};
+export type OssEntry={key:string;repo:string;name:string;summary:string;license:string;platforms:string[];provenance:string;sourceUrl:string;releasePage:string;version:string|null;assetEvidence:{platform:string;name:string;bytes:number}[];stars:number|null;updatedAt:string;category:string;docsUrl:string|null;forkUrl:string|null;nativeDetailUrl?:string;nativePlatformEvidence?:string;compatibilityNote?:string|null;publisherFileMetadata?:{platform:string;architecture:string;name:string;bytes:number;sha256:string;release_page:string;evidence:string;signature:string;installable:false}[]};
 type Catalog={schema:string;upstreamCommit:string;upstreamGeneratedAt:string;upstreamCount:number;reviewedCount:number;heldUpstream:number;heldResearch:number;count:number;items:OssEntry[]};
 export const catalog=data as Catalog;
 export const platformLabels: Record<string,string> = {android:"Android",ios:"iOS",windows:"Windows",macos:"macOS",linux:"Linux",web:"Web",zalo:"Zalo Mini App","bdsg-os":"BDSG OS"};

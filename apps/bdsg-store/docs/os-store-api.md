@@ -8,3 +8,6 @@ Production host, after deployment QA: https://apps.bdsg.vn. No login required fo
 - GET /api/v1/health — public service status/config flags without credentials.
 
 OS integration: launch the official Store and browse read-only. Never execute or auto-install from an intro, external URL, checksum-only release, unsigned artifact, generic source snapshot, unrecognized architecture, or untrusted signature. Signed compatible package consent and an independently configured trust root are future separately verified work. No wallet, financial, arbitrary developer code execution, or production data access is part of this Store.
+
+
+Native catalog alignment: all 679 prior records are retained; 87 additional actual native-web product introductions are added. Optional native_detail_url points at the exact public native web product page, version/platform_evidence/compatibility_note/publisher_file_metadata are informational source metadata only. Publisher_file_metadata never includes direct download URLs and installable is false. Linux labels reflect publisher platform metadata or documented/isolated Linux use, not signed BDSG OS compatibility. No source row is an installable release. The explicit BDSG OS filter remains empty until a separately approved verified signed package exists.
