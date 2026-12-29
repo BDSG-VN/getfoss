@@ -1,0 +1,4 @@
+# Publisher artwork must retain exact source bytes for provenance and trademark policy.
+/apps/web/public/publisher-icons/servo-servo.svg -text -diff
+/apps/web/public/publisher-icons/istio-istio.svg -text -diff
+/apps/web/public/publisher-icons/envoyproxy-envoy.png -text -diff
