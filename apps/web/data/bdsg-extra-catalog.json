@@ -3575,5 +3575,333 @@
     },
     "icon": "/publisher-icons/icsharpcode-ilspy.ico",
     "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "localsend",
+    "name": "localsend",
+    "fullName": "localsend/localsend",
+    "description": "Share files between nearby devices over a local network. Official Android and desktop downloads; choose your device and architecture.",
+    "stars": 107173,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "file-sharing",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "Dart",
+    "homepage": "https://github.com/localsend/localsend",
+    "url": "https://github.com/localsend/localsend",
+    "pushedAt": "",
+    "version": "1.19.1",
+    "downloads": {
+      "android": {
+        "size": 46890169,
+        "name": "LocalSend-1.19.1-android-arm64v8.apk",
+        "file": true,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk"
+      },
+      "macos": {
+        "size": 52946666,
+        "name": "LocalSend-1.19.1.dmg",
+        "file": true,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg"
+      },
+      "linux": {
+        "size": 61809856,
+        "name": "LocalSend-1.19.1-linux-x86-64.AppImage",
+        "file": true,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.AppImage"
+      },
+      "windows": {
+        "size": 19942288,
+        "name": "LocalSend-1.19.1-windows-x86-64.exe",
+        "file": true,
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe"
+      }
+    },
+    "icon": "/publisher-icons/localsend-localsend.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "cjpais",
+    "name": "Handy",
+    "fullName": "cjpais/Handy",
+    "description": "Desktop speech-to-text and dictation app. Official native packages for Windows, macOS and Linux; model setup may be required.",
+    "stars": 44279,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "speech-to-text",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/cjpais/Handy",
+    "url": "https://github.com/cjpais/Handy",
+    "pushedAt": "",
+    "version": "0.10.3",
+    "downloads": {
+      "macos": {
+        "size": 15609035,
+        "name": "Handy_0.10.3_x64.dmg",
+        "file": true,
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64.dmg"
+      },
+      "linux": {
+        "size": 113187320,
+        "name": "Handy_0.10.3_amd64.AppImage",
+        "file": true,
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_amd64.AppImage"
+      },
+      "windows": {
+        "size": 32944128,
+        "name": "Handy_0.10.3_x64_en-US.msi",
+        "file": true,
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64_en-US.msi"
+      }
+    },
+    "icon": "/publisher-icons/cjpais-handy.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "usebruno",
+    "name": "bruno",
+    "fullName": "usebruno/bruno",
+    "description": "Desktop API client for organizing and testing API collections. Official installers for Windows, macOS and Linux.",
+    "stars": 49076,
+    "forks": 0,
+    "license": "MIT",
+    "topics": [
+      "api-client",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "JavaScript",
+    "homepage": "https://github.com/usebruno/bruno",
+    "url": "https://github.com/usebruno/bruno",
+    "pushedAt": "",
+    "version": "4.4.0",
+    "downloads": {
+      "macos": {
+        "size": 189303514,
+        "name": "bruno_4.4.0_x64_mac.dmg",
+        "file": true,
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_mac.dmg"
+      },
+      "linux": {
+        "size": 174813608,
+        "name": "bruno_4.4.0_x86_64_linux.AppImage",
+        "file": true,
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x86_64_linux.AppImage"
+      },
+      "windows": {
+        "size": 157818880,
+        "name": "bruno_4.4.0_x64_win.msi",
+        "file": true,
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.msi"
+      }
+    },
+    "icon": "/publisher-icons/usebruno-bruno.ico",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "lapce",
+    "name": "lapce",
+    "fullName": "lapce/lapce",
+    "description": "Native code editor with a Rust implementation. Official Windows installer, macOS disk image, and Linux packages or portable archives.",
+    "stars": 39305,
+    "forks": 0,
+    "license": "Apache-2.0",
+    "topics": [
+      "code-editor",
+      "developer-tools"
+    ],
+    "avatar": "",
+    "language": "Rust",
+    "homepage": "https://github.com/lapce/lapce",
+    "url": "https://github.com/lapce/lapce",
+    "pushedAt": "",
+    "version": "0.4.6",
+    "downloads": {
+      "macos": {
+        "size": 45483653,
+        "name": "Lapce-macos.dmg",
+        "file": true,
+        "url": "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-macos.dmg"
+      },
+      "linux": {
+        "size": 23516158,
+        "name": "lapce-linux-amd64.tar.gz",
+        "file": true,
+        "url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce-linux-amd64.tar.gz"
+      },
+      "windows": {
+        "size": 20393984,
+        "name": "Lapce-windows.msi",
+        "file": true,
+        "url": "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-windows.msi"
+      }
+    },
+    "icon": "/publisher-icons/lapce-lapce.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "ShareX",
+    "name": "ShareX",
+    "fullName": "ShareX/ShareX",
+    "description": "Screen capture and sharing utility for Windows. Official installer and portable archive.",
+    "stars": 42823,
+    "forks": 0,
+    "license": "GPL-3.0",
+    "topics": [
+      "screen-capture",
+      "utilities"
+    ],
+    "avatar": "",
+    "language": "C#",
+    "homepage": "https://github.com/ShareX/ShareX",
+    "url": "https://github.com/ShareX/ShareX",
+    "pushedAt": "",
+    "version": "22.5.0",
+    "downloads": {
+      "windows": {
+        "size": 232582994,
+        "name": "ShareX-22.5.0-portable-x64.zip",
+        "file": true,
+        "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip"
+      }
+    },
+    "icon": "/publisher-icons/sharex-sharex.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "upscayl",
+    "name": "upscayl",
+    "fullName": "upscayl/upscayl",
+    "description": "Desktop image upscaling application. Official native Windows, macOS and Linux packages; hardware support may vary.",
+    "stars": 55202,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "image-upscaling",
+      "graphics"
+    ],
+    "avatar": "",
+    "language": "TypeScript",
+    "homepage": "https://github.com/upscayl/upscayl",
+    "url": "https://github.com/upscayl/upscayl",
+    "pushedAt": "",
+    "version": "2.15.0",
+    "downloads": {
+      "macos": {
+        "size": 385264901,
+        "name": "upscayl-2.15.0-mac.dmg",
+        "file": true,
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg"
+      },
+      "linux": {
+        "size": 312749864,
+        "name": "upscayl-2.15.0-linux.AppImage",
+        "file": true,
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-linux.AppImage"
+      },
+      "windows": {
+        "size": 260912662,
+        "name": "upscayl-2.15.0-win.exe",
+        "file": true,
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe"
+      }
+    },
+    "icon": "/publisher-icons/upscayl-upscayl.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "CherryHQ",
+    "name": "cherry-studio",
+    "fullName": "CherryHQ/cherry-studio",
+    "description": "Desktop AI client for multiple model services. Official Windows, macOS and Linux packages; external models may require provider accounts.",
+    "stars": 54946,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "ai",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "TypeScript",
+    "homepage": "https://github.com/CherryHQ/cherry-studio",
+    "url": "https://github.com/CherryHQ/cherry-studio",
+    "pushedAt": "",
+    "version": "2.2.12",
+    "downloads": {
+      "macos": {
+        "size": 271193035,
+        "name": "Cherry-Studio-2.2.12-mac-x64.dmg",
+        "file": true,
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-x64.dmg"
+      },
+      "linux": {
+        "size": 333162060,
+        "name": "Cherry-Studio-2.2.12-linux-x64.AppImage",
+        "file": true,
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.AppImage"
+      },
+      "windows": {
+        "size": 324728208,
+        "name": "Cherry-Studio-2.2.12-win-x64-setup.exe",
+        "file": true,
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-setup.exe"
+      }
+    },
+    "icon": "/publisher-icons/cherryhq-cherry-studio.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
+  },
+  {
+    "owner": "logseq",
+    "name": "logseq",
+    "fullName": "logseq/logseq",
+    "description": "Personal knowledge management and linked notes application. Official Android, Windows, macOS and Linux packages.",
+    "stars": 46106,
+    "forks": 0,
+    "license": "AGPL-3.0",
+    "topics": [
+      "notes",
+      "productivity"
+    ],
+    "avatar": "",
+    "language": "Clojure",
+    "homepage": "https://github.com/logseq/logseq",
+    "url": "https://github.com/logseq/logseq",
+    "pushedAt": "",
+    "version": "2.0.4",
+    "downloads": {
+      "android": {
+        "size": 44604059,
+        "name": "Logseq-android-2.0.4.apk",
+        "file": true,
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-android-2.0.4.apk"
+      },
+      "macos": {
+        "size": 173678984,
+        "name": "Logseq-darwin-x64-2.0.4.dmg",
+        "file": true,
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.dmg"
+      },
+      "linux": {
+        "size": 182306797,
+        "name": "Logseq-linux-x86_64-2.0.4.AppImage",
+        "file": true,
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.AppImage"
+      },
+      "windows": {
+        "size": 156858056,
+        "name": "Logseq-win-x64-2.0.4-nsis.exe",
+        "file": true,
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4-nsis.exe"
+      }
+    },
+    "icon": "/publisher-icons/logseq-logseq.png",
+    "catalogSource": "BDSG_SUPPLEMENTAL_OFFICIAL_SOURCE"
   }
 ]

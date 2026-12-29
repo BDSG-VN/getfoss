@@ -1,0 +1,482 @@
+[
+  {
+    "repo": "localsend/localsend",
+    "app_title": "LocalSend",
+    "source_commit": "0ec50e5829e8cdb3e8b53379b25edccbdb42f47d",
+    "root_license_url": "https://raw.githubusercontent.com/localsend/localsend/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/LICENSE",
+    "root_license_sha256": "7a93c46441cf37ed04d8cbeb137184dc5f52e340faa9fb24e2e855c4eae2d196",
+    "icon_url": "/publisher-icons/localsend-localsend.png",
+    "icon_source": "https://raw.githubusercontent.com/localsend/localsend/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/app/assets/img/logo-512.png",
+    "icon_sha256": "d7e6016dd11ff9ce48ed6f1f24d8090b85d70982a450f1f1e51943739e166a48",
+    "release_url": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+    "files": [
+      {
+        "name": "LocalSend-1.19.1-android-arm64v8.apk",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+        "head200": true,
+        "size": 46890169,
+        "platform": "android",
+        "id": 866011939,
+        "sha256": "9e392521bab55d38a893b506da66700a5712b874fea63182932ed0b8aa8ccf2d"
+      },
+      {
+        "name": "LocalSend-1.19.1.dmg",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg",
+        "head200": true,
+        "size": 52946666,
+        "platform": "macos",
+        "id": 867188598,
+        "sha256": "92e70bef9a521623de8e2575fe2f2092e72e72fa7c5482b8b4db3ce6a6649b8c"
+      },
+      {
+        "name": "LocalSend-1.19.1-windows-x86-64.exe",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
+        "head200": true,
+        "size": 19942288,
+        "platform": "windows",
+        "id": 866014063,
+        "sha256": "3769facc20090100b40b68836d8dee24fb4a7d5321124af6aad2281f483df98a"
+      },
+      {
+        "name": "LocalSend-1.19.1-windows-arm-64.zip",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-arm-64.zip",
+        "head200": true,
+        "size": 24574486,
+        "platform": "windows",
+        "id": 866013857,
+        "sha256": "f9b7e17bb06e2e07a44fb7353ca71c4aa0cb3d466948c17a144e90f5bae45443"
+      },
+      {
+        "name": "LocalSend-1.19.1-linux-x86-64.AppImage",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.AppImage",
+        "head200": true,
+        "size": 61809856,
+        "platform": "linux",
+        "id": 866013371,
+        "sha256": "4759ffbe0e6bfe126ff27025b151a803333ed05afe97a9407b5457812a6800ff"
+      },
+      {
+        "name": "LocalSend-1.19.1-linux-arm-64.deb",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.deb",
+        "head200": true,
+        "size": 24645086,
+        "platform": "linux",
+        "id": 866012940,
+        "sha256": "de0d03fa5d00d2769009cb9f5457e25bb5268b4ba721cb55327ba965184d6095"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0264-localsend-localsend",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "cjpais/Handy",
+    "app_title": "Handy",
+    "source_commit": "cbde284ecdd9c157a9fea81ee7459b4967f9d840",
+    "root_license_url": "https://raw.githubusercontent.com/cjpais/Handy/cbde284ecdd9c157a9fea81ee7459b4967f9d840/LICENSE",
+    "root_license_sha256": "3564e8ec14055ed54f896e8660a62627ea4fc3a1b64f72b798593df00e1f4edc",
+    "icon_url": "/publisher-icons/cjpais-handy.png",
+    "icon_source": "https://raw.githubusercontent.com/cjpais/Handy/cbde284ecdd9c157a9fea81ee7459b4967f9d840/src-tauri/icons/icon.png",
+    "icon_sha256": "a65e70aa93eea4ee5b290d939de0c28cd9fb25dded9e83efdb256439be8bafc7",
+    "release_url": "https://github.com/cjpais/Handy/releases/tag/v0.10.3",
+    "files": [
+      {
+        "name": "Handy_0.10.3_aarch64.dmg",
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_aarch64.dmg",
+        "head200": true,
+        "size": 15363329,
+        "platform": "macos",
+        "id": 846221133,
+        "sha256": "b3309a06ff4ed8b9347761051207827a430181038ba9d2f6f589b09032a25a83"
+      },
+      {
+        "name": "Handy_0.10.3_arm64_en-US.msi",
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_arm64_en-US.msi",
+        "head200": true,
+        "size": 15810560,
+        "platform": "windows",
+        "id": 846219211,
+        "sha256": "1687540892cbe69abf10dba2964e66ef849561d7bbcdab02eff85d8c330448f4"
+      },
+      {
+        "name": "Handy_0.10.3_x64_en-US.msi",
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64_en-US.msi",
+        "head200": true,
+        "size": 32944128,
+        "platform": "windows",
+        "id": 846238724,
+        "sha256": "a030286c3dada543efcb8f311f13bdf55e97b8768576e9b83dab878dd6778310"
+      },
+      {
+        "name": "Handy_0.10.3_aarch64.AppImage",
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_aarch64.AppImage",
+        "head200": true,
+        "size": 110086664,
+        "platform": "linux",
+        "id": 846236982,
+        "sha256": "e4772378b198c87e44f04a10ee30436067c69a78b2491b37104fe09dc02e1faf"
+      },
+      {
+        "name": "Handy_0.10.3_amd64.AppImage",
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_amd64.AppImage",
+        "head200": true,
+        "size": 113187320,
+        "platform": "linux",
+        "id": 846238922,
+        "sha256": "4ae28542186adc8e8c2a2cbbc48db6b0b25fce61391a24e44d80a0dac85a7891"
+      },
+      {
+        "name": "Handy_0.10.3_x64.dmg",
+        "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64.dmg",
+        "head200": true,
+        "size": 15609035,
+        "platform": "macos",
+        "id": 846213000,
+        "sha256": "db423c517001da10947bfebd3ed67e67c5ebc2a23a4f6b90f9081a3eadbb33c6"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0570-cjpais-handy",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "usebruno/bruno",
+    "app_title": "Bruno",
+    "source_commit": "c9b94c92ceacc72a79fb2f79fc69d69c50f47164",
+    "root_license_url": "https://raw.githubusercontent.com/usebruno/bruno/c9b94c92ceacc72a79fb2f79fc69d69c50f47164/license.md",
+    "root_license_sha256": "8891070a847e5047bf77d38d88d7dfbab1beab41e37c802b9f5b23f2bbb9c7be",
+    "icon_url": "/publisher-icons/usebruno-bruno.ico",
+    "icon_source": "https://raw.githubusercontent.com/usebruno/bruno/c9b94c92ceacc72a79fb2f79fc69d69c50f47164/packages/bruno-electron/resources/icons/win/icon.ico",
+    "icon_sha256": "86fea4a79afe18fb839c032f4b314028e7b1d0362c0becf7a9f42bf1eafc6aaa",
+    "release_url": "https://github.com/usebruno/bruno/releases/tag/v4.4.0",
+    "files": [
+      {
+        "name": "bruno_4.4.0_x64_mac.dmg",
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_mac.dmg",
+        "head200": true,
+        "size": 189303514,
+        "platform": "macos",
+        "id": 788181156,
+        "sha256": "f76cbbb0a5710b6e621b94a518866b41a44379c13fd07dde27159bff11f13cf3"
+      },
+      {
+        "name": "bruno_4.4.0_arm64_win.msi",
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.msi",
+        "head200": true,
+        "size": 153071616,
+        "platform": "windows",
+        "id": 788180908,
+        "sha256": "261c23639eec71e1f120b79c60d16b74618a232d953d3f8afe4b4066c7370b9e"
+      },
+      {
+        "name": "bruno_4.4.0_arm64_linux.AppImage",
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_linux.AppImage",
+        "head200": true,
+        "size": 174973185,
+        "platform": "linux",
+        "id": 788180453,
+        "sha256": "24a162622c0351f7a00f22a05eaaa0f4e44af52df5f8c8e07d477fa1086337a0"
+      },
+      {
+        "name": "bruno_4.4.0_arm64_mac.dmg",
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_mac.dmg",
+        "head200": true,
+        "size": 183254552,
+        "platform": "macos",
+        "id": 788180447,
+        "sha256": "b9e7a4d8a371578116c67c20ae2892e840324d58be5a0407b2623701dd40f2a3"
+      },
+      {
+        "name": "bruno_4.4.0_x64_win.msi",
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.msi",
+        "head200": true,
+        "size": 157818880,
+        "platform": "windows",
+        "id": 788181443,
+        "sha256": "c3c8e78d42913d811dbcba3c697d1b0d7df112157c1bd7be257819906fb70848"
+      },
+      {
+        "name": "bruno_4.4.0_x86_64_linux.AppImage",
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x86_64_linux.AppImage",
+        "head200": true,
+        "size": 174813608,
+        "platform": "linux",
+        "id": 788181562,
+        "sha256": "49f9b2e5c552a37522ccae240bf22bb9783213216e3b196297522808ebb191f9"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0512-usebruno-bruno",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "lapce/lapce",
+    "app_title": "Lapce",
+    "source_commit": "5b81a450e732810ff609df882de88f7380ad8c58",
+    "root_license_url": "https://raw.githubusercontent.com/lapce/lapce/5b81a450e732810ff609df882de88f7380ad8c58/LICENSE",
+    "root_license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "icon_url": "/publisher-icons/lapce-lapce.png",
+    "icon_source": "https://raw.githubusercontent.com/lapce/lapce/5b81a450e732810ff609df882de88f7380ad8c58/extra/images/logo.png",
+    "icon_sha256": "b715c6d069e7cb9fd76ebe398c0251de9f218a44876c75015b9e969c9e70ba23",
+    "release_url": "https://github.com/lapce/lapce/releases/tag/v0.4.6",
+    "files": [
+      {
+        "name": "lapce-linux-amd64.tar.gz",
+        "url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce-linux-amd64.tar.gz",
+        "head200": true,
+        "size": 23516158,
+        "platform": "linux",
+        "id": 343960145,
+        "sha256": "7a0945e6862bbe207316ba05ac5d634fc8a55069b61e4ec8989af632250d0984"
+      },
+      {
+        "name": "Lapce-macos.dmg",
+        "url": "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-macos.dmg",
+        "head200": true,
+        "size": 45483653,
+        "platform": "macos",
+        "id": 343960144,
+        "sha256": "d4ba42218148446c265c6a823107a969b3b0dca5e14df834563f2859927228f5"
+      },
+      {
+        "name": "Lapce-windows.msi",
+        "url": "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-windows.msi",
+        "head200": true,
+        "size": 20393984,
+        "platform": "windows",
+        "id": 343960205,
+        "sha256": "1c80a3fbeaafa6577d01b9072ea043c3e1d98d2e7bad774d399fa711de8b736b"
+      },
+      {
+        "name": "lapce-linux-arm64.tar.gz",
+        "url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce-linux-arm64.tar.gz",
+        "head200": true,
+        "size": 22702829,
+        "platform": "linux",
+        "id": 343960146,
+        "sha256": "7a249eb41bc9f8ddbd94abb51ccdc1d233e33927e6eb9c63e103ea1d9c1530ec"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0637-lapce-lapce",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "ShareX/ShareX",
+    "app_title": "ShareX",
+    "source_commit": "f37106affc5753ffee424b78fdd45c4a698e9bd4",
+    "root_license_url": "https://raw.githubusercontent.com/ShareX/ShareX/f37106affc5753ffee424b78fdd45c4a698e9bd4/LICENSE.txt",
+    "root_license_sha256": "c53a65c2fd561c87eaabf1072ef5dcab8653042bc15308465f52413585eb6271",
+    "icon_url": "/publisher-icons/sharex-sharex.png",
+    "icon_source": "https://raw.githubusercontent.com/ShareX/ShareX/f37106affc5753ffee424b78fdd45c4a698e9bd4/ShareX.HelpersLib/Resources/ShareX_Logo.png",
+    "icon_sha256": "59ab47af2f7c733c3eb9e865491aa833839c33046bc2dc8c79ee7388e4e87820",
+    "release_url": "https://github.com/ShareX/ShareX/releases/tag/v22.5.0",
+    "files": [
+      {
+        "name": "ShareX-22.5.0-portable-x64.zip",
+        "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-portable-x64.zip",
+        "head200": true,
+        "size": 232582994,
+        "platform": "windows",
+        "id": 797182619,
+        "sha256": "52c398b3fc544c5ee37530f6272f52913aec0ea1dc7666ee50de2ab78bf0df4e"
+      },
+      {
+        "name": "ShareX-22.5.0-setup-x64.exe",
+        "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
+        "head200": true,
+        "size": 168213936,
+        "platform": "windows",
+        "id": 797182616,
+        "sha256": "0ac699fde6d29c53ec135864509a7b802fa2e9004484f34165095e5a744d4c0f"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0583-sharex-sharex",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "upscayl/upscayl",
+    "app_title": "Upscayl",
+    "source_commit": "a00d55fee90e0f9435d5eaa86e76700df8199af8",
+    "root_license_url": "https://raw.githubusercontent.com/upscayl/upscayl/a00d55fee90e0f9435d5eaa86e76700df8199af8/LICENSE",
+    "root_license_sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+    "icon_url": "/publisher-icons/upscayl-upscayl.png",
+    "icon_source": "https://raw.githubusercontent.com/upscayl/upscayl/a00d55fee90e0f9435d5eaa86e76700df8199af8/renderer/public/icon.png",
+    "icon_sha256": "42dac7554791ff503e6e2386d6a3ea4a2a09ccfad6092d903c1a873b1008b8c0",
+    "release_url": "https://github.com/upscayl/upscayl/releases/tag/v2.15.0",
+    "files": [
+      {
+        "name": "upscayl-2.15.0-mac.dmg",
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg",
+        "head200": true,
+        "size": 385264901,
+        "platform": "macos",
+        "id": 215805095,
+        "sha256": ""
+      },
+      {
+        "name": "upscayl-2.15.0-win.exe",
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe",
+        "head200": true,
+        "size": 260912662,
+        "platform": "windows",
+        "id": 221217982,
+        "sha256": ""
+      },
+      {
+        "name": "upscayl-2.15.0-linux.AppImage",
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-linux.AppImage",
+        "head200": true,
+        "size": 312749864,
+        "platform": "linux",
+        "id": 215802599,
+        "sha256": ""
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0096-upscayl-upscayl",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "CherryHQ/cherry-studio",
+    "app_title": "Cherry Studio",
+    "source_commit": "cfb9023414d5111951918da6d75f0b3e57713349",
+    "root_license_url": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/cfb9023414d5111951918da6d75f0b3e57713349/LICENSE",
+    "root_license_sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "icon_url": "/publisher-icons/cherryhq-cherry-studio.png",
+    "icon_source": "https://raw.githubusercontent.com/CherryHQ/cherry-studio/cfb9023414d5111951918da6d75f0b3e57713349/build/icon.png",
+    "icon_sha256": "8706b76d225c761820b18e7d79c3c8d0dd9f712b3d6a6737d90fb96e7c8fc2a4",
+    "release_url": "https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.12",
+    "files": [
+      {
+        "name": "Cherry-Studio-2.2.12-win-x64-setup.exe",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-x64-setup.exe",
+        "head200": true,
+        "size": 324728208,
+        "platform": "windows",
+        "id": 940555694,
+        "sha256": "827cc11ebdbc352cde3e5b77acb2582189d716c1755e8fdc2ca4a1f96139d4d4"
+      },
+      {
+        "name": "Cherry-Studio-2.2.12-mac-x64.dmg",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-x64.dmg",
+        "head200": true,
+        "size": 271193035,
+        "platform": "macos",
+        "id": 940560746,
+        "sha256": "30059b7ee678c4ffb73a8979313c12c5d2dd0e2df78354fd5a99022b6e4aaee8"
+      },
+      {
+        "name": "Cherry-Studio-2.2.12-win-arm64-setup.exe",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-win-arm64-setup.exe",
+        "head200": true,
+        "size": 299697576,
+        "platform": "windows",
+        "id": 940555696,
+        "sha256": "2ebb0e04becde8ef8e1794d1896ff0124f4a6035f77e832f50cd914af0d7fc3f"
+      },
+      {
+        "name": "Cherry-Studio-2.2.12-linux-arm64.AppImage",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-arm64.AppImage",
+        "head200": true,
+        "size": 330103344,
+        "platform": "linux",
+        "id": 940564588,
+        "sha256": "759435bf6fa559507fc647c141371f7fefe14b4b996b813d9a7b131ae15e7457"
+      },
+      {
+        "name": "Cherry-Studio-2.2.12-mac-arm64.dmg",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-mac-arm64.dmg",
+        "head200": true,
+        "size": 238657669,
+        "platform": "macos",
+        "id": 940579025,
+        "sha256": "ed08ec10911cf0811a24e2061106582c10b35dfbbf7f247afb929a9cbadb1f94"
+      },
+      {
+        "name": "Cherry-Studio-2.2.12-linux-x64.AppImage",
+        "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.12/Cherry-Studio-2.2.12-linux-x64.AppImage",
+        "head200": true,
+        "size": 333162060,
+        "platform": "linux",
+        "id": 940543688,
+        "sha256": "90a2266e1b6a44fb379ab11bf7bc059914d01d4796efa7dab366d5057c1ef3d3"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0097-cherryhq-cherry-studio",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  },
+  {
+    "repo": "logseq/logseq",
+    "app_title": "Logseq",
+    "source_commit": "da145f0ab6bd1383577f0e9474da1ac92de892b1",
+    "root_license_url": "https://raw.githubusercontent.com/logseq/logseq/da145f0ab6bd1383577f0e9474da1ac92de892b1/LICENSE.md",
+    "root_license_sha256": "2467b8901ba62f7708c479944468a677897472a39ecbda1d23818ecf9538620b",
+    "icon_url": "/publisher-icons/logseq-logseq.png",
+    "icon_source": "https://raw.githubusercontent.com/logseq/logseq/da145f0ab6bd1383577f0e9474da1ac92de892b1/resources/icon.png",
+    "icon_sha256": "e7307320de1bc5d75a6e68cb890447832a412726bfae2fa6f5885a84e225e2c9",
+    "release_url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
+    "files": [
+      {
+        "name": "Logseq-win-x64-2.0.4-nsis.exe",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4-nsis.exe",
+        "head200": true,
+        "size": 156858056,
+        "platform": "windows",
+        "id": 832600787,
+        "sha256": "06e958c0f3b493dfdbcb58307bc80151bee0f63ddb05415c1968ec7ad69021be"
+      },
+      {
+        "name": "Logseq-linux-arm64-2.0.4.AppImage",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-arm64-2.0.4.AppImage",
+        "head200": true,
+        "size": 182756396,
+        "platform": "linux",
+        "id": 832600844,
+        "sha256": "b3e367704ba315bba0c14f44ba3a9b6f6e10138408ff2c0a7930d5e15266d62e"
+      },
+      {
+        "name": "Logseq-darwin-x64-2.0.4.dmg",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.dmg",
+        "head200": true,
+        "size": 173678984,
+        "platform": "macos",
+        "id": 832600820,
+        "sha256": "14b31edcf0bb2fdc098c0f7f9a6941a2fc7f4ec99fae9300ba835ecc3f232aec"
+      },
+      {
+        "name": "Logseq-win-arm64-2.0.4-nsis.exe",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-arm64-2.0.4-nsis.exe",
+        "head200": true,
+        "size": 151987768,
+        "platform": "windows",
+        "id": 832600716,
+        "sha256": "c01b47a0f9583495e989b6c477b84d52388bb079f98248fdd645da213dd08cf3"
+      },
+      {
+        "name": "Logseq-android-2.0.4.apk",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-android-2.0.4.apk",
+        "head200": true,
+        "size": 44604059,
+        "platform": "android",
+        "id": 832600799,
+        "sha256": "804d8e9cd8df8b0f08fbf6f2838c8ae0b9ba37849e51276191fa313b43c25094"
+      },
+      {
+        "name": "Logseq-darwin-arm64-2.0.4.dmg",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.dmg",
+        "head200": true,
+        "size": 181463206,
+        "platform": "macos",
+        "id": 832600711,
+        "sha256": "6e91d3d1d6a4700319453cf9e91c641fbda841ed556e111a1d8c7f6a37540693"
+      },
+      {
+        "name": "Logseq-linux-x86_64-2.0.4.AppImage",
+        "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.AppImage",
+        "head200": true,
+        "size": 182306797,
+        "platform": "linux",
+        "id": 832600811,
+        "sha256": "3d470c2b8b765bcbc3632b0b8801f3f7b2a41511283aaa434cd92a9a95748c7b"
+      }
+    ],
+    "academy_url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0547-logseq-logseq",
+    "status": "PINNED_PUBLISHER_ART_VISUALLY_REVIEWED_OFFICIAL_ARTIFACTS_HEAD_VERIFIED"
+  }
+]

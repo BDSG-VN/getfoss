@@ -858,5 +858,45 @@
     "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0863-icsharpcode-ilspy",
     "title": "ILSpy: Đọc cấu trúc assembly .NET",
     "state": "forthcoming"
+  },
+  "localsend/localsend": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0264-localsend-localsend",
+    "title": "LocalSend: Chuyển tệp trong mạng nội bộ",
+    "state": "forthcoming"
+  },
+  "cjpais/handy": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0570-cjpais-handy",
+    "title": "Handy: Khám phá quá trình giọng nói thành văn bản offline",
+    "state": "forthcoming"
+  },
+  "usebruno/bruno": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0512-usebruno-bruno",
+    "title": "Bruno: Khám phá giao diện thử nghiệm API",
+    "state": "forthcoming"
+  },
+  "lapce/lapce": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0637-lapce-lapce",
+    "title": "Lapce: Khám phá trình soạn mã Rust hiện đại",
+    "state": "forthcoming"
+  },
+  "sharex/sharex": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0583-sharex-sharex",
+    "title": "ShareX: Chụp màn hình và ghi hình có phạm vi",
+    "state": "forthcoming"
+  },
+  "upscayl/upscayl": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0096-upscayl-upscayl",
+    "title": "Upscayl: Phóng lớn ảnh bằng AI và đánh giá chất lượng",
+    "state": "forthcoming"
+  },
+  "cherryhq/cherry-studio": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0097-cherryhq-cherry-studio",
+    "title": "Cherry Studio: Không gian AI nhiều mô hình",
+    "state": "forthcoming"
+  },
+  "logseq/logseq": {
+    "url": "https://bdsgacademy.bdsg.vn/uploads/bdsg-academy-forthcoming/index.html#OSS-0547-logseq-logseq",
+    "title": "Logseq: Tổ chức tri thức bằng ghi chú liên kết",
+    "state": "forthcoming"
   }
 }
