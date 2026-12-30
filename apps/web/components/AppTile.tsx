@@ -1,3 +1,4 @@
+import {LocalizedAppTitle} from "./LocalizedCatalog";
 import {IconPending,SourceBadge} from "./PublisherIconStatus";
 import Link from "@/components/Link";
 import type { App } from "@/lib/github";
@@ -34,7 +35,7 @@ export function AppTile({ app, platform, bare }: { app: App; platform?: Platform
       )}
       {d?.file && d.size > 0 && <span className="size">{bytes(d.size)}</span>}
       <AppIcon icon={app.icon} name={app.name} platform={appPlatform(app, platform)} linkPublisher />
-      <span className="t"><span translate="no">{appDisplayTitle(app)}</span><LicenseShield license={app.license} /></span>
+      <span className="t"><LocalizedAppTitle title={appDisplayTitle(app)} repo={app.fullName} /><LicenseShield license={app.license} /></span>
       <span className="v">{app.version ?? (app.stars > 0 ? `★ ${compact(app.stars)}` : "")}</span>
       <span className="c">{app.version && app.stars > 0 ? `★ ${compact(app.stars)} · ` : ""}<span translate="no">{app.language ?? app.license}</span></span>
       {cat !== "other" && <span className="cat-bdg"><Icon n={CATEGORIES[cat].icon} />{CATEGORIES[cat].label}</span>}

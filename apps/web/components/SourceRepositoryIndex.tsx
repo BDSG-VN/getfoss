@@ -1,6 +1,7 @@
 "use client";
 import {useCallback,useEffect,useMemo,useRef,useState} from "react";
 import {useLocale} from "@/lib/useLocale";
+import {CatalogDescription,localizedText} from "./LocalizedCatalog";
 import {sourceIndexUi} from "@/lib/bdsg-source-index-ui";
 import data from "@/data/bdsg-source-repositories.json";
 type SourceRow={repo_key:string;description:string;license:string;commit:string;developer_url:string|null;source_url:string;academy_url:string|null;academy_upcoming:boolean;software_url:string|null;developer_sync:"PUBLIC_VERIFIED"|"NOT_MIRRORED";source_commit?:string;source_license_url?:string;source_readme_url?:string};
@@ -46,7 +47,7 @@ export default function SourceRepositoryIndex({initialRepo=null}:{initialRepo?:s
     return cancelFrame;
   },[targetRequest,page,query,cancelFrame]);
   const norm=(v:string)=>v.normalize("NFKC").toLocaleLowerCase();
-  const rows=useMemo(()=>{const q=norm(query.trim());return q?all.filter(row=>norm(row.repo_key+" "+row.description+" "+row.license).includes(q)):all},[query]);
+  const rows=useMemo(()=>{const q=norm(query.trim());return q?all.filter(row=>norm(row.repo_key+" "+row.description+" "+(localizedText(row.repo_key,locale??"en").text??"")+" "+row.license).includes(q)):all},[query,locale]);
   const pageCount=Math.max(1,Math.ceil(rows.length/PAGE_SIZE));
   const activePage=Math.min(page,pageCount-1);
   const visible=rows.slice(activePage*PAGE_SIZE,(activePage+1)*PAGE_SIZE);
@@ -65,7 +66,7 @@ export default function SourceRepositoryIndex({initialRepo=null}:{initialRepo?:s
     {rows.length>PAGE_SIZE&&pager("1")}
     {!rows.length?<p className="empty" role="status">{t[4]}</p>:<ul className="bdsg-source-list">{visible.map(row=><li data-source-repo={row.repo_key} data-developer-sync={row.developer_sync} data-anchor-selected={targetRequest?.id===canonicalId(row.repo_key)?"true":undefined} id={canonicalId(row.repo_key)} tabIndex={-1} key={row.repo_key}>
       <h2><a href={row.developer_url||row.source_url} target="_blank" rel="noreferrer noopener">{row.repo_key}</a> <a className="bdsg-source-anchor" href={directHref(row.repo_key)} aria-label={t[0]+": "+row.repo_key}>#</a></h2>
-      <p>{row.description}</p><dl><div><dt>{t[5]}</dt><dd>{row.license}</dd></div><div><dt>{row.source_commit?t[18]:t[6]}</dt><dd><code>{row.source_commit||row.commit}</code></dd></div>{row.developer_url&&row.source_commit&&row.commit!==row.source_commit&&<div><dt>{t[6]}</dt><dd><code>{row.commit}</code></dd></div>}</dl>
+      <CatalogDescription repo={row.repo_key} original={row.description} /><dl><div><dt>{t[5]}</dt><dd>{row.license}</dd></div><div><dt>{row.source_commit?t[18]:t[6]}</dt><dd><code>{row.source_commit||row.commit}</code></dd></div>{row.developer_url&&row.source_commit&&row.commit!==row.source_commit&&<div><dt>{t[6]}</dt><dd><code>{row.commit}</code></dd></div>}</dl>
       <nav aria-label={row.repo_key}>{row.developer_url?<a href={row.developer_url} target="_blank" rel="noopener noreferrer">BDSG Developer</a>:<span className="bdsg-source-pending" role="status">{t[15]}</span>}<a href={row.source_url} target="_blank" rel="noopener noreferrer">{t[7]}</a>{row.source_license_url&&<a href={row.source_license_url} target="_blank" rel="noopener noreferrer">{t[16]}</a>}{row.source_readme_url&&<a href={row.source_readme_url} target="_blank" rel="noopener noreferrer">{t[17]}</a>}{row.academy_url&&<a href={row.academy_url} target="_blank" rel="noopener noreferrer">{t[8]}{row.academy_upcoming?" · "+t[9]:""}</a>}{row.software_url&&<a href={row.software_url} target="_blank" rel="noopener noreferrer">{t[10]}</a>}</nav>
     </li>)}</ul>}
     {rows.length>PAGE_SIZE&&pager("2")}

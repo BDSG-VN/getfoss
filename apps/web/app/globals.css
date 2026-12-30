@@ -914,3 +914,6 @@ details.more summary::-webkit-details-marker{display:none}
 .bdsg-source-pending{padding:6px 10px;border-radius:8px;background:var(--surface-2);color:var(--text);font-size:14px;font-weight:500}
 
 .bdsg-source-list>li[data-anchor-selected=true]{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Localized descriptions keep publisher wording available without mixing locales by default. */
+.bdsg-localization-label{display:block;font-size:.75rem;color:var(--text-2);margin:.25rem 0}.bdsg-original-description{font-size:.83rem;color:var(--text-2);margin:.5rem 0;overflow-wrap:anywhere}.bdsg-original-description summary{cursor:pointer;font-weight:600}.bdsg-original-description p{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:.4rem}.bdsg-original-description .card{margin-top:.5rem}

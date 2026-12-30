@@ -1,4 +1,5 @@
 import Link from "@/components/Link";
+import {LocalizedAppTitle} from "./LocalizedCatalog";
 import { categoriesOf } from "@/lib/catalog";
 import { CATEGORIES } from "@/lib/categories";
 import { ago, appDisplayTitle, bytes, compact } from "@/lib/format";
@@ -43,7 +44,7 @@ export function Glance({ app, platforms, version, released, others, steps }: { a
   const rows = [app, ...others.slice(0, 3)];
   return (
     <section className="card pad o3 about" id="glance">
-      <h2 className="h2"><span translate="no">{appDisplayTitle(app)}</span> at a glance</h2>
+      <h2 className="h2"><LocalizedAppTitle title={appDisplayTitle(app)} repo={app.fullName} /> at a glance</h2>
       <dl className="gl">
         {cats.length > 0 && <><dt>Used for</dt><dd>{cats.join(", ")}</dd></>}
         <dt>Upkeep</dt><dd>{upkeep(app, released)}</dd>
@@ -62,7 +63,7 @@ export function Glance({ app, platforms, version, released, others, steps }: { a
           <div className="gl-t"><table>
             <thead><tr><th>App</th><th>Stars</th><th>License</th><th>Last change</th><th>Platforms</th></tr></thead>
             <tbody>{rows.map((a, i) => (
-              <tr key={a.fullName}><th scope="row" translate="no">{i ? <Link className="link" href={`/app/${a.owner}/${a.name}`}>{appDisplayTitle(a)}</Link> : appDisplayTitle(a)}</th><td>{a.stars>0?compact(a.stars):"—"}</td><td translate="no">{a.license || "None found"}</td><td>{ago(a.pushedAt)}</td><td>{plats(a).join(", ") || "Source code"}</td></tr>
+              <tr key={a.fullName}><th scope="row" translate="no">{i ? <Link className="link" href={`/app/${a.owner}/${a.name}`}><LocalizedAppTitle title={appDisplayTitle(a)} repo={a.fullName} /></Link> : <LocalizedAppTitle title={appDisplayTitle(a)} repo={a.fullName} />}</th><td>{a.stars>0?compact(a.stars):"—"}</td><td translate="no">{a.license || "None found"}</td><td>{ago(a.pushedAt)}</td><td>{plats(a).join(", ") || "Source code"}</td></tr>
             ))}</tbody>
           </table></div>
         </>

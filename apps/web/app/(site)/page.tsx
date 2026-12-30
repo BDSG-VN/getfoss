@@ -1,3 +1,4 @@
+import {LocalizedGuideCard} from "@/components/LocalizedGuides";
 import supplemental from "@/data/bdsg-extra-catalog.json";
 import { AdSense } from "@/components/AdSense";
 import { ensureRuntime } from "@/lib/admin/runtime";
@@ -63,7 +64,7 @@ export default async function Home() {
       <section className="sec" id="guides">
         <div className="sec-h"><h2>Guides</h2><Link className="link" href="/guides">All guides</Link></div>
         <div className="contact-grid" style={{ marginTop: 0 }}>
-          {GUIDES.slice(0, 6).map((g) => <Link key={g.slug} className="card pad" href={`/guides/${g.slug}`}><b>{g.title}</b><span>{g.description}</span></Link>)}
+          {GUIDES.slice(0, 6).map((g) => <LocalizedGuideCard key={g.slug} guide={{slug:g.slug,title:g.title,description:g.description}}/>)}
         </div>
       </section>
       <Advice

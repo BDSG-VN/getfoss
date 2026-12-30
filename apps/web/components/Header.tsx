@@ -5,8 +5,9 @@ import { useEffect, useRef, useState } from "react";
 import { Icon } from "./Icon";
 import {BDSGAccount} from "./BDSGAccount";
 import { LogoMark } from "./Sidebar";
-import { appTitle, compact } from "@/lib/format";
+import { appDisplayTitle, compact } from "@/lib/format";
 import { AppIcon } from "./AppIcon";
+import {LocalizedAppTitle,localizedText,catalogLabels} from "./LocalizedCatalog";
 import { LanguagePicker } from "./LanguagePicker";
 import { useBarePath, useLocale } from "@/lib/useLocale";
 import { withLocale } from "@/lib/i18n";
@@ -126,7 +127,7 @@ export function Header({ repo }: { repo?: string }) {
               <li key={h.owner + h.name} role="option" aria-selected={i === active}>
                 <button type="button" className={i === active ? "on" : ""} onMouseEnter={() => setActive(i)} onClick={() => go(h)}>
                   <AppIcon icon={h.icon ?? undefined} name={h.name} platform={h.platform ?? undefined} className="sg-ic" />
-                  <span className="sg-t"><b translate="no">{appTitle(h.name)}</b><span>{h.desc || h.owner}</span></span>
+                  <span className="sg-t"><b><LocalizedAppTitle title={appDisplayTitle({fullName:h.owner+"/"+h.name,name:h.name})} repo={h.owner+"/"+h.name}/></b><span translate="no" lang={locale??"en"}>{localizedText(h.owner+"/"+h.name,locale??"en").text??((locale??"en")==="en"&&!/[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af]/u.test(h.desc)?h.desc||h.owner:catalogLabels(locale??"en")[2])}</span></span>
                   <small>★ {compact(h.stars)}</small>
                 </button>
               </li>

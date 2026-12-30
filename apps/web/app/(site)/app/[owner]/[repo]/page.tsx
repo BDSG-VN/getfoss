@@ -37,6 +37,7 @@ import { Expandable } from "@/components/Expandable";
 import { ShareButton } from "@/components/ShareButton";
 import { DownloadRows, PrimaryDownload } from "@/components/PlatformFirst";
 import { writeupOf } from "@/lib/writeups";
+import {CatalogDescription,LocalizedAppTitle,OriginalWriteup} from "@/components/LocalizedCatalog";
 import { AboutApp } from "@/components/AboutApp";
 import { Glance } from "@/components/Glance";
 import { AppCommunity } from "@/components/community/AppCommunity";
@@ -161,7 +162,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
       />
       {showAds && <AdSense />}
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`}>{app.owner}</Link><span>/</span><span className="cur" translate="no">{appDisplayTitle(app)}</span>
+        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`}>{app.owner}</Link><span>/</span><span className="cur"><LocalizedAppTitle title={appDisplayTitle(app)} repo={app.fullName} /></span>
       </nav>
       <div className="detail">
         <div className="col">
@@ -181,12 +182,12 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               {app.pushedAt && <span><Icon n="clock" />{ago(app.pushedAt)}</span>}
 
             </div>
-            <h1><span translate="no">{appDisplayTitle(app)}</span> <LicenseShield license={app.license} size={24} /></h1>
-            <p className="desc">{app.description || "No description provided."}</p><AcademyLearn repo={app.fullName} /><PublisherIconNotice repo={app.fullName} />{!icon && <IconPending />}
+            <h1><LocalizedAppTitle title={appDisplayTitle(app)} repo={app.fullName} /> <LicenseShield license={app.license} size={24} /></h1>
+            <CatalogDescription repo={app.fullName} original={app.description||""} className="desc" /><AcademyLearn repo={app.fullName} /><PublisherIconNotice repo={app.fullName} />{!icon && <IconPending />}
             <div className="tags">{app.topics.slice(0, 10).map((t) => <Link key={t} href={`/search?q=${t}`} rel="nofollow" prefetch={false}>{t}</Link>)}</div>
           </article>
 
-          {writeup && <AboutApp name={appDisplayTitle(app)} w={writeup} />}
+          {writeup && <OriginalWriteup><AboutApp name={appDisplayTitle(app)} w={writeup} /></OriginalWriteup>}
           <Glance app={app} platforms={schemaPlats} version={release?.tag} released={release?.publishedAt} others={similar} steps={false} />
 
           {shots.length > 0 && (
@@ -206,7 +207,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
           {release?.body && (
             <section className="card pad o4">
               <h2 className="h2">What’s new in {release.tag}</h2>
-              <Expandable max={360}><Markdown>{release.body.slice(0, 20000)}</Markdown></Expandable>
+              <OriginalWriteup kind="release"><Expandable max={360}><Markdown>{release.body.slice(0, 20000)}</Markdown></Expandable></OriginalWriteup>
             </section>
           )}
 
@@ -303,7 +304,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               <span className="cap">Similar</span>
               {similar.map((s) => (
                 <Link key={s.fullName} href={`/app/${s.owner}/${s.name}`}>
-                  <AppIcon icon={s.icon} name={s.name} platform={appPlatform(s)} className="sim-ic" /><span className="n"><span translate="no">{appDisplayTitle(s)}</span><LicenseShield license={s.license} /></span><small>★ {compact(s.stars)}</small>
+                  <AppIcon icon={s.icon} name={s.name} platform={appPlatform(s)} className="sim-ic" /><span className="n"><LocalizedAppTitle title={appDisplayTitle(s)} repo={s.fullName} /><LicenseShield license={s.license} /></span><small>★ {compact(s.stars)}</small>
                 </Link>
               ))}
             </section>

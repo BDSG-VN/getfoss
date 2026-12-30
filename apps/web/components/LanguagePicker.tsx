@@ -7,7 +7,7 @@ export function LanguagePicker() {
   const locale = useLocale() ?? "en";
   const change = (code: string) => {
     try { localStorage.setItem(LANG_KEY, code); } catch { /* the address still says which language */ }
-    location.assign(withLocale(stripLocale(location.pathname) + location.search, code));
+    location.assign(withLocale(stripLocale(location.pathname) + location.search + location.hash, code));
   };
   return (
     <select value={locale} onChange={(e) => change(e.target.value)} aria-label="Language" translate="no">
