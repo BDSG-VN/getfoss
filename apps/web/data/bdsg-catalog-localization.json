@@ -2303,212 +2303,212 @@
     },
     "servo/servo": {
       "kind": "app",
-      "vi": "Tìm hiểu vai trò engine, cấu trúc trang, layout và kết xuất nội dung web.",
+      "vi": "Servo™ là công cụ kết xuất web viết bằng Rust. DMG macOS Apple silicon chính thức này chứa trình duyệt thử nghiệm servoshell cho lập trình viên, không phải trình duyệt web sản xuất hoàn chỉnh; có thể chưa ký và không phù hợp duyệt nội dung nhạy cảm. Servo™ là nhãn hiệu của The Linux Foundation Europe; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Upstream summary: Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "istio/istio": {
       "kind": "app",
-      "vi": "Tìm hiểu luồng giữa service, proxy và các điểm kiểm soát trong service mesh.",
+      "vi": "Istio® là lưới dịch vụ mã nguồn mở cho Kubernetes. Tệp lưu trữ phát hành chính thức chứa CLI triển khai và tài nguyên cho môi trường được phép; cần cấu hình hạ tầng, không phải ứng dụng máy tính để bàn. Istio® là nhãn hiệu của The Linux Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Service-mesh platform for managing application traffic and observability.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "envoyproxy/envoy": {
       "kind": "app",
-      "vi": "Tìm hiểu routing, listener và phân tách luồng yêu cầu ở lớp proxy.",
+      "vi": "Envoy® là proxy biên và dịch vụ dành cho đám mây. Tệp nhà phát hành đã chọn là tệp thực thi máy chủ Linux x86-64, cần cấu hình và triển khai được phép. Envoy® là nhãn hiệu của The Linux Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Proxy service for edge and application traffic.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "ladybirdbrowser/ladybird": {
       "kind": "app",
-      "vi": "Tìm hiểu các lớp xử lý tài liệu, bố cục và kết xuất trong dự án trình duyệt Ladybird.",
+      "vi": "Bản xem trước ALPHA của trình duyệt web độc lập dành cho Apple silicon macOS 14.4 trở lên. Bản thử nghiệm, không khuyến nghị cho việc duyệt web thông thường hoặc nội dung nhạy cảm. Không có tệp Windows được liệt kê tại đây. Hình ảnh của nhà phát hành chỉ được sử dụng để nhận diện thực tế; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Independent web browser project.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "gem/oq-engine": {
       "kind": "app",
-      "vi": "Tìm hiểu ở mức giáo dục các thành phần dữ liệu, kịch bản và biểu diễn rủi ro địa chấn.",
+      "vi": "Phần mềm phân tích hiểm họa và rủi ro động đất của Global Earthquake Model Foundation. Bộ cài Windows chính thức này là bản không kèm toolkit. Mô hình và dữ liệu có thể có giấy phép riêng; ứng dụng khoa học và kỹ thuật cần giải thích bởi người có chuyên môn. Logo nhà phát hành GEM liên kết trực tiếp đến trang dự án tương ứng. BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Scientific software for earthquake hazard and risk analysis.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/zookeeper": {
       "kind": "app",
-      "vi": "Khám phá cách ZooKeeper tổ chức dữ liệu điều phối và thành phần cụm.",
+      "vi": "Dịch vụ điều phối phân tán cho hệ thống phân tán; vận hành máy chủ và ứng dụng khách với Java và cấu hình phù hợp. Nhà phát hành liệt kê 3.10.0 hiện tại và 3.9.7 ổn định. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Distributed coordination service for application clusters.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/shardingsphere": {
       "kind": "app",
-      "vi": "Khám phá tầng chia mảnh, định tuyến và quản trị dữ liệu của ShardingSphere.",
+      "vi": "Hạ tầng cơ sở dữ liệu phân tán; ShardingSphere-Proxy là dịch vụ có thể triển khai với cấu hình cơ sở dữ liệu và môi trường chạy Java. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Distributed SQL infrastructure for routing and managing database workloads.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/flink": {
       "kind": "app",
-      "vi": "Tìm hiểu mô hình sự kiện, toán tử và trạng thái khi xử lý luồng bằng Flink.",
+      "vi": "Nền tảng xử lý luồng có trạng thái phân tán, triển khai dạng cụm hoặc máy chủ cục bộ với môi trường chạy và cấu hình theo tài liệu. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Distributed stream-processing system.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/rocketmq": {
       "kind": "app",
-      "vi": "Khám phá producer, broker và consumer trong hệ thống messaging RocketMQ.",
+      "vi": "Nền tảng nhắn tin và truyền sự kiện phân tán; triển khai máy chủ tên và broker trong môi trường được phép. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Messaging and event-streaming service for distributed applications.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/skywalking": {
       "kind": "app",
-      "vi": "Khám phá trace, metric và mối liên hệ dịch vụ ở hệ thống APM SkyWalking.",
+      "vi": "Nền tảng quan sát và giám sát hiệu suất ứng dụng, gồm backend, giao diện và thành phần agent có thể triển khai. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Application performance monitoring and observability platform.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/doris": {
       "kind": "app",
-      "vi": "Khám phá cách Doris tổ chức truy vấn phân tích và dữ liệu cột.",
+      "vi": "Nền tảng cơ sở dữ liệu SQL phân tích thời gian thực với các nút máy chủ front-end và back-end. Chọn đúng kiến trúc CPU. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Analytical database for real-time reporting and aggregate queries.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/spark": {
       "kind": "app",
-      "vi": "Tìm hiểu cách tổ chức tập dữ liệu, phép biến đổi, phân vùng và kết quả tổng hợp trong Spark.",
+      "vi": "Nền tảng xử lý dữ liệu phân tán, với gói của nhà phát hành phù hợp môi trường chạy và cấu hình cụm. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Upstream summary: Apache Spark - A unified analytics engine for large-scale data processing",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/apisix": {
       "kind": "app",
-      "vi": "Khảo sát chức năng định tuyến, cân bằng và kiểm soát lưu lượng tại cổng API, phân biệt đường dẫn, dịch vụ và cấu hình.",
+      "vi": "API gateway đám mây có thể triển khai; làm theo hướng dẫn mã nguồn hoặc container chính thức và cấu hình kiểm soát truy cập trước khi sử dụng. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Apache và tên/logo sản phẩm là nhãn hiệu ASF; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "API gateway for routing and managing services.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/airflow": {
       "kind": "app",
-      "vi": "Nền tảng lập lịch và điều phối luồng công việc dữ liệu.",
+      "vi": "Lập lịch và giám sát đường ống dữ liệu qua bộ lập lịch, máy chủ API và giao diện web có thể triển khai. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Bằng chứng giấy phép nguồn là từ một commit cụ thể đã ghim trước đây, không phải HEAD hiện tại. Nhãn hiệu nhà phát hành thuộc Apache Software Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Workflow scheduling and orchestration platform.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/incubator-seata": {
       "kind": "app",
-      "vi": "Khám phá vai trò điều phối giao dịch và trạng thái commit/rollback trong Seata.",
+      "vi": "Dịch vụ điều phối giao dịch phân tán; triển khai với JDK, registry và kho dữ liệu giao dịch theo tài liệu. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc Apache Software Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Distributed transaction coordination service.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "apache/ofbiz-framework": {
       "kind": "app",
-      "vi": "Tìm hiểu các phân hệ nghiệp vụ kế toán, kho, mua bán và CRM trong OFBiz.",
+      "vi": "Nền tảng ứng dụng doanh nghiệp cho đơn hàng, tồn kho, kế toán và mô-đun liên quan. Bản phân phối nguồn ổn định cần xây dựng, thiết lập và cấu hình. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc Apache Software Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Enterprise resource planning with business workflows for orders, inventory and accounting.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "etcd-io/etcd": {
       "kind": "app",
-      "vi": "Khám phá khóa/giá trị, phiên bản và mô hình đồng thuận của một hệ thống phân tán.",
+      "vi": "Máy chủ lưu trữ khóa-giá trị phân tán dùng điều phối và cấu hình; làm theo hướng dẫn cụm và xác thực của nhà phát hành. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc The Linux Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Distributed key-value storage used for coordination and configuration.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "keycloak/keycloak": {
       "kind": "app",
-      "vi": "Tìm hiểu realm, client, role và mô hình đăng nhập cho hệ thống ứng dụng.",
+      "vi": "Quản lý định danh và truy cập, hỗ trợ SSO, OIDC và SAML. Cần cấu hình an toàn cho sản xuất; đây không phải dịch vụ đăng nhập BDSG đã triển khai. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc The Linux Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Identity and access management server for applications.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "k3s-io/k3s": {
       "kind": "app",
-      "vi": "Tìm hiểu control plane, node và workload trong một cụm Kubernetes gọn.",
+      "vi": "Bản phân phối cụm Kubernetes® nhẹ dành cho triển khai biên và máy chủ; xem hướng dẫn cài đặt và các yêu cầu bảo mật chính thức. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc The Linux Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Lightweight Kubernetes distribution for constrained environments.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "kubernetes/minikube": {
       "kind": "app",
-      "vi": "Tìm hiểu cách tổ chức cụm Kubernetes nhỏ, node, deployment và service.",
+      "vi": "Cụm Kubernetes cục bộ để thử nghiệm/phát triển trong container hoặc máy ảo, không phải dịch vụ lưu trữ sản xuất. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc The Linux Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Local Kubernetes environment for development and learning.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "jenkinsci/jenkins": {
       "kind": "app",
-      "vi": "Tìm hiểu vai trò công việc, bước build và kết quả trong máy chủ tự động hóa Jenkins.",
+      "vi": "Máy chủ tự động hóa CI/CD tự lưu trữ. Liên kết nhà phát hành là gói máy chủ Java WAR chung, không phải bộ cài máy tính để bàn gốc. Làm theo yêu cầu JDK và thiết lập an toàn. URL chính thức đã kiểm tra bằng HTTP HEAD; chỉ có metadata dung lượng và SHA-256, chưa cài đặt, quét hoặc ký bởi BDSG. Nhãn hiệu thuộc LF CHARITIES, Inc.; hình ảnh được ghi công cho dự án Jenkins, CC BY-SA 3.0; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Automation server for build and delivery pipelines.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "jupyterlab/jupyterlab": {
       "kind": "app",
-      "vi": "Môi trường làm việc tương tác cho notebook và dữ liệu.",
+      "vi": "Môi trường sổ tay tương tác trên web cho khoa học dữ liệu; triển khai bằng môi trường Python được ghi trong tài liệu và bảo vệ truy cập sổ tay. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc Project Jupyter; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Interactive notebook and data workspace.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "opentofu/opentofu": {
       "kind": "app",
-      "vi": "Khám phá cấu hình tài nguyên, trạng thái và bản kế hoạch thay đổi hạ tầng.",
+      "vi": "Công cụ dòng lệnh hạ tầng dưới dạng mã. Xem kế hoạch và thay đổi trạng thái trước khi áp dụng cho hạ tầng được phép. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc LF Projects, LLC; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Upstream summary: OpenTofu lets you declaratively manage your cloud infrastructure.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "valkey-io/valkey": {
       "kind": "app",
-      "vi": "Tìm hiểu cấu trúc khóa, giá trị và các trường hợp cache trong Valkey.",
+      "vi": "Máy chủ khóa-giá trị trong bộ nhớ dùng làm bộ đệm và lưu trữ; cấu hình lưu giữ dữ liệu và kiểm soát truy cập trước khi triển khai. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc LF Projects, LLC; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Key-value store for caching and real-time workloads.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "milvus-io/milvus": {
       "kind": "app",
-      "vi": "Hiểu collection, vector, độ tương đồng và truy vấn gần nhất trong cơ sở dữ liệu vector.",
+      "vi": "Máy chủ cơ sở dữ liệu truy xuất vectơ có thể triển khai với dịch vụ lưu trữ, truy vấn và lập chỉ mục. Bản phát hành SDK riêng biệt; xem thông báo bảo mật của nhà phát hành. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc LF Projects, LLC; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Vector database for similarity search on embeddings.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "vllm-project/vllm": {
       "kind": "app",
-      "vi": "Engine phục vụ suy luận mô hình ngôn ngữ tương thích.",
+      "vi": "Máy chủ suy luận/API LLM có thể triển khai; phần cứng, trọng số mô hình và giấy phép mô hình riêng biệt, không kèm mô hình hay tệp nhị phân. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Nhãn hiệu nhà phát hành thuộc LF Projects, LLC; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Serving engine for compatible language models.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "ray-project/ray": {
       "kind": "app",
-      "vi": "Framework thực thi tác vụ phân tán trong Python.",
+      "vi": "Tính toán phân tán với tiến trình cụm, bảng điều khiển và worker tác vụ có thể triển khai; giới hạn truy cập cho môi trường được phép. Đây là tài liệu phát hành/cài đặt chính thức của nhà phát hành, không phải tệp tải trực tiếp đã xác minh. BDSG chưa cài đặt, quét hoặc ký sản phẩm. Bằng chứng giấy phép nguồn là từ một commit cụ thể đã ghim trước đây, không phải HEAD hiện tại. Nhãn hiệu nhà phát hành thuộc LF Projects, LLC; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Framework for distributed Python workloads.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "openhpc/ohpc": {
       "kind": "app",
-      "vi": "Tìm hiểu cách repository tích hợp, đóng gói và kiểm thử thành phần HPC.",
+      "vi": "Bộ phần mềm cụm tính toán hiệu năng cao Linux. Các nhánh phát hành 4.2 và 3.7 của nhà phát hành hỗ trợ các bản phân phối khác nhau; chọn kho gói tương thích và hướng dẫn cài đặt phù hợp. RPM khởi tạo kho không phải bộ cài toàn bộ nền tảng. Đây là tài liệu nhà phát hành chính thức, không phải tệp tải trực tiếp đã xác minh. Nhãn hiệu nhà phát hành thuộc The Linux Foundation; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Upstream summary: OpenHPC Integration, Packaging, and Test Repo",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "telegrammessenger/telegram-android": {
       "kind": "app",
-      "vi": "Khám phá thành phần giao diện hội thoại và cấu trúc ứng dụng Android từ nguồn công khai.",
+      "vi": "Mã nguồn ứng dụng khách nhắn tin Telegram Android chính thức và website nhà phát hành. Kênh phát hành chính thức liệt kê 13.4.6 (7421) ngày 30/12/2026; APK mới nhất có thể thay đổi. Trang tải và thông báo phát hành chính thức là liên kết ngoài, không phải bộ cài bất biến, chữ ký hay mã kiểm tra đã được BDSG xác minh. Hình ảnh báo chí Telegram nhận diện nhà phát hành; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Android messaging client source for the existing Telegram service.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "hyprwm/hyprland": {
       "kind": "app",
-      "vi": "Tìm hiểu mô hình workspace, tiling và cấu hình giao diện desktop trong compositor Wayland.",
+      "vi": "Trình tổng hợp Wayland trên Linux tùy chỉnh được với xếp cửa sổ động. Đây là trình tổng hợp hiển thị, không phải hệ điều hành hoàn chỉnh hay môi trường desktop đóng gói. v0.57.2 của nhà phát hành có tệp lưu trữ nguồn; dùng gói tương thích bản phân phối theo tài liệu chính thức, không phải bộ cài độc lập đã xác minh. Bằng chứng giấy phép nguồn là từ một commit cụ thể đã ghim trước đây, không phải HEAD hiện tại. Hyprland Development sở hữu nhãn hiệu nhà phát hành; BDSG độc lập, không liên kết hay được bảo trợ.",
       "en": "Wayland compositor with configurable tiled desktop layouts.",
-      "vi_type": "editorial_overview",
+      "vi_type": "faithful_translation",
       "en_type": "editorial_overview"
     },
     "1panel-dev/1panel": {

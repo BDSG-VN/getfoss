@@ -29,10 +29,14 @@ export function CatalogDescription({repo,original,className}:{repo:string;origin
   const englishOriginal=locale==="en"&&!!original.trim()&&!/[\u0370-\u052f\u0590-\u0d7f\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/u.test(original);
   const type=row.text?row.type:englishOriginal?"publisher_original":original.trim()?"pending":"missing";
   const shown=row.text??(englishOriginal?original:original.trim()?t[2]:t[3]);
+  // Legal publisher mark declarations are deliberately preserved verbatim and visible.
+  const marker=original.indexOf("not affiliated or endorsed");
+  const legal=marker>=0?original.slice(Math.max(0,original.lastIndexOf(". ",marker)+2)):null;
   return <div translate="no" lang={locale} data-catalog-repo={repo.toLowerCase()} data-localization={type??"pending"} data-localization-lang={locale}>
     {type==="editorial_overview"&&<span className="bdsg-localization-label">{t[0]}</span>}
     {type==="publisher_original"&&<span className="bdsg-localization-label">{t[4]}</span>}
     <p className={className}>{shown}</p>
+    {legal&&shown!==original&&<p className="bdsg-localization-label" lang="en" data-original-legal-notice="true">{legal}</p>}
     {original.trim()&&shown!==original&&<details className="bdsg-original-description"><summary>{t[1]}</summary><p lang="und" dir="auto">{original}</p></details>}
   </div>
 }
